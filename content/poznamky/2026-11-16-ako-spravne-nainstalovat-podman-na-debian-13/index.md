@@ -2,7 +2,7 @@
 title: "Ako správne nainštalovať Podman na Debian 13"
 date: 2026-11-16T09:29:25+01:00
 draft: false
-description:
+description: "Ako správne nainštalovať a bezpečne používať Podman v prostredí operačného systému Debian 13."
 type: posts
 tags:
   - Debian
