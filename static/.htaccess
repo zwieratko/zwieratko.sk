@@ -59,49 +59,20 @@ usb=()"
 # Active
 #Header set Strict-Transport-Security "max-age=157680000; includeSubDomains"
 #Header set Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
-Header set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" "expr=%{HTTPS} == 'on'"
 Header always set X-Frame-Options "deny"
 Header always set X-Content-Type-Options "nosniff"
 Header always set Content-Security-Policy "\
 default-src 'none'; \
-font-src \
-https://fonts.gstatic.com \
-data:; \
-frame-src \
-https://www.google.com \
-https://www.youtube.com; \
-img-src \
-'self' \
-https://dummyimage.com \
-https://picsum.photos \
-https://i.picsum.photos; \
-media-src data:; \
-style-src \
-'self' \
-https://fonts.googleapis.com \
-https://github.githubassets.com; \
+script-src 'self'; \
+style-src 'self'; \
 style-src-attr 'unsafe-inline'; \
-style-src-elem \
-'self' \
-'unsafe-inline' \
-https://github.githubassets.com; \
-script-src \
-'nonce-kSh6lWWYeduy8lJeus4PYw==' \
-'unsafe-inline'; \
-script-src-elem \
-'self' \
-https://gist.github.com; \
+img-src 'self'; \
+frame-src https://www.google.com https://www.youtube.com; \
+connect-src 'self'; \
 worker-src 'self'; \
 manifest-src 'self'; \
-connect-src \
-'self' \
-https://dummyimage.com \
-https://picsum.photos \
-https://i.picsum.photos \
-https://gist.github.com \
-https://github.githubassets.com \
-https://zwieratko.report-uri.com; \
-form-action 'self'; \
+form-action 'none'; \
 frame-ancestors 'none'; \
 base-uri 'none'; \
 report-to default; \
@@ -115,8 +86,8 @@ Header always set Cross-Origin-Opener-Policy "same-origin; report-to=\"default\"
 Header always set Cross-Origin-Resource-Policy "same-origin"
 
 # Report uri
-Header set Report-To "{\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://zwieratko.report-uri.com/a/d/g\"}],\"include_subdomains\":true}"
-Header set NEL "{\"report_to\":\"default\",\"max_age\":31536000,\"include_subdomains\":true,\"failure_fraction\":0.01}"
+Header always set Report-To "{\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://zwieratko.report-uri.com/a/d/g\"}],\"include_subdomains\":true}"
+Header always set NEL "{\"report_to\":\"default\",\"max_age\":31536000,\"include_subdomains\":true,\"failure_fraction\":0.01}"
 
 # Almost deprecated
 #Header set Feature-Policy "\
@@ -152,8 +123,13 @@ Header set Cache-Control "public, max-age=31536000, immutable"
 </filesMatch>
 
 # 365 days
-<filesMatch "\.(css|js)\.br$">
+<filesMatch "\.(css|js)(\.br)?$">
 Header set Cache-Control "public, max-age=31536000, immutable"
+</filesMatch>
+
+# Service Worker must always be revalidated
+<filesMatch "^sw\.js(\.br)?$">
+Header set Cache-Control "no-cache"
 </filesMatch>
 
 # 7 days
@@ -162,13 +138,28 @@ Header set Cache-Control "max-age=604800, public"
 </filesMatch>
 
 # 0 days
-<filesMatch "\.(x?html?|php)\.br$">
+<filesMatch "\.(x?html?|php)(\.br)?$">
 Header always set Cache-Control "max-age=300"
 # Header always set Cache-Control "no-store, max-age=0"
 #Header always set Pragma "no-cache"
 #Header always set Expires 0
 </filesMatch>
 
+# Vary header for pre-compressed Brotli assets
+<filesMatch "\.(x?html?|css|js|svg)(\.br)?$">
+Header merge Vary Accept-Encoding
+</filesMatch>
+
+# For Nostr domain validation
+<Files "nostr.json">
+    Header always set Cross-Origin-Resource-Policy "cross-origin"
+    Header always set Access-Control-Allow-Origin "*"
+    # Header unset Content-Security-Policy
+</Files>
+
+</IfModule>
+
+<IfModule mod_mime.c>
 # Specify webmanifest file type
 <Files site.webmanifest>
     AddType "application/manifest+json" .webmanifest
@@ -191,15 +182,8 @@ Header always set Cache-Control "max-age=300"
     AddType "text/html" .br
     AddEncoding br .br
 </Files>
-
-# For Nostr domain validation
-<Files "nostr.json">
-    Header unset Cross-Origin-Resource-Policy
-    Header always set Cross-Origin-Resource-Policy "cross-origin"
-    Header unset Access-Control-Allow-Origin
-    Header always set Access-Control-Allow-Origin "*"
-    Header always set Content-Type "application/json"
-    # Header unset Content-Security-Policy
-</Files>
-
 </IfModule>
+
+<Files "nostr.json">
+    ForceType "application/json"
+</Files>
