@@ -4,10 +4,12 @@ description: "Stručne o pravidlách a spôsobe písania úvodzoviek, pomlčiek,
 date: 2019-12-05T06:55:41+01:00
 draft: false
 type: posts
-toc: true
 tags:
   - Interpunkcia
   - Typografia
+categories:
+  - Poznámky
+toc: true
 ---
 
 Stručne o pravidlách a spôsobe písania úvodzoviek, pomlčiek, spojovníkov a iných interpunkčných znakov.

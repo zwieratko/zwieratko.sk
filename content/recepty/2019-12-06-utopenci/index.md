@@ -4,10 +4,12 @@ date: 2019-12-06T15:31:25+01:00
 draft: false
 type: posts
 description: "Absolútna klasika. Špekáčiky nakladané v kyslo-pikantnom náleve. Ku pivu najlepšia pochúťka."
-toc: false
 tags:
   - Ku pivu
   - Bez pečenia
+categories:
+  - Recepty
+toc: false
 featuredImg: utopenci-04.webp
 images:
   - /recepty/2019/12/utopenci/utopenci-01.webp

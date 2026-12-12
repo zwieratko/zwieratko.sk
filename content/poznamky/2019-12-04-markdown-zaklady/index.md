@@ -4,9 +4,11 @@ description: "Stručný prehľad základných elementov značkovacieho jazyka Ma
 date: 2019-12-04T16:29:21+01:00
 draft: false
 type: posts
-toc: true
 tags:
   - Markdown
+categories:
+  - Poznámky
+toc: true
 ---
 
 Stručný prehľad základných elementov značkovacieho jazyka Markdown.
