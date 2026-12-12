@@ -109,14 +109,14 @@ zwieratko@zwieratko.sk
 ## Obrázky
 
 ```
-![Čierny obdĺžnik](https://dummyimage.com/320x240/000/fff.jpg)
+![Blog Cover Image](/pictures/cover/zwieratko-cover.jpg)
 
-![Random Image](https://picsum.photos/300/200 "Náhodný obrázok")
+![Hash Tag Image](/android-chrome-192x192.png "Znak mriežka")
 ```
 
-![Čierny obdĺžnik](https://dummyimage.com/320x240/000/fff.jpg)
+![Blog Cover Image](/pictures/cover/zwieratko-cover.jpg)
 
-![Random Image](https://picsum.photos/300/200 "Náhodný obrázok")
+![Hash Tag Image](/android-chrome-192x192.png "Znak mriežka")
 
 ---
 
