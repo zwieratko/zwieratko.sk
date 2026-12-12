@@ -88,14 +88,13 @@ jobs:
 
     - name: SSH host keys setup
       env:
-        DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
-        DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
-        # KNOWN_HOSTS: ${{ secrets.KNOWN_HOSTS }}
+        KNOWN_HOSTS: ${{ secrets.KNOWN_HOSTS }}
       run: |
+        test -n "${KNOWN_HOSTS}" || { echo "KNOWN_HOSTS secret is empty" >&2; exit 1; }
         mkdir -p ~/.ssh
-        # echo "${KNOWN_HOSTS}" >> ~/.ssh/known_hosts
-        ssh-keyscan -t ed25519 -p "$DEPLOY_PORT" -H "$DEPLOY_HOST" >> ~/.ssh/known_hosts
         chmod 700 ~/.ssh
+        printf '%s\n' "${KNOWN_HOSTS}" > ~/.ssh/known_hosts
+        chmod 600 ~/.ssh/known_hosts
 
     - name: Deploy the page with Rsync
       env:
