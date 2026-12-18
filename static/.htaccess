@@ -74,20 +74,14 @@ worker-src 'self'; \
 manifest-src 'self'; \
 form-action 'none'; \
 frame-ancestors 'none'; \
-base-uri 'none'; \
-report-to default; \
-report-uri https://zwieratko.report-uri.com/r/d/csp/enforce;"
+base-uri 'none';"
 Header always set X-Permitted-Cross-Domain-Policies "none"
 Header always set Referrer-Policy "no-referrer"
 #Header always set Clear-Site-Data "\"cookies\",\"storage\""
-# COEP = "require-corp; report-to=\"default\""  [OR] "credentialless; report-to=\"default\"" [OR] "unsafe-none; report-to=\"default\""
-Header always set Cross-Origin-Embedder-Policy "unsafe-none; report-to=\"default\""
-Header always set Cross-Origin-Opener-Policy "same-origin; report-to=\"default\""
+# COEP = "require-corp"  [OR] "credentialless" [OR] "unsafe-none"
+Header always set Cross-Origin-Embedder-Policy "unsafe-none"
+Header always set Cross-Origin-Opener-Policy "same-origin"
 Header always set Cross-Origin-Resource-Policy "same-origin"
-
-# Report uri
-Header always set Report-To "{\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://zwieratko.report-uri.com/a/d/g\"}],\"include_subdomains\":true}"
-Header always set NEL "{\"report_to\":\"default\",\"max_age\":31536000,\"include_subdomains\":true,\"failure_fraction\":0.01}"
 
 # Almost deprecated
 #Header set Feature-Policy "\
