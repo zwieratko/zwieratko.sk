@@ -93,6 +93,7 @@ Rôzne iné veľmi zaujímavé projekty, stránky či návody, ktoré je dobré 
 - [SeniorMars/dotfiles](https://github.com/SeniorMars/dotfiles)
 - [demure/dotfiles](https://github.com/demure/dotfiles)
 - [jab2870/Dotfiles](https://git.jonathanh.co.uk/jab2870/Dotfiles)
+- [Nick's Dotfiles](https://github.com/nickboy/dotfiles)
 
 ## Rôzne
 
