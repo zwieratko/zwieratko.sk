@@ -38,7 +38,7 @@ jobs:
     - name: Setup Hugo
       uses: peaceiris/actions-hugo@v3
       with:
-        hugo-version: '0.172.3'
+        hugo-version: '0.172.4'
 
     - name: Build the page with Hugo
       run: hugo $HUGO_ARGS
