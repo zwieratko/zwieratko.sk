@@ -25,11 +25,12 @@ Rôzne iné veľmi zaujímavé projekty, stránky či návody, ktoré je dobré 
 - [CoddyRef](https://ref.coddy.tech/)
 - [Rico's cheatsheets](https://devhints.io/)
 - [Quick Reference](https://quickref.me/)
+- [Linear Algebra](https://math3.tamnd.com/read/a1/)
 
 ## Bash
 
 - [GNU Bash manual](https://www.gnu.org/software/bash/manual/)
-- [Debian manpages - bash](https://manpages.debian.org/bookworm/bash/bash.1.en.html)
+- [Debian manpages - bash](https://manpages.debian.org/trixie/bash/bash.1.en.html)
 - [BashGuide - Greg's Wiki](https://mywiki.wooledge.org/BashGuide)
 - [Advanced Bash-Scripting Guide](https://tldp.org/LDP/abs/html/)
 - [LinuxCommand.org](https://linuxcommand.org/)
