@@ -27,7 +27,7 @@ Sladké nepečené gule z vyšľahaných vaječných bielkov a tortových oblát
 - cukor vanilkový -- 1 ks
 - cukor vanilínový -- 1 ks
 - citrónová šťava -- 1 PL
-- tortové oblátky -- 4-5 ks
+- tortové oblátky -- 4--5 ks
 - čokoláda -- 100 g
 
 ## Postup
@@ -46,4 +46,4 @@ Sladké nepečené gule z vyšľahaných vaječných bielkov a tortových oblát
 
 ---
 
-![Snehové gule – vyšľahané bielka](snehove-gule-01.webp "Snehové gule – vyšľahané bielka (autor: zwieratko, 2022)")
+![Snehové gule -- vyšľahané bielka](snehove-gule-01.webp "Snehové gule – vyšľahané bielka (autor: zwieratko, 2022)")

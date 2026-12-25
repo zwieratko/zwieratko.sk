@@ -48,5 +48,5 @@ toc: false
 3. Na panvici rozohrejeme olej, pridáme maslo a necháme ho rozpustiť a speniť.
 4. Pridáme na drobno pokrájanú cibuľu a chvíľu pražíme, občas premiešame. Jemne posolíme a pokoreníme. Keď je už cibuľka sklovitá, pridáme pretlačený cesnak, premiešame a ešte chvíľu popražíme.
 5. Na malý tanierik si pripravíme všetky sypké koreniny. Kari, kurkumu, sušený zázvor, rascu aj sušené čili prisypeme naraz a dôkladne premiešame, pražíme len toľko, aby sa korenie rozvoňalo, ale nepripálilo.
-6. Prilejeme vodu, osolíme a pridáme na malé ružičky rozobraný karfiol aj pokrájané paradajky, mrkvu a papriku. Premiešame, prikryjeme a dusíme 15-20 minút.
+6. Prilejeme vodu, osolíme a pridáme na malé ružičky rozobraný karfiol aj pokrájané paradajky, mrkvu a papriku. Premiešame, prikryjeme a dusíme 15--20 minút.
 7. Pridáme precedený cícer, prilejeme mlieko, premiešame a prikryté podusíme ešte 10 minút.

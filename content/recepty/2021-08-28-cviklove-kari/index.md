@@ -27,7 +27,7 @@ Mierne pikantné bezmäsité kari s netradičnou krvavo červenou cviklou a tofu
 - cesnak -- 5 strúčikov
 - zázvor -- 2 cm
 - kari zmes -- 2 KL
-- kurkuma -- 1 -- 2 KL
+- kurkuma -- 1--2 KL
 - rasca drvená -- 1 KL
 - čili sušené drvené -- 1/2 KL
 - voda -- 100 ml

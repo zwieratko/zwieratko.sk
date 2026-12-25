@@ -61,7 +61,7 @@ Ak som s výsledkom spokojný, reštartujem počítač, aby sa všetky vykonané
 sudo systemctl reboot
 ```
 
-### Aktualizácia jadra/firmvéru - voliteľne
+### Aktualizácia jadra/firmvéru -- voliteľne
 
 Na vlastne riziko môžem použiť nastroj `rpi-update` určený na aktualizáciu firmvéru a jadra Linuxu.
 
@@ -194,7 +194,7 @@ sudo apt --purge autoremove
 sudo apt autoclean
 ```
 
-### Príprava na ďalšie vydanie - voliteľne
+### Príprava na ďalšie vydanie -- voliteľne
 
 Na záver môžem ešte vykonať kontrolu, nechám si vypísať zoznam odstránených balíčkov po ktorých mohlo v systéme niečo ostať (napr. konfiguračné súbory a podobne).
 

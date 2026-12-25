@@ -13,7 +13,7 @@ toc: true
 
 ## Cieľ
 
-Chcem pridať ďalšie nové hľadisko – série, na klasifikáciu / zoskupovanie príspevkov do použitej témy v generátore statických stránok [Hugo](https://gohugo.io/).
+Chcem pridať ďalšie nové hľadisko -- série, na klasifikáciu / zoskupovanie príspevkov do použitej témy v generátore statických stránok [Hugo](https://gohugo.io/).
 
 ## Riešenie
 
@@ -124,4 +124,4 @@ series:
 
 ## Zdroj
 
-- [Hugo - Create a Post Series](https://digitaldrummerj.me/hugo-post-series/)
+- [Hugo -- Create a Post Series](https://digitaldrummerj.me/hugo-post-series/)

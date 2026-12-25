@@ -21,18 +21,18 @@ Kyslý a pikantný zeleninový šalát z červenej repy a chrenu, pripravovaný 
 
 ## Suroviny
 
-- červená repa (cvikla) - 5 ks
-- chren - 1 ks
-- voda - 0,5 l
-- ocot - 0,25 l
-- soľ - 1 KL
-- cukor - 1 PL
-- drvená rasca - 0,5 KL
-- mleté čierne korenie - 0,5 KL
+- červená repa (cvikla) -- 5 ks
+- chren -- 1 ks
+- voda -- 0,5 l
+- ocot -- 0,25 l
+- soľ -- 1 KL
+- cukor -- 1 PL
+- drvená rasca -- 0,5 KL
+- mleté čierne korenie -- 0,5 KL
 
 ## Postup
 
-1. Červenú repu - cviklu skontrolujeme a poškodené časti odstránime. Celé opláchnuté buľvy vložíme do studenej vody a dáme variť, aspoň na jednu hodinu, respektíve do vtedy, pokiaľ nebude dostatočne mäkká.
+1. Červenú repu -- cviklu skontrolujeme a poškodené časti odstránime. Celé opláchnuté buľvy vložíme do studenej vody a dáme variť, aspoň na jednu hodinu, respektíve do vtedy, pokiaľ nebude dostatočne mäkká.
 2. Uvarenú cviklu necháme vychladnúť a potom ju ošúpeme.
 3. Do väčšej misy nastrúhame cviklu na požadovanú veľkosť.
 4. Ku cvikle pridáme na jemno nastrúhaný čerstvý chren podľa chuti.
@@ -41,7 +41,7 @@ Kyslý a pikantný zeleninový šalát z červenej repy a chrenu, pripravovaný 
 
 ---
 
-![Veľkonočná cvikla - strúhaný chren](velkonocna-cvikla-01.webp "Veľkonočná cvikla - strúhaný chcren (autor: zwieratko, 2023)")
+![Veľkonočná cvikla -- strúhaný chren](velkonocna-cvikla-01.webp "Veľkonočná cvikla – strúhaný chcren (autor: zwieratko, 2023)")
 
 ---
 

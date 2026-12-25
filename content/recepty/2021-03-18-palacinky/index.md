@@ -20,12 +20,12 @@ Tenký, plochý múčnik pečený na panvici s chrumkavými okrajmi plnený slad
 
 ## Suroviny
 
-- hladká múka - 400 g
-- mlieko - 800 ml
-- vajíčko - 4 ks
-- vanilkový cukor - 1 ks
-- vanilínový cukor - 1 ks
-- rum - 1 PL
+- hladká múka -- 400 g
+- mlieko -- 800 ml
+- vajíčko -- 4 ks
+- vanilkový cukor -- 1 ks
+- vanilínový cukor -- 1 ks
+- rum -- 1 PL
 - soľ
 
 ## Postup

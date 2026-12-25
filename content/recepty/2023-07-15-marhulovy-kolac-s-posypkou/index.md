@@ -64,7 +64,7 @@ Koláč z kysnutého cesta s vykôstkovanými marhuľami a vanilkovou posýpkou.
 
 ---
 
-![Marhuľový koláč s posýpkou - pred pečením](marhulovy-kolac-s-posypkou-01.webp "Koláč s posýpkou - pred pečením (autor: zwieratko, 2023)")
+![Marhuľový koláč s posýpkou -- pred pečením](marhulovy-kolac-s-posypkou-01.webp "Koláč s posýpkou – pred pečením (autor: zwieratko, 2023)")
 
 ---
 

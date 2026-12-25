@@ -37,7 +37,7 @@ Muffiny z celozrnnej ražnej múky s čokoládovo-banánovou príchuťou.
 - vanilkový extrakt -- 1 KL
 - acidofilné mlieko / kefír -- 1 hrnček
 - arašidové maslo -- 2 PL
-- čokoláda (60-70 %) -- 80 g
+- čokoláda (60--70 %) -- 80 g
 
 ## Postup
 
@@ -57,7 +57,7 @@ Muffiny z celozrnnej ražnej múky s čokoládovo-banánovou príchuťou.
 
 ---
 
-![Ražné banánové muffiny - pred pečením](razne-bananove-muffiny-01.jpg "Pred pečením (autor: zwieratko, 2021)")
+![Ražné banánové muffiny -- pred pečením](razne-bananove-muffiny-01.jpg "Pred pečením (autor: zwieratko, 2021)")
 
 ---
 

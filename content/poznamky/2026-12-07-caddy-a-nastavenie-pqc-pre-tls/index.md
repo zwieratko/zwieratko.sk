@@ -48,13 +48,13 @@ Tento mechanizmus zabezpečuje bezpečné dohodnutie spoločného šifrovacieho 
 
 Potrebujem zabezpečiť, aby pri bežnom spojení, bez vynútenia skupín, webový server dohodol s klientom odolný postkvantový mechanizmus výmeny kľúčov:
 
-- `X25519MLKEM768` (Hybrid ECDHE + PQC) – predvolený od [Caddy v2.10.0](https://github.com/caddyserver/caddy/releases/tag/v2.10.0)
-- `SecP256r1MLKEM768` (Hybrid ECDHE + PQC) – [Caddy PR #8511](https://github.com/caddyserver/caddy/pull/8511) (v čase publikovania ešte nedostupný)
-- `SecP384r1MLKEM1024` (Hybrid ECDHE + PQC) – [Caddy PR #8511](https://github.com/caddyserver/caddy/pull/8511) (v čase publikovania ešte nedostupný)
+- `X25519MLKEM768` (Hybrid ECDHE + PQC) -- predvolený od [Caddy v2.10.0](https://github.com/caddyserver/caddy/releases/tag/v2.10.0)
+- `SecP256r1MLKEM768` (Hybrid ECDHE + PQC) -- [Caddy PR #8511](https://github.com/caddyserver/caddy/pull/8511) (v čase publikovania ešte nedostupný)
+- `SecP384r1MLKEM1024` (Hybrid ECDHE + PQC) -- [Caddy PR #8511](https://github.com/caddyserver/caddy/pull/8511) (v čase publikovania ešte nedostupný)
 
-Zároveň potrebujem, aby server odmietol 256-bitové krivky (X25519, P-256 – ak nie sú kombinované s postkvantovým mechanizmom) a staré Diffie-Hellman skupiny.
+Zároveň potrebujem, aby server odmietol 256-bitové krivky (X25519, P-256 -- ak nie sú kombinované s postkvantovým mechanizmom) a staré Diffie-Hellman skupiny.
 
-Ak treba z dôvodu spätnej kompatibility (veľmi starý klient) zachovať aj staršie mechanizmy, je potrebné zabezpečiť, aby mali aspoň 384-bitové krivky (secp384r1 – 192-bitová úroveň bezpečnosti) alebo klasický DH s minimálne 3072-bitovým modulom (128-bitová bezpečnostná úroveň). Nie že by tieto mechanizmy neboli v súčasnosti dostatočne bezpečné, ale nepatria do skupiny postkvantových.
+Ak treba z dôvodu spätnej kompatibility (veľmi starý klient) zachovať aj staršie mechanizmy, je potrebné zabezpečiť, aby mali aspoň 384-bitové krivky (secp384r1 -- 192-bitová úroveň bezpečnosti) alebo klasický DH s minimálne 3072-bitovým modulom (128-bitová bezpečnostná úroveň). Nie že by tieto mechanizmy neboli v súčasnosti dostatočne bezpečné, ale nepatria do skupiny postkvantových.
 
 Aktuálny stav môžem skontrolovať bez vynútenia skupín.
 
@@ -66,7 +66,7 @@ openssl s_client \
   -brief </dev/null
 ```
 
-Vo výstupe vidím to, na čom sa dohodli server a klient, teda nie všetky možnosti, ktoré ponúka server – na to netreba zabúdať.
+Vo výstupe vidím to, na čom sa dohodli server a klient, teda nie všetky možnosti, ktoré ponúka server -- na to netreba zabúdať.
 
 Pri kontrole hľadám vo výstupe `Negotiated TLS1.3 group:` aj s nejakým odolným mechanizmom. Na dohodnutie a overenie postkvantového `X25519MLKEM768` je potrebný OpenSSL 3.5+.
 
@@ -314,6 +314,6 @@ openssl s_client \
 - [Chrome will distrust P-256 CA keys on March 15, 2027: how to check your certificate chain](https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html)
 - [Cryptographic Algorithm Plans and Recommendations](https://letsencrypt.org/2026/12/03/crypto-algorithms)
 - [Caddy: Adding Better PQC, Disabling 256-bit ECC, and Using P-384 Let's Encrypt Certificates](https://www.triplebit.org/blog/pqc-2026-caddy/)
-- [Caddy – tls](https://caddyserver.com/docs/caddyfile/directives/tls)
-- [Caddy – tls – Issuers](https://caddyserver.com/docs/caddyfile/directives/tls#issuers)
+- [Caddy -- tls](https://caddyserver.com/docs/caddyfile/directives/tls)
+- [Caddy -- tls -- Issuers](https://caddyserver.com/docs/caddyfile/directives/tls#issuers)
 - [Čo vieme o oslabení eliptických kriviek: fakty, pravdepodobnosti a hmla](https://www.root.cz/clanky/co-vieme-o-oslabeni-eliptickych-kriviek-fakty-pravdepodobnosti-a-hmla/)

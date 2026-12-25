@@ -37,4 +37,4 @@ Z tohto množstva surovín sa dá upiecť približne 22 lokší.
 
 ---
 
-![Lokše - posúchy](posuchy-1200px.jpg "Lokše - posúchy (autor: zwieratko, 2020)")
+![Lokše -- posúchy](posuchy-1200px.jpg "Lokše – posúchy (autor: zwieratko, 2020)")

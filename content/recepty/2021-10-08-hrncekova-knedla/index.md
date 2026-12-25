@@ -44,15 +44,15 @@ Vynikajúca, ale pri tom veľmi jednoduchá domáca knedľa z pečiva.
 
 ---
 
-![Hrnčeková knedľa - hrnčeky](hrncekova-knedla-01.webp "Hrnčeková knedľa - hrnčeky (autor: zwieratko, 2021)")
+![Hrnčeková knedľa -- hrnčeky](hrncekova-knedla-01.webp "Hrnčeková knedľa – hrnčeky (autor: zwieratko, 2021)")
 
 ---
 
-![Hrnčeková knedľa - pred varením](hrncekova-knedla-02.webp "Hrnčeková knedľa - pred varením (autor: zwieratko, 2021)")
+![Hrnčeková knedľa -- pred varením](hrncekova-knedla-02.webp "Hrnčeková knedľa – pred varením (autor: zwieratko, 2021)")
 
 ---
 
-![Hrnčeková knedľa - po uvarení](hrncekova-knedla-03.webp "Hrnčeková knedľa - po uvarení (autor: zwieratko, 2021)")
+![Hrnčeková knedľa -- po uvarení](hrncekova-knedla-03.webp "Hrnčeková knedľa – po uvarení (autor: zwieratko, 2021)")
 
 ---
 

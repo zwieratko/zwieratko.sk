@@ -15,7 +15,7 @@ toc: true
 
 Chcem aktualizovať serverový operačný systém Debian z verzie 11 Bullseye na najnovšiu stabilnú verziu 12 Bookworm. Aktualizáciu chcem uskutočniť počas normálnej prevádzky serveru, bez odstávky, respektíve s minimálnym časom nedostupnosti jednotlivých služieb.
 
-Debian 12 „Bookworm“ bol vydaný 10. júna 2023, posledná aktualizácia – Debian 12.2 bola uvoľnená 7. októbra.
+Debian 12 „Bookworm“ bol vydaný 10. júna 2023, posledná aktualizácia -- Debian 12.2 bola uvoľnená 7. októbra.
 
 ## Upozornenie
 

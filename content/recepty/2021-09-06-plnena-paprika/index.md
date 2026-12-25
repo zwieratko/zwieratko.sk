@@ -60,7 +60,7 @@ Zelená paprika naplnená zmesou mletého mäsa a ryže podávaná s paradajkovo
 7. Zmiešame ryžu a udusené mäso, chvíľu necháme chladnúť, aby sme mohli zmes naberať do rúk.
 8. Papriky opláchneme, odstránime poškodené časti a opatrne odrežeme aj jadrovník tak, aby ostala čo najväčšia dutá časť papriky. Snažíme sa vybrať aj všetky rebrá so semienkami.
 9. Zmesou ryže a mäsa plníme papriku, utláčame lyžicou.
-10. Plnené papriky ukladáme do hrnca ak je to možné na stojato, plniacim otvorom hore. Otvor môžeme zakryť odkrojenou časťou z ktorej sme odstránili všetky semienka. Do hrnca prilejeme vodu, ale len toľko aby bola ponorená tak maximálne polovica papriky, privedieme k varu a prikrytá dusíme 10 -- 15 minút.
+10. Plnené papriky ukladáme do hrnca ak je to možné na stojato, plniacim otvorom hore. Otvor môžeme zakryť odkrojenou časťou z ktorej sme odstránili všetky semienka. Do hrnca prilejeme vodu, ale len toľko aby bola ponorená tak maximálne polovica papriky, privedieme k varu a prikrytá dusíme 10--15 minút.
 
 ### Paradajková omáčka
 

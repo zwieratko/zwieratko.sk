@@ -61,20 +61,20 @@ Kysnutý koláč s vykôstkovanými slivkami a posýpkou.
 
 surovina | 35x35 cm | 33x23 cm
 :---:|:---:|:---:
-mlieko - ml | 200 | 124
-cukor kryštálový - PL | 1 | 1
-droždie - ks | 1 | 1
-hladká múka - g | 400 | 248
-cukor kryštálový - g | 50 | 31
-vajíčko - ks | 1 | 1
-acidofilné mlieko - ml | 60 | 37
+mlieko -- ml | 200 | 124
+cukor kryštálový -- PL | 1 | 1
+droždie -- ks | 1 | 1
+hladká múka -- g | 400 | 248
+cukor kryštálový -- g | 50 | 31
+vajíčko -- ks | 1 | 1
+acidofilné mlieko -- ml | 60 | 37
 soľ | &nbsp; | &nbsp;
-slivky vykôstkované - g | 670 | 415
-hrubá múka - g | 100 | 62
-cukor kryštálový - g | 100 | 62
-maslo - g | 100 | 62
-cukor vanilkový - ks | 1 | 1
-cukor vanilínový - ks | 1 | 1
+slivky vykôstkované -- g | 670 | 415
+hrubá múka -- g | 100 | 62
+cukor kryštálový -- g | 100 | 62
+maslo -- g | 100 | 62
+cukor vanilkový -- ks | 1 | 1
+cukor vanilínový -- ks | 1 | 1
 
 ---
 

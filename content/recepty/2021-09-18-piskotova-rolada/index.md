@@ -40,7 +40,7 @@ Hebká a šťavnatá roláda z piškótového cesta s domácim ríbezľovým dž
 5. Z bielkov a štipky soli vyšľaháme tuhý sneh.
 6. Veľmi opatrne vmiešame sneh do cesta.
 7. Cesto vylejeme na papierom na pečenie vystlaný plech, zarovnáme ho špachtličkou.
-8. Rúru predhrejeme na 150 °C a ihneď po vložení plechu teplotu zvýšime na 200 °C, rúru už viac neotvárame, pečieme 12 -- 15 minút. Či už je piškóta dokonale prepečená skúšame tradične pomocou špajle.
+8. Rúru predhrejeme na 150 °C a ihneď po vložení plechu teplotu zvýšime na 200 °C, rúru už viac neotvárame, pečieme 12--15 minút. Či už je piškóta dokonale prepečená skúšame tradične pomocou špajle.
 9. Na veľmi jemne navlhčenú, no nie mokrú utierku, preklopíme upečenú piškótu z plechu tak, aby bol papier na pečenie hore. Opatrne papier z piškóty odstránime.
 10. Pomocou utierky piškótu jemne zrolujeme do tvaru rolády a takto necháme úplne vychladnúť.
 11. Piškótu roztvoríme, natrieme džemom a opätovne zrolujeme, ale už bez utierky. Na záver môžeme roládu posypať preosiatym práškovým cukrom.

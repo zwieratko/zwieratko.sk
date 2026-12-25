@@ -320,7 +320,7 @@ Na záver skontrolujem vytvorený súbor.
 ls -l disk.raw
 ```
 
-A skomprimujem vytvorený súbor - obraz disku s čerstvo nainštalovaným OpenBSD, podľa [GCP špecifikácie](https://docs.cloud.google.com/compute/docs/import/import-existing-image#create_image_file).
+A skomprimujem vytvorený súbor -- obraz disku s čerstvo nainštalovaným OpenBSD, podľa [GCP špecifikácie](https://docs.cloud.google.com/compute/docs/import/import-existing-image#create_image_file).
 
 ```sh
 tar --format=oldgnu -Sczf openbsd-79-v2.tar.gz disk.raw
@@ -539,8 +539,8 @@ Všetky tri príkazy by mali vrátiť prázdny zoznam: `Listed 0 items.`.
 
 ## Zdroj
 
-- [GCP - About nested virtualizoation](https://docs.cloud.google.com/compute/docs/instances/nested-virtualization/overview)
-- [GCP - Create custom images](https://docs.cloud.google.com/compute/docs/images/create-custom)
-- [GCP - Manually import boot disks](https://docs.cloud.google.com/compute/docs/import/import-existing-image)
+- [GCP -- About nested virtualizoation](https://docs.cloud.google.com/compute/docs/instances/nested-virtualization/overview)
+- [GCP -- Create custom images](https://docs.cloud.google.com/compute/docs/images/create-custom)
+- [GCP -- Manually import boot disks](https://docs.cloud.google.com/compute/docs/import/import-existing-image)
 - [QEMU](https://www.qemu.org/docs/master/index.html)
 - [OpenBSD](https://www.openbsd.org/)

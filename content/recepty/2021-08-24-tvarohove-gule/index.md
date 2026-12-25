@@ -31,15 +31,15 @@ Jednoduchý a rýchly dezert z výživného tvarohu s jemnou príchuťou vanilky
 ## Postup
 
 1. V mise zmiešame tvaroh, vajíčko, vanilky a krupicu. Dôkladne premiešame, rukou vypracujeme cesto.
-2. Z cesta odoberáme približne rovnaké kusy hmoty (cca 25-30 g) a rukou tvarujeme gule. Odkladáme bokom.
-3. Vkladáme ich do osolenej, vriacej vody. Varíme 5-7 minút, pokiaľ všetky nevyplávajú na hladinu.
+2. Z cesta odoberáme približne rovnaké kusy hmoty (cca 25--30 g) a rukou tvarujeme gule. Odkladáme bokom.
+3. Vkladáme ich do osolenej, vriacej vody. Varíme 5--7 minút, pokiaľ všetky nevyplávajú na hladinu.
 4. Na sucho opražíme strúhanku, musí trošíčku zhnednúť, no nesmie sa pripáliť. Nakoniec prisypeme preosiaty práškový cukor, poriadne premiešame.
 5. V inom kastróliku prepražíme maslo.
 6. Podávame ešte teplé gule, posypaná sladkou strúhankou a poliate prepraženým maslom.
 
 ## Poznámky
 
-- z uvedeného množstva surovín je možné vyrobiť približne 15-20 gulí
+- z uvedeného množstva surovín je možné vyrobiť približne 15--20 gulí
 
 ---
 

@@ -51,7 +51,7 @@ Delikátny koláč z kysnutého cesta s plnkou zo zmesi varených zemiakov a tva
 
 1. Pripravíme si kvások. Do mierne ohriateho mlieka pridáme cukor a rozdrobíme droždie. Necháme pracovať.
 2. Do misy si preosejeme múku, pridáme soľ a sódu. Suchú zmes zľahka premiešame. Pridáme vajíčko, acidofilné mlieko a kvások. Dôkladne premiešame a miesime aspoň 10 minút. Toto cesto nemusí byť taká tuhé a gumové ako napríklad na osie hniezda, môže byť trošičku redšie.
-3. Misu s cestom prikryjeme utierkou a dáme kysnúť na teplé miesto na 40 -- 45 minút.
+3. Misu s cestom prikryjeme utierkou a dáme kysnúť na teplé miesto na 40--45 minút.
 4. Medzi tým pripravíme plnku, uvaríme zemiaky v šupke v osolenej vode.
 5. Uvarené zemiaky ošúpeme a postrúhame na jemnom strúhadle. Pridáme vajíčko, tvaroh, smotanu a na drobno nasekanú jemnú časť kôpru. Podľa chuti môžeme pridať aj opraženú cibuľku, soľ a korenie. Spracujeme rukou alebo vidličkou tak, aby sa všetky zložky plnky poriadne prepojili.
 6. Vykysnuté cesto vyklopíme rovno na olejom vytretý plech. Rukami ho roztlačíme rovnomerne po celej ploche plechu.

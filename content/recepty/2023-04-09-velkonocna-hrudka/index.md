@@ -21,12 +21,12 @@ Tradičné a typické veľkonočné jedlo z mlieka a vajec, pripravované zvyča
 
 ## Suroviny
 
-- sušené hrozienka - 30 g
-- rum - 100 ml
-- mlieko - 1 l
-- soľ - 1 KL
-- cukor - 1 PL
-- vajcia „L“ - 5 ks
+- sušené hrozienka -- 30 g
+- rum -- 100 ml
+- mlieko -- 1 l
+- soľ -- 1 KL
+- cukor -- 1 PL
+- vajcia „L“ -- 5 ks
 
 ## Postup
 

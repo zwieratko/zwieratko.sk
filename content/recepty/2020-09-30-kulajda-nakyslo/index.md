@@ -42,7 +42,7 @@ Lahodná a sýta polievka s hubami a smotanou plná rôznych chutí.
 
 Akékoľvek voľne rastúce huby zbierajte vždy len vtedy, ak ste si ich identifikáciou stopercentne istí. 
 
-Všetky druhy húb si vyžadujú poctivú a dostatočne dlhú tepelnú úpravu (minimálne 15 – 20 minút), aby boli bezpečné na konzumáciu.
+Všetky druhy húb si vyžadujú poctivú a dostatočne dlhú tepelnú úpravu (minimálne 15--20 minút), aby boli bezpečné na konzumáciu.
 
 ## Postup
 

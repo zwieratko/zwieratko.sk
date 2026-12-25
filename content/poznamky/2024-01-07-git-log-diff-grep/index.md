@@ -31,7 +31,7 @@ Chcem zosumarizovať poznatky o zobrazení histórie zmien v systéme na správu
 
 ## Riešenie
 
-Git – systém na správu verzii je komplexný a robustný systém, ktorý môže zaznamenávať všetko čo sa deje v repozitári. A preto sú potrebné aj nástroje ako tieto zmeny kontrolovať, sledovať a ďalej spracovávať.
+Git -- systém na správu verzii je komplexný a robustný systém, ktorý môže zaznamenávať všetko čo sa deje v repozitári. A preto sú potrebné aj nástroje ako tieto zmeny kontrolovať, sledovať a ďalej spracovávať.
 
 ### Zobrazenie histórie zmien
 
@@ -267,26 +267,26 @@ git grep -n -i '^mongo' $(git rev-list --all -- ./content) -- ./content
 
 Príkaz `git show` môže v systéme na správu verzii Git zobraziť objekty ako:
 
-- blob - zobrazí obsah blobu
-- tree - zobrazí zoznam objektov v tree
-- commit - zobrazí priloženú správu commitu a aj zmeny samotné
-- tag - zobrazí priloženú správu tagu a commit na ktorý odkazuje
+- blob -- zobrazí obsah blobu
+- tree -- zobrazí zoznam objektov v tree
+- commit -- zobrazí priloženú správu commitu a aj zmeny samotné
+- tag -- zobrazí priloženú správu tagu a commit na ktorý odkazuje
 
 Ako meno objektu, ktorý chcem zobraziť, môžem použiť akékoľvek platné označenie [revízie](https://git-scm.com/docs/gitrevisions):
 
 - celý alebo skrátený SHA-1 hash objektu
 - výstup z príkazu `git describe`
 - odkazujúce meno, ako napríklad main, heads/main, refs/heads/main
-- znak `@` - samostatne je to skratka pre HEAD
-- `@{n}` - n-tý predchádzajúci záznam o zmene v aktuálnej vetve
-- `vetva@{n}` - n-tý predchádzajúci záznam o zmene vo vetve "vetva"
+- znak `@` -- samostatne je to skratka pre HEAD
+- `@{n}` -- n-tý predchádzajúci záznam o zmene v aktuálnej vetve
+- `vetva@{n}` -- n-tý predchádzajúci záznam o zmene vo vetve "vetva"
 - a mnoho ďalších spôsobov zápisu
 
 Ak nie je použité žiadne meno objektu, prednastavená hodnota je HEAD, zvyčajne teda zobrazí obsah posledného záznamu o zmene (`commit`) v aktuálnej vetve (`branch`).
 
 Obsah alebo detaily o objektoch v Gite viem ešte zobraziť aj pomocou príkazu `git cat-file`.
 
-Pre mená objektov platí to isté čo vyššie. Spolu s `git cat-file` môžem použiť prepínače, napríklad `-t` - zobrazí typ objektu, `-s` - zobrazí veľkosť objektu, `-p` - zobrazí obsah objektu.
+Pre mená objektov platí to isté čo vyššie. Spolu s `git cat-file` môžem použiť prepínače, napríklad `-t` -- zobrazí typ objektu, `-s` -- zobrazí veľkosť objektu, `-p` -- zobrazí obsah objektu.
 
 ```bash
 # zobrazi info o poslednom commite
@@ -356,6 +356,6 @@ git describe --all
 
 ## Zdroj
 
-- [2.3 Git Basics - Viewing the Commit History](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History)
+- [2.3 Git Basics -- Viewing the Commit History](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History)
 - [How to grep (search through) committed code in the Git history](https://stackoverflow.com/questions/2928584/how-to-grep-search-through-committed-code-in-the-git-history)
-- [7.1 Git Tools - Revision Selection](https://git-scm.com/book/en/v2/Git-Tools-Revision-Selection)
+- [7.1 Git Tools -- Revision Selection](https://git-scm.com/book/en/v2/Git-Tools-Revision-Selection)

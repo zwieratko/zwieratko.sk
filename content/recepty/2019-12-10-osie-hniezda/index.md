@@ -50,7 +50,7 @@ Kysnutý koláč so škoricovou náplňou.
 3. Misu s cestom prikryjeme utierkou a dáme kysnúť na teplé miesto na 40--45 minút.
 4. Vykysnuté cesto vyklopíme na pomúčenú dosku. Rozvaľkáme ho na hrúbku približne pol centimetra.
 5. Na cesto rozotrieme rozpustené maslo a rovnomerne rozsypeme škoricovú zmes.
-6. Cesto zrolujeme. Ostrým nožom odkrajujeme kolieska hrubé približne 2 až 2,5 cm. Z tohto množstva surovín je možné vyrobiť približne 20-23 ks osích hniezd.
+6. Cesto zrolujeme. Ostrým nožom odkrajujeme kolieska hrubé približne 2 až 2,5 cm. Z tohto množstva surovín je možné vyrobiť približne 20--23 ks osích hniezd.
 7. Na plech si odtrhneme papier na pečenie. Naň ukladáme odkrojené kolieska. Vonkajší obvod natrieme olejom. Ukladáme na tesno vedľa seba.
 8. Rúru predhrejeme na 200 °C, vložíme plech a pečieme 15 až 20 minút.
 

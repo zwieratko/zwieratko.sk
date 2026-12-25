@@ -50,7 +50,7 @@ Zeleninová nátierka s výraznou ale príjemnou štipľavo paprikovou príchuť
 - paprika v neočistenom stave mala 1351 a 1410 g, po odstránení jadrovníka a nakrájaní -- 1131 a 1220 g
 - paradajky v neočistenom stave mali 240 a 359 g, po očistení a nakrájaní -- 228 a 334 g
 - cibuľa v neočistenom stave mala 534 g, po očistení a nakrájaní -- 455 g
-- z uvedeného množstva surovín je možné vyrobiť 6 -- 7 ks 2-decových fľaštičiek
+- z uvedeného množstva surovín je možné vyrobiť 6--7 ks 2-decových fľaštičiek
 
 ---
 

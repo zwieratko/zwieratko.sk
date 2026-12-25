@@ -268,10 +268,10 @@ Host *
 
 V adresári `~/.ssh` (*chmod 700*) sú uložené teda viaceré dôležité súbory:
 
-+ `config` (*chmod 600*) – užívateľský konfiguračný súbor OpenSSH klienta
-- OpenSSH kľúče – súkromný (*chmod 600*) a verejný (*chmod 644*)
-- `authorized_keys` (*chmod 600*) – zoznam verejných kľúčov užívateľov oprávnených sa prihlasovať
-- `known_hosts` (*chmod 600*) – zoznam adries a verejných kľúčov dôveryhodných hostiteľov
++ `config` (*chmod 600*) -- užívateľský konfiguračný súbor OpenSSH klienta
+- OpenSSH kľúče -- súkromný (*chmod 600*) a verejný (*chmod 644*)
+- `authorized_keys` (*chmod 600*) -- zoznam verejných kľúčov užívateľov oprávnených sa prihlasovať
+- `known_hosts` (*chmod 600*) -- zoznam adries a verejných kľúčov dôveryhodných hostiteľov
 
 O všetkých podrobnejšie viď nižšie.
 

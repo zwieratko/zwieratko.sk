@@ -45,7 +45,7 @@ Tortové oblátky plnené striedavo klasickou kakaovo-kávovou maslovou plnkou a
 
 ---
 
-![Plnené oblátky - plnenie](plnene-oblatky-00.webp "Plnené oblátky - plnenie (autor: zwieratko, 2023)")
+![Plnené oblátky -- plnenie](plnene-oblatky-00.webp "Plnené oblátky – plnenie (autor: zwieratko, 2023)")
 
 ---
 

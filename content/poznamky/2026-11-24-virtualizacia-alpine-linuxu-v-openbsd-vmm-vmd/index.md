@@ -28,11 +28,11 @@ Aby som mohol používať OpenBSD hypervízor vmm, musí procesor podporovať ha
 Pre oboch hlavných výrobcov CPU sú to rôzne pomenované technológie, ktoré potrebujem nájsť vo výpise:
 
 - Intel
-  - VMX - Intel VT-x
-  - EPT - Extended Page Tables
+  - VMX -- Intel VT-x
+  - EPT -- Extended Page Tables
 - AMD
-  - SVM - AMD-V
-  - RVI - Rapid Virtualization Indexing
+  - SVM -- AMD-V
+  - RVI -- Rapid Virtualization Indexing
 
 Ďalej môžem nainštalovať / aktualizovať firmware a povoliť sieťový prístup z VM do hostiteľského OS. Toto stačí vykonať raz, nastavenie ostane uložené v konfiguračných súboroch.
 
@@ -260,7 +260,7 @@ Toto je len voliteľný krok. V hostiteľskom OpenBSD.
 
 Môžem si vytvoriť kópiu disku s čerstvo nainštalovaným a nastaveným Alpine Linuxom. A konfig pre VM upravím tak, aby bootovala z kópie.
 
-Potom môžem VM spustiť - toto už by mala byť finálna verzia VM s Alpine Linuxom.
+Potom môžem VM spustiť -- toto už by mala byť finálna verzia VM s Alpine Linuxom.
 
 ```bash
 cp -v alpine-base.qcow2 alpine1.qcow2
@@ -326,5 +326,5 @@ setup-alpine -f PATH_TO_FILENAME
 
 ## Zdroj
 
-- [OpenBSD FAQ - Virtualization](https://www.openbsd.org/faq/faq16.html)
+- [OpenBSD FAQ -- Virtualization](https://www.openbsd.org/faq/faq16.html)
 - [Virtualization](https://www.openbsdhandbook.com/virtualization/)

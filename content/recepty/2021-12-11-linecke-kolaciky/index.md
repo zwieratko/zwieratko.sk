@@ -71,11 +71,11 @@ Typické krehké vianočné pečivo z múky, tuku, cukru a vaječných žĺtkov,
 
 ---
 
-![Linecké koláčiky – pred pečením](linecke-kolaciky-01.webp "Linecké koláčiky – pred pečením (autor: zwieratko, 2021)")
+![Linecké koláčiky -- pred pečením](linecke-kolaciky-01.webp "Linecké koláčiky – pred pečením (autor: zwieratko, 2021)")
 
 ---
 
-![Linecké koláčiky – výroba](linecke-kolaciky-02.webp "Linecké koláčiky – výroba (autor: zwieratko, 2021)")
+![Linecké koláčiky -- výroba](linecke-kolaciky-02.webp "Linecké koláčiky – výroba (autor: zwieratko, 2021)")
 
 ---
 

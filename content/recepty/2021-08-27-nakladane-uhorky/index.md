@@ -60,10 +60,10 @@ Domáce, chrumkavé, sterilizované uhorky v slano-pikantnom náleve. Mamkin rec
 ## Poznámky
 
 - z uvedeného množstva je možné pripraviť 5 ks fliaš s objemom 0,72 l, ktoré budú poriadne naplnené
-- uhorky sú približne 7 cm dlhé, 17 -- 20 ks na zaváraciu fľašu
+- uhorky sú približne 7 cm dlhé, 17--20 ks na zaváraciu fľašu
 - sezóna 2023:
   - z 10 kg uhoriek bolo možné pripraviť 27 ks sedemdecových zaváracích fliaš
-  - približne 17-18 uhoriek na fľašu
+  - približne 17--18 uhoriek na fľašu
   - 1 uhorka má približne 7 cm a váži 22,3 g
   - v priemere vychádza 0,37 l nálevu na zaváraciu fľašu
   - sušené čili nahradené 2 malými čili papričkami (silne pálivé, do nálevu)
@@ -76,35 +76,35 @@ Domáce, chrumkavé, sterilizované uhorky v slano-pikantnom náleve. Mamkin rec
 
 surovina | na 100 ks | na 10 kg | na 5 kg
 :---:|:---:|:---: | :---:
-voda - l | 1 | 6,75 | 3,5
-ocot - l | 0,5 | 3,4 | 1,7
-soľ - g | 50 | 337 | 170
-krištáľový cukor - PL | 2 | 13 | 6
-čierne korenie celé - ks | 20 | 135 | 67
-nové korenie celé - ks | 10 | 67 | 33
-bobkov list - ks | 4 | 27 | 15
-klinček - ks | 10 | 35 | 17
-horčičné semienko - g | 3 KL | 60 | 30
-zázvor sušený prášok - KL | 1 | 7 | 3
-čili sušené (mleté) - KL | 1 | 2 | 1
-uhorka nakladačka - ks/kg | 100 | 10 | 5
-mrkva - ks | 1 | 5 | 2
-chren - ks | - | 0,5 | 1
-cibuľa - ks | - | 2 | 2
-cesnak - hlávka | 0,5 | 2 | 1
-kôpor - zväzok | - | 1 | 1
-paprika sladká - ks | 0,5 | 1 | 1
-paprika štipľavá - ks | 0,25 | 0,5 | 0,5
-feferón - ks | 2,5 | - | -
-čili sladké - ks | - | 2 | -
+voda -- l | 1 | 6,75 | 3,5
+ocot -- l | 0,5 | 3,4 | 1,7
+soľ -- g | 50 | 337 | 170
+krištáľový cukor -- PL | 2 | 13 | 6
+čierne korenie celé -- ks | 20 | 135 | 67
+nové korenie celé -- ks | 10 | 67 | 33
+bobkov list -- ks | 4 | 27 | 15
+klinček -- ks | 10 | 35 | 17
+horčičné semienko -- g | 3 KL | 60 | 30
+zázvor sušený prášok -- KL | 1 | 7 | 3
+čili sušené (mleté) -- KL | 1 | 2 | 1
+uhorka nakladačka -- ks/kg | 100 | 10 | 5
+mrkva -- ks | 1 | 5 | 2
+chren -- ks | -- | 0,5 | 1
+cibuľa -- ks | -- | 2 | 2
+cesnak -- hlávka | 0,5 | 2 | 1
+kôpor -- zväzok | -- | 1 | 1
+paprika sladká -- ks | 0,5 | 1 | 1
+paprika štipľavá -- ks | 0,25 | 0,5 | 0,5
+feferón -- ks | 2,5 | -- | -
+čili sladké -- ks | -- | 2 | -
 
 ---
 
-![Nakladané uhorky - príprava](nakladane-uhorky-01.webp "Nakladané uhorky - príprava (autor: zwieratko, 2023)")
+![Nakladané uhorky -- príprava](nakladane-uhorky-01.webp "Nakladané uhorky – príprava (autor: zwieratko, 2023)")
 
 ---
 
-![Nakladané uhorky - dno fľaše](nakladane-uhorky-02.webp "Nakladané uhorky - dno fľaše (autor: zwieratko, 2023)")
+![Nakladané uhorky -- dno fľaše](nakladane-uhorky-02.webp "Nakladané uhorky – dno fľaše (autor: zwieratko, 2023)")
 
 ---
 

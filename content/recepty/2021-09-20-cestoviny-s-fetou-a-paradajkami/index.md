@@ -43,7 +43,7 @@ Zaujímavý a jednoduchý spôsob prípravy omáčky na cestoviny je kombinácio
 
 ---
 
-![Cestoviny s fetou a paradajkami -- suroviny](cestoviny-s-fetou-a-paradajkami-suroviny.jpg "Cestoviny s fetou a paradajkami - suroviny (autor: zwieratko, 2021)")
+![Cestoviny s fetou a paradajkami -- suroviny](cestoviny-s-fetou-a-paradajkami-suroviny.jpg "Cestoviny s fetou a paradajkami – suroviny (autor: zwieratko, 2021)")
 
 ---
 

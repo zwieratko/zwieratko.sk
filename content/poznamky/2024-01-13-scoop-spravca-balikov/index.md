@@ -1,5 +1,5 @@
 ---
-title: "Scoop - správca balíčkov"
+title: "Scoop – správca balíčkov"
 date: 2024-01-13T10:07:04+01:00
 draft: false
 description: Ako pomocou nástroja Scoop pridávať, odoberať a celkovo spravovať softvérové balíčky v prostredí operačného systému MS Windows.
@@ -77,7 +77,7 @@ scoop config proxy 127.0.0.1:3128
 
 Zoznamy softvérových balíkov, ktoré si môžem nainštalovať, sa tuná nazývajú, že `bucket`.
 
-V predvolenom nastavení `Scoop` využíva len jeden softvérový katalóg / bucket - `main`.
+V predvolenom nastavení `Scoop` využíva len jeden softvérový katalóg / bucket -- `main`.
 
 ```sh
 # zobrazi dostupne buckety/katalogy
@@ -91,14 +91,14 @@ Existuje veľké množstvo bucketov, momentálne ich stránka zobrazuje 1447, ni
 
 Prehlaď oficiálnych katalógov:
 
-- `main` - jednoduché programy, bez grafického rozhrania, slobodný softvér
-- `extras` - aplikácie, ktoré nespĺňajú kritéria pre zaradenie do bucketu main
-- `versions` - rôzne verzie programov (alfa, beta, nočné vydania, atď..)
-- `php` - prakticky všetky vydania PHP od 5.2.10 až po najnovšie
-- `nerd-fonts` - nádherné fonty vhodne obzvlášť do terminálu alebo do vývojového prostredia
-- `games` - hry a herne emulátory
-- `nirsoft` - plne priehrštie nástrojov vyvinutých Nirom Soferom
-- `java` - všetko okolo Javy (OpenJDK, Alibaba Dragonwell, Eclipse Temurin, Amazon Corretto)
+- `main` -- jednoduché programy, bez grafického rozhrania, slobodný softvér
+- `extras` -- aplikácie, ktoré nespĺňajú kritéria pre zaradenie do bucketu main
+- `versions` -- rôzne verzie programov (alfa, beta, nočné vydania, atď..)
+- `php` -- prakticky všetky vydania PHP od 5.2.10 až po najnovšie
+- `nerd-fonts` -- nádherné fonty vhodne obzvlášť do terminálu alebo do vývojového prostredia
+- `games` -- hry a herne emulátory
+- `nirsoft` -- plne priehrštie nástrojov vyvinutých Nirom Soferom
+- `java` -- všetko okolo Javy (OpenJDK, Alibaba Dragonwell, Eclipse Temurin, Amazon Corretto)
 
 V prípade záujmu môžem bucket jednoducho pridať či neskôr odstrániť.
 
@@ -115,7 +115,7 @@ scoop bucket rm nerd-fonts
 
 ### Vyhľadanie balíčkov
 
-Po pridaní softvérového katalógu môžem požadovanú aplikáciu vyhľadávať - `scoop search`.
+Po pridaní softvérového katalógu môžem požadovanú aplikáciu vyhľadávať -- `scoop search`.
 
 ```sh
 scoop search php
@@ -143,7 +143,7 @@ php8.3-nts    8.3.1   php
 php8.3        8.3.1   php
 ```
 
-Balíčky môžem vyhľadávať aj priamo stránke projektu [Scoop - Buckets](https://scoop.sh/#/buckets).
+Balíčky môžem vyhľadávať aj priamo stránke projektu [Scoop -- Buckets](https://scoop.sh/#/buckets).
 
 Ak sa požadovaná aplikácia nachádza v jednom z pridaných bucketov, môžem o nej zobraziť podrobnejšie informácie príkazom `scoop info`.
 

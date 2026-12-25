@@ -49,7 +49,7 @@ Rýchla ne pečená roláda s výraznou príchuťou lahodného gaštanového pyr
 
 ---
 
-![Nepečená roláda s gaštanovým pyré - pred rolovaním](nepecena-rolada-s-gastanovym-pyre-01.webp "Nepečená roláda s gaštanovým pyré - pred rolovaním (autor: zwieratko, 2023)")
+![Nepečená roláda s gaštanovým pyré -- pred rolovaním](nepecena-rolada-s-gastanovym-pyre-01.webp "Nepečená roláda s gaštanovým pyré – pred rolovaním (autor: zwieratko, 2023)")
 
 ---
 

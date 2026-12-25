@@ -27,35 +27,35 @@ Mäkučké bezmäsité domáce pizza slimáky z vláčneho kysnutého cesta zjem
 
 ### Kvások
 
-- mlieko - 350 ml
-- cukor kryštálový - 1 PL
-- droždie - 1 ks
+- mlieko -- 350 ml
+- cukor kryštálový -- 1 PL
+- droždie -- 1 ks
 
 ### Cesto
 
-- múka - 700 g
-- vajíčko - 1 ks
-- smotana kyslá - 100 g
-- soľ - 1 KL
+- múka -- 700 g
+- vajíčko -- 1 ks
+- smotana kyslá -- 100 g
+- soľ -- 1 KL
 - mleté korenie
 
 ### Plnka
 
-- paradajkový pretlak - 70 g
-- kečup - 5 PL
-- smotana kyslá - 100 g
-- olivy zelené - 70 g
-- cibuľa - 1 ks
+- paradajkový pretlak -- 70 g
+- kečup -- 5 PL
+- smotana kyslá -- 100 g
+- olivy zelené -- 70 g
+- cibuľa -- 1 ks
 - cesnak
 - pizza korenie
 - olivový olej
-- parmezán strúhaný - 60 g
+- parmezán strúhaný -- 60 g
 
 ## Postup
 
 1. Pripravíme si kvások. Do mierne ohriateho mlieka pridáme cukor a rozdrobíme droždie. Premiešame a necháme pracovať.
 2. Do misy si preosejeme múku, pridáme soľ a korenie. Suchú zmes zľahka premiešame. Pridáme vajíčko, smotanu a kvások. Dôkladne premiešame a miesime aspoň 10 minút.
-3. Misu s cestom prikryjeme utierkou a dáme kysnúť na teplé miesto na 30-45 minút.
+3. Misu s cestom prikryjeme utierkou a dáme kysnúť na teplé miesto na 30--45 minút.
 4. Medzi tým si pripravíme plnku. Do misky postupne pridáme všetky suroviny a poriadne premiešame. Cesnak môžeme rozdeliť tak, že časť do plnky pretlačíme a časť nakrájame na hrubšie kúsky. Olivy nakrájame na kolieska.
 5. Vykysnuté cesto vyklopíme na pomúčenú dosku. Rozdelíme ho na polovice, jednu dáme späť kysnúť a jednu rozvaľkáme na hrúbku tak pol až jeden centimeter do približne obdĺžnikového tvaru.
 6. Na cesto rozotrieme olivový olej a rovnomerne rozotrieme polovicu pripravenej plnky. Po vrchu ešte posypeme polovicou nastrúhaného parmezánu.
@@ -65,16 +65,16 @@ Mäkučké bezmäsité domáce pizza slimáky z vláčneho kysnutého cesta zjem
 
 ---
 
-![Pizzovníky - príprava cesta](pizzovniky-01.webp "Pizzovníky - príprava cesta (autor: zwieratko, 2026)")
+![Pizzovníky -- príprava cesta](pizzovniky-01.webp "Pizzovníky – príprava cesta (autor: zwieratko, 2026)")
 
 ---
 
-![Pizzovníky - krájanie](pizzovniky-02.webp "Pizzovníky - krájanie (autor: zwieratko, 2026)")
+![Pizzovníky -- krájanie](pizzovniky-02.webp "Pizzovníky – krájanie (autor: zwieratko, 2026)")
 
 ---
 
-![Pizzovníky - pred pečením](pizzovniky-03.webp "Pizzovníky - pred pečením (autor: zwieratko, 2026)")
+![Pizzovníky -- pred pečením](pizzovniky-03.webp "Pizzovníky – pred pečením (autor: zwieratko, 2026)")
 
 ---
 
-![Pizzovníky - po upečení](pizzovniky-04.webp "Pizzovníky - po upečení (autor: zwieratko, 2026)")
+![Pizzovníky -- po upečení](pizzovniky-04.webp "Pizzovníky – po upečení (autor: zwieratko, 2026)")

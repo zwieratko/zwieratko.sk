@@ -17,25 +17,25 @@ images:
  - /recepty/2026/04/segedinsky-gulas/segedinsky-gulas-02.webp
 ---
 
-Klasický segedínsky guláš v mierne upravenom rodinnom recepte, s poctivo kyslou nakladanou kapustou a smotanou – nič diétne to, žiaľ, nie je, ale chuť a vôňa sú neopakovateľné.
+Klasický segedínsky guláš v mierne upravenom rodinnom recepte, s poctivo kyslou nakladanou kapustou a smotanou -- nič diétne to, žiaľ, nie je, ale chuť a vôňa sú neopakovateľné.
 
-Aj keď ten názov zvádza, toto jedlo podľa všetkého nepochádza zo Segedínu – odtiaľ je možno len červená paprika. Pôvod jedla [Székelykáposzta](https://en.wikipedia.org/wiki/Sz%C3%A9kelyk%C3%A1poszta) vraj siaha do Budapešti. Podľa povesti ho v neskorých hodinách, keď už v hostinci nebolo iné jedlo, pripravili spisovateľovi a archivárovi Józsefovi Székelymu na jeho vlastnú žiadosť zo zvyškov perkeltu a kyslej kapusty. Pôvodný variant zrejme neobsahoval ani na Slovensku veľmi obľúbenú súčasť receptu – sladkú smotanu.
+Aj keď ten názov zvádza, toto jedlo podľa všetkého nepochádza zo Segedínu -- odtiaľ je možno len červená paprika. Pôvod jedla [Székelykáposzta](https://en.wikipedia.org/wiki/Sz%C3%A9kelyk%C3%A1poszta) vraj siaha do Budapešti. Podľa povesti ho v neskorých hodinách, keď už v hostinci nebolo iné jedlo, pripravili spisovateľovi a archivárovi Józsefovi Székelymu na jeho vlastnú žiadosť zo zvyškov perkeltu a kyslej kapusty. Pôvodný variant zrejme neobsahoval ani na Slovensku veľmi obľúbenú súčasť receptu -- sladkú smotanu.
 
 Mnohé recepty odporúčajú bravčové pliecko alebo krkovičku, no ja mám radšej menej mastné mäso a preto vrelo odporúčam bravčové karé bez kosti. Krájam ho na drobné kocky s hranou približne do 2 centimetrov.
 
 ## Suroviny
 
-- cibuľa - 2 ks
-- nakladaná kyslá kapusta - 1 kg
-- cesnak - 2 strúčiky
-- bravčové mäso - 0,7 kg
+- cibuľa -- 2 ks
+- nakladaná kyslá kapusta -- 1 kg
+- cesnak -- 2 strúčiky
+- bravčové mäso -- 0,7 kg
 - soľ
-- mleté biele alebo čierne korenie - 0,25 KL
-- drvená rasca - 0,5 KL
-- mletá červená paprika - 1 KL
-- sójová omáčka - 1 PL
-- worcesterská omáčka - 1 PL
-- smotana na varenie (10 - 12 %) - 375 - 400 g
+- mleté biele alebo čierne korenie -- 0,25 KL
+- drvená rasca -- 0,5 KL
+- mletá červená paprika -- 1 KL
+- sójová omáčka -- 1 PL
+- worcesterská omáčka -- 1 PL
+- smotana na varenie (10--12 %) -- 375--400 g
 
 ## Postup
 

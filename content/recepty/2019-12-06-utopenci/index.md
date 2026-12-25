@@ -29,7 +29,7 @@ Absolútna klasika. Špekáčiky nakladané v kyslo-pikantnom náleve. Ku pivu n
 - cukor -- 2 PL
 - čierne korenie -- 15 ks
 - nové korenie -- 10 ks
-- bobkov list -- 2-3 ks
+- bobkov list -- 2--3 ks
 - cibuľa -- 2 ks
 - kyslá uhorka -- 1 ks
 - červená paprika -- 0,5 ks

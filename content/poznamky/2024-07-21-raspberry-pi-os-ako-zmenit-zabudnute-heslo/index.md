@@ -1,5 +1,5 @@
 ---
-title: "Raspberry Pi Os - ako zmeniť zabudnuté heslo"
+title: "Raspberry Pi Os – ako zmeniť zabudnuté heslo"
 date: 2024-07-21T17:13:48+02:00
 draft: false
 description: Ako zmeniť respektíve znovu nastaviť heslo pre užívateľa operačného systému Raspbian / Raspberry Pi OS.
@@ -44,7 +44,7 @@ dwc_otg.lpm_enable=0 console=serial0,115200 console=tty1 root=PARTUUID=d6b6d6b6-
 
 Pamäťovú kartu s takto upraveným súborom, vložím späť do Raspberry Pi, je potrebné pripojiť aj monitor a klávesnicu a môžem Pi zapnúť. Spustí sa proces bootovania, ale ten by sa mal v istom kroku zastaviť.
 
-Po stlačení klávesy `enter` by sa mala zobraziť výzva operačného systému - znak mriežka.
+Po stlačení klávesy `enter` by sa mala zobraziť výzva operačného systému -- znak mriežka.
 
 Zadám postupne príkazy v presnom poradí, primountujem koreňový adresár, nastavím heslo pre požadovaného užívateľa, zapíšem zmeny do súborového systému a opätovne spustím zavádzanie OS.
 
@@ -67,7 +67,7 @@ Toto už môžem vykonať priamo na Raspberry Pi.
 sudo vi /boot/cmdline.txt
 ```
 
-Súbor by mal obsahovať jediný riadok s rôznymi parametrami, jednotlivé parametre sú oddelené medzerou, na konci riadku by mal byť ako posledný parameter `init=/bin/sh` - ten odstránim.
+Súbor by mal obsahovať jediný riadok s rôznymi parametrami, jednotlivé parametre sú oddelené medzerou, na konci riadku by mal byť ako posledný parameter `init=/bin/sh` -- ten odstránim.
 
 Na záver reštartujem Raspberry Pi.
 

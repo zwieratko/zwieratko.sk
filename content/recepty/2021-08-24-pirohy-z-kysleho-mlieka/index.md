@@ -55,15 +55,15 @@ cukor | 1/4 KL | 1 KL
 
 ---
 
-![Pirohy z kyslého mlieka - rozvaľkané cesto](pirohy-z-kysleho-mlieka-01.jpg "Rozvaľkané cesto (autor: zwieratko, 2021)")
+![Pirohy z kyslého mlieka -- rozvaľkané cesto](pirohy-z-kysleho-mlieka-01.jpg "Rozvaľkané cesto (autor: zwieratko, 2021)")
 
 ---
 
-![Pirohy z kyslého mlieka - plnenie pirohu](pirohy-z-kysleho-mlieka-02.jpg "Plnenie pirohu (autor: zwieratko, 2021)")
+![Pirohy z kyslého mlieka -- plnenie pirohu](pirohy-z-kysleho-mlieka-02.jpg "Plnenie pirohu (autor: zwieratko, 2021)")
 
 ---
 
-![Pirohy z kyslého mlieka - vyprážanie pirohov](pirohy-z-kysleho-mlieka-03.jpg "Vyprážanie pirohov (autor: zwieratko, 2021)")
+![Pirohy z kyslého mlieka -- vyprážanie pirohov](pirohy-z-kysleho-mlieka-03.jpg "Vyprážanie pirohov (autor: zwieratko, 2021)")
 
 ---
 

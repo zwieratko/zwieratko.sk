@@ -23,7 +23,7 @@ Chcem nainštalovať najnovšiu, respektíve viacero verzii programovacieho jazy
 
 ### Ubuntu z úložiska PPA
 
-Jednoduchšia metóda, ale musím dôverovať tvorcom repozitára. Potrebujem pridať PPA úložisko [“deadsnakes” team – New Python Version](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa) do `sources.list` a požadovanú verziu jazyka Python nainštalovať z neho.
+Jednoduchšia metóda, ale musím dôverovať tvorcom repozitára. Potrebujem pridať PPA úložisko [“deadsnakes” team -- New Python Version](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa) do `sources.list` a požadovanú verziu jazyka Python nainštalovať z neho.
 
 Keď ešte toto úložisko nemám medzi zdrojmi, tak najskôr si stiahnem a uložím podpisový kľúč k repozitáru.
 

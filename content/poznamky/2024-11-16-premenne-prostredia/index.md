@@ -120,7 +120,7 @@ Na zápis do konfiguračných súborov v adresári `/etc` potrebujem administrá
 Premenné prostredia môžem odstrániť vymazaním záznamu z konfiguračného súboru.
 
 Premenná prostredia môže byt deklarovaná ako nemenná a teda hodnotu takto deklarovanej premennej nemožno meniť a premennú nemožno ani odstrániť pomocou `unset`.
-V súlade s normou POSIX je možné použiť len príkaz [readonly](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html#tag_19_24) - ma predvolene globálny dosah, aj keď bude použitý vo vnútri funkcie. Bash ešte pridáva ďalší príkaz [declare](https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html#index-declare).
+V súlade s normou POSIX je možné použiť len príkaz [readonly](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html#tag_19_24) -- ma predvolene globálny dosah, aj keď bude použitý vo vnútri funkcie. Bash ešte pridáva ďalší príkaz [declare](https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html#index-declare).
 
 ```bash
 readonly pi="3.1415927"
@@ -213,9 +213,9 @@ Ak chcem nastaviť premenné prostredia trvalo a so širšou platnosťou aj pre 
 
 Pôsobnosť (`scope`) môže byť:
 
-- `Machine` – najširšia pôsobnosť, platí pre celý spustený operačný systém, premenné sú dostupné pre všetky spustené procesy, na zadanie je potrebné mať administrátorské oprávnenie
-- `User` – platí pre všetky procesy spustené užívateľom
-- `Process` – kombinácia oboch
+- `Machine` -- najširšia pôsobnosť, platí pre celý spustený operačný systém, premenné sú dostupné pre všetky spustené procesy, na zadanie je potrebné mať administrátorské oprávnenie
+- `User` -- platí pre všetky procesy spustené užívateľom
+- `Process` -- kombinácia oboch
 
 Premenné s tým istým menom, ale s užšou pôsobnosťou majú vyššiu prioritu. Ak nezadám pôsobnosť, premenná prostredia bude platná len v práve bežiacom procese a len do jeho ukončenia.
 
@@ -238,9 +238,9 @@ Premennú prostredia môžem tiež vymazať pomocou metódy triedy, priradením 
 
 ## Zdroj
 
-- [Linux - Bash Variables](https://www.gnu.org/software/bash/manual/html_node/Bash-Variables.html)
-- [Linux - Environment Variables](https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap08.html)
-- [Linux - Usage of Compgen Command in Bash](https://www.baeldung.com/linux/compgen-command-usage)
-- [Windows - about_Variables](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_variables?view=powershell-5.1)
-- [Windows - about_Environment_Variables](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_environment_variables?view=powershell-5.1)
-- [Windows - Environment Class](https://learn.microsoft.com/en-us/dotnet/api/system.environment?view=net-7.0)
+- [Linux -- Bash Variables](https://www.gnu.org/software/bash/manual/html_node/Bash-Variables.html)
+- [Linux -- Environment Variables](https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap08.html)
+- [Linux -- Usage of Compgen Command in Bash](https://www.baeldung.com/linux/compgen-command-usage)
+- [Windows -- about_Variables](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_variables?view=powershell-5.1)
+- [Windows -- about_Environment_Variables](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_environment_variables?view=powershell-5.1)
+- [Windows -- Environment Class](https://learn.microsoft.com/en-us/dotnet/api/system.environment?view=net-7.0)

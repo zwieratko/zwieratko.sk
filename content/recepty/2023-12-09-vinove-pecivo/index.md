@@ -34,7 +34,7 @@ Základný a mimoriadne jednoduchý recept na vianočné pečivo s neutrálnou c
 4. Po dôkladnom vymiesení preložíme cesto do fólie a odložíme do chladničky kľudne aj na noc.
 5. Na pomúčenej doske necháme cesto chvíľu oteplieť, len tak aby pri vaľkaní na okrajoch nepraskalo.
 6. Vykrajujeme z neho rôzne tvary podľa potreby. Ukladáme ich na plech s papierom na pečenie. Nechávame medzi nimi dostatok miesta, pri pečeni sa mierne zväčšia.
-7. Plech dáme piecť do rúry vyhriatej na 170 °C, pečieme približne 15-17 minút.
+7. Plech dáme piecť do rúry vyhriatej na 170 °C, pečieme približne 15--17 minút.
 8. Keďže je toto cesto chuťovo neutrálne, môžeme koláčiky pripraviť aj na sladko, ale aj na slano. V prípade, že chceme sladkú variantu, tak po dopečení ich obaľujeme v zmesi preosiateho práškového, vanilkového a vanilínového cukru.
 9. Po dôkladnom vychladnutí ukladáme do uzatvárateľnej nádoby.
 
@@ -47,16 +47,16 @@ Základný a mimoriadne jednoduchý recept na vianočné pečivo s neutrálnou c
 
 ---
 
-![Vínové pečivo - proces pečenia](vinove-pecivo-01.webp "Vínové pečivo - proces pečenia (autor: zwieratko, 2023)")
+![Vínové pečivo -- proces pečenia](vinove-pecivo-01.webp "Vínové pečivo – proces pečenia (autor: zwieratko, 2023)")
 
 ---
 
-![Vínové pečivo - po upečení](vinove-pecivo-02.webp "Vínové pečivo - po upečení (autor: zwieratko, 2023)")
+![Vínové pečivo -- po upečení](vinove-pecivo-02.webp "Vínové pečivo – po upečení (autor: zwieratko, 2023)")
 
 ---
 
-![Vínové pečivo - obalené v cukre](vinove-pecivo-03.webp "Vínové pečivo - obalené v cukre (autor: zwieratko, 2023)")
+![Vínové pečivo -- obalené v cukre](vinove-pecivo-03.webp "Vínové pečivo – obalené v cukre (autor: zwieratko, 2023)")
 
 ---
 
-![Vínové pečivo - slaný variant](vinove-pecivo-04.webp "Vínové pečivo - slaný variant (autor: zwieratko, 2023)")
+![Vínové pečivo -- slaný variant](vinove-pecivo-04.webp "Vínové pečivo – slaný variant (autor: zwieratko, 2023)")

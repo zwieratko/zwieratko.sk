@@ -100,7 +100,7 @@ Výstupom je zoznam nainštalovaných verzií, z ktorých je možné si jednu vy
 
 ## PHP a systemd
 
-Z PHP ma najviac zaujíma modul `php8.5-fpm.service - The PHP 8.5 FastCGI Process Manager`. Ten je v Debiane spúšťaný a riadený pomocou `systemd` – démona na správu systému.
+Z PHP ma najviac zaujíma modul `php8.5-fpm.service - The PHP 8.5 FastCGI Process Manager`. Ten je v Debiane spúšťaný a riadený pomocou `systemd` -- démona na správu systému.
 
 Môžem si zobraziť zoznam všetkých spustených inštancií `php-fpm`:
 

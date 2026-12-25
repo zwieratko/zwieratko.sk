@@ -48,7 +48,7 @@ Poskytovateľ GitLab má túto možnosť na [adrese](https://gitlab.com/projects
 - vybrať z rozbaľovacieho menu `Project URL`
 - vyplniť pole `Project slug`
 - vybrať z rozbaľovacieho menu `Project deployment target (optional)`
-- vybrať jednu z možností `Visibility level` – `Private` / `Public`
+- vybrať jednu z možností `Visibility level` -- `Private` / `Public`
 - nechať zaškrtnuté / odškrtnúť `Initialize repository with a README`
 - nechať odškrtnuté / zaškrtnúť `Enable Static Aplication Security Testing (SAST)`
 
@@ -104,9 +104,9 @@ git submodule update
 
 V novších verziách Gitu je klonovanie s vnorenými repozitármi jednoduchšie.
 
-- verzie 1.9 a vyššie – `--recursive`
-- verzie 2.8 a vyššie – `-j8` (až 8 modulov naraz)
-- verzie 2.13 a vyššie – `--recurse-submodules`
+- verzie 1.9 a vyššie -- `--recursive`
+- verzie 2.8 a vyššie -- `-j8` (až 8 modulov naraz)
+- verzie 2.13 a vyššie -- `--recurse-submodules`
 
 ```bash
 git clone --recurse-submodules -j8 git@bitbucket.org:uzivatel/repo.git adresar

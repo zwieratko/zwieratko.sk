@@ -114,7 +114,7 @@ podman container run --rm -it \
 
 ### Dedikovaný užívateľ
 
-Na plnohodnotnú prácu s kontajnermi je vhodné vytvoriť dedikovaného užívateľa - servisný účet, napríklad `svc-podman`. Štandardný príkaz [useradd](https://manpages.debian.org/trixie/passwd/useradd.8.en.html) (bez prepínača -r) mu na Debiane automaticky pridelí rozsah 65536 subUID/subGID a ponechá prihlasovanie heslom uzamknuté.
+Na plnohodnotnú prácu s kontajnermi je vhodné vytvoriť dedikovaného užívateľa -- servisný účet, napríklad `svc-podman`. Štandardný príkaz [useradd](https://manpages.debian.org/trixie/passwd/useradd.8.en.html) (bez prepínača -r) mu na Debiane automaticky pridelí rozsah 65536 subUID/subGID a ponechá prihlasovanie heslom uzamknuté.
 
 ```bash
 sudo useradd -m -s /bin/bash svc-podman
@@ -153,15 +153,15 @@ exit
 
 Očakávaný výstup je:
 
-- `uid=1001(svc-podman) gid=1001(svc-podman) groups=1001(svc-podman)` - novovytvorený užívateľ
-- `/etc/subuid:svc-podman:165536:65536` - rezervovaný blok 65536 podriadených UID
-- `/etc/subgid:svc-podman:165536:65536` - rezervovaný blok 65536 podriadených GID
-- `Runtime: crun` - nízkoúrovňový OCI runtime napísaný v jazyku C (predvolený v Debiane). V porovnaní s Go variantom runc má výrazne nižšiu spotrebu pamäte a rýchlejší štart kontajnerov
-- `Cgroups: v2` - je mechanizmus linuxového jadra, ktorý umožňuje hierarchicky obmedzovať, prideľovať a monitorovať systémové zdroje procesov a kontajnerov, najmä CPU, RAM, I/O a počet procesov
-- `Rootless: true` - potvrdenie, že na prácu s kontajnermi nie sú potrebné práva superužívateľa (root)
-- `Storage: overlay` - natívny jadrový ovládač súborového systému (OverlayFS) pre vrstvy obrazov. V Debiane 13 funguje v rootless režime priamo v jadre bez pomalšieho používateľského fuse-overlayfs
-- `Network: netavark` - moderný sieťový backend Podmanu 5 pre správu virtuálnych bridge sietí a DNS (aardvark-dns) medzi kontajnermi (samostatné kontajnery bez vlastnej siete využívajú pasta)
-- `cpu memory pids` - predvolene viem regulovať tieto druhy zdrojov pre vytvárané kontajnery
+- `uid=1001(svc-podman) gid=1001(svc-podman) groups=1001(svc-podman)` -- novovytvorený užívateľ
+- `/etc/subuid:svc-podman:165536:65536` -- rezervovaný blok 65536 podriadených UID
+- `/etc/subgid:svc-podman:165536:65536` -- rezervovaný blok 65536 podriadených GID
+- `Runtime: crun` -- nízkoúrovňový OCI runtime napísaný v jazyku C (predvolený v Debiane). V porovnaní s Go variantom runc má výrazne nižšiu spotrebu pamäte a rýchlejší štart kontajnerov
+- `Cgroups: v2` -- je mechanizmus linuxového jadra, ktorý umožňuje hierarchicky obmedzovať, prideľovať a monitorovať systémové zdroje procesov a kontajnerov, najmä CPU, RAM, I/O a počet procesov
+- `Rootless: true` -- potvrdenie, že na prácu s kontajnermi nie sú potrebné práva superužívateľa (root)
+- `Storage: overlay` -- natívny jadrový ovládač súborového systému (OverlayFS) pre vrstvy obrazov. V Debiane 13 funguje v rootless režime priamo v jadre bez pomalšieho používateľského fuse-overlayfs
+- `Network: netavark` -- moderný sieťový backend Podmanu 5 pre správu virtuálnych bridge sietí a DNS (aardvark-dns) medzi kontajnermi (samostatné kontajnery bez vlastnej siete využívajú pasta)
+- `cpu memory pids` -- predvolene viem regulovať tieto druhy zdrojov pre vytvárané kontajnery
 
 ---
 
@@ -177,8 +177,8 @@ sudo machinectl shell svc-podman@
 
 A potom v tejto relácii vytvorím dva potrebné adresáre:
 
-- `~/.config/containers/systemd` - definície [Quadletov](https://www.redhat.com/en/blog/quadlet-podman)
-- `~/volumes` - na trvalé ukladanie dát z kontajnerov/aplikácii
+- `~/.config/containers/systemd` -- definície [Quadletov](https://www.redhat.com/en/blog/quadlet-podman)
+- `~/volumes` -- na trvalé ukladanie dát z kontajnerov/aplikácii
 
 ```bash
 mkdir -p ~/.config/containers/systemd ~/volumes

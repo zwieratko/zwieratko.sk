@@ -56,13 +56,13 @@ Celý postup vykonáme pomocou jeho kľúcovej časťi, príkazu [gcloud](https:
 
 ### Overenie identity
 
-Najskôr si môžeme overiť autorizáciu - teda pod akým účtom budeme zadávať následujúce príkazy.
+Najskôr si môžeme overiť autorizáciu -- teda pod akým účtom budeme zadávať následujúce príkazy.
 
 ```sh
 gcloud auth list
 ```
 
-Odpoveď by mal byť zoznam autorizovaných Google účtov - emailov, a jeden z nich aktívny, označený hviečkou. A teda všetky následujúce príkazy budeme zadávať ako užívateľ prihlásený s touto emailovou adresou.
+Odpoveď by mal byť zoznam autorizovaných Google účtov -- emailov, a jeden z nich aktívny, označený hviečkou. A teda všetky následujúce príkazy budeme zadávať ako užívateľ prihlásený s touto emailovou adresou.
 
 ---
 
@@ -118,7 +118,7 @@ gcloud compute networks subnets describe default \
   --format="yaml(name, region, ipCidrRange, privateIpGoogleAccess)"
 ```
 
-Vo výstupe vidím názov subnetu, región, rozsah interných IP pre daný región a hlavne hodnotu parametra: [privateIpGoogleAccess: false](https://docs.cloud.google.com/sdk/gcloud/reference/compute/networks/subnets/update#--[no-]enable-private-ip-google-access) - a toto potrebujeme zmeniť na "true", čiže povoliť prístup z daného subnetu ku Google cloudovým API endpointom.
+Vo výstupe vidím názov subnetu, región, rozsah interných IP pre daný región a hlavne hodnotu parametra: [privateIpGoogleAccess: false](https://docs.cloud.google.com/sdk/gcloud/reference/compute/networks/subnets/update#--[no-]enable-private-ip-google-access) -- a toto potrebujeme zmeniť na "true", čiže povoliť prístup z daného subnetu ku Google cloudovým API endpointom.
 
 ```sh
 gcloud compute networks subnets update default \
@@ -215,7 +215,7 @@ sudo subscription-manager identity
 
 Po úspešnej registrácii môžem na plno využívať originálny RHEL 10 aj s oficiálnymi repozitármi.
 
-Celkové množstvo súčastne používaných licencii nesmie prekročiť maximálne povolené množstvo pre daný typ predplatného - v tomto konkrétnom prípade je to najviac 16 licencii.
+Celkové množstvo súčastne používaných licencii nesmie prekročiť maximálne povolené množstvo pre daný typ predplatného -- v tomto konkrétnom prípade je to najviac 16 licencii.
 
 ---
 
@@ -285,5 +285,5 @@ Všetky tri príkazy by mali vrátiť prázdny zoznam: `Listed 0 items.`.
 
 ## Zdroj
 
-- [Google Cloud CLI - gcloud Reference](https://docs.cloud.google.com/sdk/gcloud/reference)
+- [Google Cloud CLI -- gcloud Reference](https://docs.cloud.google.com/sdk/gcloud/reference)
 - [Chapter 3. Deploying a RHEL image as a Google Compute Engine instance on Google Cloud](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/deploying_and_managing_rhel_on_google_cloud/deploying-a-rhel-image-as-a-google-compute-engine-instance-on-gcp)

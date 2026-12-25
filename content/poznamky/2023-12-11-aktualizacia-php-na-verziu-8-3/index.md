@@ -84,7 +84,7 @@ Odpoveď je zoznam nainštalovaných verzií, z ktorých je možné jednu vybra�
 
 ## PHP a systemd
 
-Z PHP ma najviac zaujíma modul `php-fpm -- The PHP 8.3 FastCGI Process Manager` a ten je v Debiane spúšťaný a riadený pomocou `systemd` - démona pre správu systému.
+Z PHP ma najviac zaujíma modul `php-fpm -- The PHP 8.3 FastCGI Process Manager` a ten je v Debiane spúšťaný a riadený pomocou `systemd` -- démona pre správu systému.
 
 Môžem zobraziť zoznam všetkých spustených `php-fpm`:
 

@@ -30,7 +30,7 @@ Príkaz `apt` je vyslovene určený na prácu v terminály a nie je vhodný na p
 
 ### Aktualizácia údajov
 
-- `apt update` – aktualizuje údaje o dostupných softvérových balíčkoch
+- `apt update` -- aktualizuje údaje o dostupných softvérových balíčkoch
 
 ```bash
 sudo apt update
@@ -44,7 +44,7 @@ Spustenie vyžaduje administrátorské oprávnenie, preto je potrebné použiť 
 
 ### Informácie o balíkoch
 
-- `apt show` – zobrazí súhrne informácie o softvérovom balíčku dostupnom z nastavených úložísk.
+- `apt show` -- zobrazí súhrne informácie o softvérovom balíčku dostupnom z nastavených úložísk.
 
 ```bash
 apt show caddy
@@ -65,7 +65,7 @@ APT-Sources: https://apt.fury.io/caddy  Packages
 Description: Caddy - Powerful, enterprise-ready, open source web server with automatic HTTPS written in Go
 ```
 
-- `apt list` – zobrazí dostupné verzie zadaného balíčku
+- `apt list` -- zobrazí dostupné verzie zadaného balíčku
 
 ```bash
 apt list -a hugo
@@ -79,13 +79,13 @@ hugo/bullseye-backports 0.104.3-1~bpo11+1 amd64
 hugo/stable 0.80.0-6+b5 amd64
 ```
 
-- `apt-cache policy` – zobrazí zoznam dostupných verzii zadaného balíčku aj s prioritou repozitárov v ktorých sa nachádza.
+- `apt-cache policy` -- zobrazí zoznam dostupných verzii zadaného balíčku aj s prioritou repozitárov v ktorých sa nachádza.
 
 ```bash
 apt-cache policy hugo
 ```
 
-Systém zobrazí informáciu o verzii, ktorá už je (`Installed:`) resp. bude (`Candidate:`) nainštalovaná plus tabuľku všetkých dostupných verzii balíčku z nastavených repozitárov (jednotlivé repozitáre môžu mať nastavenú rôznu [prioritu](https://debian-handbook.info/browse/stable/sect.apt-get.html#sect.apt.priorities)). Prednosť pri inštalácii má balíček z úložiska s najvyšším číslom – najvyššou prioritou:
+Systém zobrazí informáciu o verzii, ktorá už je (`Installed:`) resp. bude (`Candidate:`) nainštalovaná plus tabuľku všetkých dostupných verzii balíčku z nastavených repozitárov (jednotlivé repozitáre môžu mať nastavenú rôznu [prioritu](https://debian-handbook.info/browse/stable/sect.apt-get.html#sect.apt.priorities)). Prednosť pri inštalácii má balíček z úložiska s najvyšším číslom -- najvyššou prioritou:
 
 ```
 hugo:
@@ -98,7 +98,7 @@ hugo:
         500 http://deb.debian.org/debian bullseye/main amd64 Packages
 ```
 
-- `apt-cache depends` – zobrazí zoznam balíčkov na ktorých je zadaný balík závislý, a teda bude potrebné ich nainštalovať spolu s ním
+- `apt-cache depends` -- zobrazí zoznam balíčkov na ktorých je zadaný balík závislý, a teda bude potrebné ich nainštalovať spolu s ním
 
 ```bash
 apt-cache depends htop
@@ -117,7 +117,7 @@ htop
 
 V predvolenom nastavení, budú balíky označené `Depends` a `Recommends` nainštalované spolu so zadaným balíkom, ostatné nie. `Suggests` označuje balíky, ktoré môžu rozšíriť funkcie požadovaného balíka, ale nie sú nevyhnutne nutné pre jeho správne fungovanie. `Enhances` označuje naopak balíky, ktorých funkcie môžu byť rozšírené zadaným balíkom. Znak zvislá čiara `|` (pipe) je vyjadrením „alebo“, teda balík na novom riadku za zvislou čiarou je alternatívou ku balíku pred čiarou. Medzi znakmi `<>` je uvedený tzv. virtuálny balík a za ním sú na odsadených riadkoch uvedené balíky poskytujúce túto činnosť.
 
-- `apt-rdepends` – podobne, ako predchádzajúci príkaz zobrazí súvisiace balíčky, ale závislosti prehľadáva rekurzívne, teda ak nejaký balík vyžaduje ďalší a ten vyžaduje zase ďalší atď., zobrazia sa takto všetky balíky (nie len priamo závislé na požadovanom balíčku).
+- `apt-rdepends` -- podobne, ako predchádzajúci príkaz zobrazí súvisiace balíčky, ale závislosti prehľadáva rekurzívne, teda ak nejaký balík vyžaduje ďalší a ten vyžaduje zase ďalší atď., zobrazia sa takto všetky balíky (nie len priamo závislé na požadovanom balíčku).
 
 ```bash
 apt-rdepends -p htop
@@ -150,7 +150,7 @@ libtinfo5
 
 ### Pridávanie balíkov
 
-- `apt install` – pridá, nainštaluje požadovaný balíček a s ním aj všetky ďalšie potrebné balíčky, ktorých závislosť je na úrovni `Depends` a `Recommends`.
+- `apt install` -- pridá, nainštaluje požadovaný balíček a s ním aj všetky ďalšie potrebné balíčky, ktorých závislosť je na úrovni `Depends` a `Recommends`.
 
 ```bash
 sudo apt install curl
@@ -174,9 +174,9 @@ apt-config dump | grep -i :install-
 
 ### Odoberanie balíkov
 
-- `apt remove` – odoberie, odinštaluje požadovaný balík
-- `apt purge` – odoberie, odinštaluje požadovaný balík a s ním odoberie aj všetky konfiguračné súbory
-- `apt autoremove` – odoberie, odinštaluje všetky balíky, ktoré boli pridané automaticky, ako závislosti pri inštalovaní iných balíčkov a medzi tým sa závislosti zmenili alebo boli tieto iné balíčky odinštalované
+- `apt remove` -- odoberie, odinštaluje požadovaný balík
+- `apt purge` -- odoberie, odinštaluje požadovaný balík a s ním odoberie aj všetky konfiguračné súbory
+- `apt autoremove` -- odoberie, odinštaluje všetky balíky, ktoré boli pridané automaticky, ako závislosti pri inštalovaní iných balíčkov a medzi tým sa závislosti zmenili alebo boli tieto iné balíčky odinštalované
 
 Taktiež všetky tieto príkazy môže vykonávať len super užívateľ, preto je ich potrebné zadávať so `sudo`.
 
@@ -184,8 +184,8 @@ Taktiež všetky tieto príkazy môže vykonávať len super užívateľ, preto 
 
 ### Aktualizácia balíkov
 
-- `apt upgrade` – všetky balíčky dostupné v novšej verzii pre inštaluje na novšiu, vyššiu verziu
-- `apt full-upgrade` – všetky balíčky dostupné v novšej verzii pre inštaluje na novšiu verziu a navyše ak to vyžadujú závislosti, tak aj pridá ďalšie nové, resp. odoberie už nepotrebné balíčky
+- `apt upgrade` -- všetky balíčky dostupné v novšej verzii pre inštaluje na novšiu, vyššiu verziu
+- `apt full-upgrade` -- všetky balíčky dostupné v novšej verzii pre inštaluje na novšiu verziu a navyše ak to vyžadujú závislosti, tak aj pridá ďalšie nové, resp. odoberie už nepotrebné balíčky
 
 Rutina, ktorú je potrebné vykonávať pravidelne a pred každým pridaním ďalšieho, nového softvérového balíčku:
 
@@ -206,8 +206,8 @@ Aj aktualizáciu môže spúšťať len administrátor systému, preto je potreb
 
 ### Čistenie lokálneho úložiska
 
-- `apt clean` – vymaže všetky inštalačné balíčky z lokálneho úložiska s výnimkou súboru `lock`, zmaže teda kompletne všetky súbory v adresároch `/var/cache/apt/archives` a `/var/cache/apt/archives/partial` okrem súboru `lock`
-- `apt autoclean` – vymaže z lokálneho úložiska tie inštalačné balíčky, ktoré už nie sú ďalej potrebné, lebo boli napríklad odinštalované alebo už bol odinštalovaný balík, ktorý bol na nich závislý
+- `apt clean` -- vymaže všetky inštalačné balíčky z lokálneho úložiska s výnimkou súboru `lock`, zmaže teda kompletne všetky súbory v adresároch `/var/cache/apt/archives` a `/var/cache/apt/archives/partial` okrem súboru `lock`
+- `apt autoclean` -- vymaže z lokálneho úložiska tie inštalačné balíčky, ktoré už nie sú ďalej potrebné, lebo boli napríklad odinštalované alebo už bol odinštalovaný balík, ktorý bol na nich závislý
 
 Tiež môže vykonať len administrátor `root`, čiže zadávať so `sudo`.
 
@@ -254,5 +254,5 @@ zgrep " installed " /var/log/dpkg.log* | wc -l
 - [Chapter 8. The Debian package management tools](https://www.debian.org/doc/manuals/debian-faq/pkgtools.en.html#apt-get)
 - [6.2. aptitude, apt-get, and apt Commands](https://debian-handbook.info/browse/stable/sect.apt-get.html)
 - [Debian Policy Manual](https://www.debian.org/doc/debian-policy/)
-- [apt(8) - Debian manpages](https://manpages.debian.org/bullseye/apt/apt.8.en.html)
-- [apt-get(8) - APT package handling utility](https://manpages.debian.org/bullseye/apt/apt-get.8.en.html)
+- [apt(8) -- Debian manpages](https://manpages.debian.org/bullseye/apt/apt.8.en.html)
+- [apt-get(8) -- APT package handling utility](https://manpages.debian.org/bullseye/apt/apt-get.8.en.html)

@@ -25,19 +25,19 @@ Nadýchaný a zdravší dezert z celozrnnej ražnej múky a kefíru, v ktorom do
 
 ( 1 hrnček = 250 ml )
 
-- celozrnná ražná múka –- 1 hrnček
+- celozrnná ražná múka -- 1 hrnček
 - polohrubá múka -- 1 hrnček
-- bezfosfátový kypriaci prášok –- 1 ks
-- sóda bikarbóna –- 1 KL
-- kakao –- 1 PL
-- citrónová kôra –- 1 KL
+- bezfosfátový kypriaci prášok -- 1 ks
+- sóda bikarbóna -- 1 KL
+- kakao -- 1 PL
+- citrónová kôra -- 1 KL
 - pomarančová kôra -- 1 KL
-- vajcia –- 2 ks
+- vajcia -- 2 ks
 - soľ
-- vanilkový cukor –- 1 ks
-- vanilínový cukor –- 1 ks
+- vanilkový cukor -- 1 ks
+- vanilínový cukor -- 1 ks
 - trstinový cukor -- 2 PL
-- acidofilné mlieko / kefír – 1 hrnček
+- acidofilné mlieko / kefír -- 1 hrnček
 - jablka (stredne veľké) -- 5 ks
 
 ## Postup
@@ -54,12 +54,12 @@ Nadýchaný a zdravší dezert z celozrnnej ražnej múky a kefíru, v ktorom do
 
 ---
 
-![Ražné jablkové muffiny - 01](razne-jablkove-muffiny-01.webp "Ražné jablkové muffiny, obr. 1 (autor: zwieratko, 2024)")
+![Ražné jablkové muffiny -- 01](razne-jablkove-muffiny-01.webp "Ražné jablkové muffiny, obr. 1 (autor: zwieratko, 2024)")
 
 ---
 
-![Ražné jablkové muffiny - 02](razne-jablkove-muffiny-02.webp "Ražné jablkové muffiny, obr. 2 (autor: zwieratko, 2024)")
+![Ražné jablkové muffiny -- 02](razne-jablkove-muffiny-02.webp "Ražné jablkové muffiny, obr. 2 (autor: zwieratko, 2024)")
 
 ---
 
-![Ražné jablkové muffiny - 03](razne-jablkove-muffiny-03.webp "Ražné jablkové muffiny, obr. 3 (autor: zwieratko, 2024)")
+![Ražné jablkové muffiny -- 03](razne-jablkove-muffiny-03.webp "Ražné jablkové muffiny, obr. 3 (autor: zwieratko, 2024)")

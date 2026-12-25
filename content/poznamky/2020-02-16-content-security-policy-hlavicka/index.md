@@ -27,13 +27,13 @@ Hlavička pomáha znížiť riziko [XSS útoku](https://cs.wikipedia.org/wiki/Cr
 
 Robí to pomocou techniky explicitného povoľovania (whitelisting) zdrojov. Hlavička na to využíva množstvo parametrov (directives) rozdelených do 5 kategórii:
 
-1. Presne vymenúva miesta odkiaľ môžu byť určité typy súborov, obsahu načítané (kategória parametrov načítania - fetch directives), teda napríklad definuje odkiaľ môže byť sťahovaný JavaScript potrebný pre správne zobrazenie obsahu stránky.
+1. Presne vymenúva miesta odkiaľ môžu byť určité typy súborov, obsahu načítané (kategória parametrov načítania -- fetch directives), teda napríklad definuje odkiaľ môže byť sťahovaný JavaScript potrebný pre správne zobrazenie obsahu stránky.
 
-2. Upravuje tiež vlastnosti dokumentu a prostredia pre ktoré sa bezpečnostná politika uplatňuje (kategória parametrov dokumentu - document directives).
+2. Upravuje tiež vlastnosti dokumentu a prostredia pre ktoré sa bezpečnostná politika uplatňuje (kategória parametrov dokumentu -- document directives).
 
-3. Určuje aj miesto kam môžu smerovať dáta alebo odkazy, alebo kde môže byť vkladaná stránka (kategória parametrov navigácie - navigation directives).
+3. Určuje aj miesto kam môžu smerovať dáta alebo odkazy, alebo kde môže byť vkladaná stránka (kategória parametrov navigácie -- navigation directives).
 
-4. Určujú tiež miesto kam sa majú posielať reporty o porušení a spôsob ako riešiť porušenie týchto pravidiel (parametre reportovania - reporting directives).
+4. Určujú tiež miesto kam sa majú posielať reporty o porušení a spôsob ako riešiť porušenie týchto pravidiel (parametre reportovania -- reporting directives).
 
 5. Parametre definované v iných dokumentoch, ktoré boli začlenené do CSP.
 
@@ -332,9 +332,9 @@ report-uri 'https://mojadomena.report-uri.com/r/d/csp/enforce'
 
 Pokúsim sa stránku načítať a zobraziť v prehliadači so zapnutým doplnkom pre vývojárov (napr. v Chrome je to DevTools). V prípade, že sa stránka pokúsila pri vykresľovaní obsahu načítať niečo aj zo zdrojov ktoré sú zakázané, tak vo vývojárskom doplnku, v časti `Konzola` uvidím chybové hlásenia typu:
 
-> Refused to load the image 'http://192.168.3.34:8080/favicon.ico' because it violates the following Content Security Policy directive: "default-src 'none'". Note that 'img-src' was not explicitly set, so 'default-src' is used as a fallback. --- (Google Chrome DevTools Console)
+> Refused to load the image 'http://192.168.3.34:8080/favicon.ico' because it violates the following Content Security Policy directive: "default-src 'none'". Note that 'img-src' was not explicitly set, so 'default-src' is used as a fallback. -- (Google Chrome DevTools Console)
 
-> Content Security Policy: Na základe nastavení stránky bolo zablokované načítanie zdroja http://192.168.3.34:8080/favicon.ico ("default-src"). --- (Konzola vo vývojárskych nástrojoch, Mozilla Firefox)
+> Content Security Policy: Na základe nastavení stránky bolo zablokované načítanie zdroja http://192.168.3.34:8080/favicon.ico ("default-src"). -- (Konzola vo vývojárskych nástrojoch, Mozilla Firefox)
 
 Z takého hlásenia zistím, že nebolo možné načítať obrázok -- favicon z koreňového adresára stránky, lebo keďže nie je nastavený parameter `img-src` použil sa ako náhradný parameter `deafult-src` a ten ma hodnotu `none` a teda nie je možné nahrávať žiaden obsah zo žiadneho zdroja.
 

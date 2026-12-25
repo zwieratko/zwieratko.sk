@@ -18,12 +18,12 @@ Tradičné pečené kurča s bohatou domácou plnkou z rožkov, pečienok a byli
 
 ## Suroviny
 
-- kurča - 1,3 kg
-- biele pečivo (staršie) - 9 ks
-- mlieko - 2,5 dl
-- vajíčko - 2 ks
-- maslo - 80 g
-- kuracie pečienky - 2 ks
+- kurča -- 1,3 kg
+- biele pečivo (staršie) -- 9 ks
+- mlieko -- 2,5 dl
+- vajíčko -- 2 ks
+- maslo -- 80 g
+- kuracie pečienky -- 2 ks
 - petržlenová vňať
 - cesnak (medvedi cesnak)
 - soľ

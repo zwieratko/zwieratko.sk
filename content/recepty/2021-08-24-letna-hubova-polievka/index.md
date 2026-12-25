@@ -32,7 +32,7 @@ images:
 - zemiaky (menšie) -- 5 ks
 - petržlen -- 1 ks
 - zeler
-- voda -- 1-1,5 l
+- voda -- 1 -- 1,5 l
 - bobkov list -- 2 ks
 - celé nové korenie -- 5 ks
 - sušená majoránka -- 1 KL
@@ -41,7 +41,7 @@ images:
 
 Akékoľvek voľne rastúce huby zbierajte vždy len vtedy, ak ste si ich identifikáciou stopercentne istí. 
 
-Všetky druhy húb si vyžadujú poctivú a dostatočne dlhú tepelnú úpravu (minimálne 15 – 20 minút), aby boli bezpečné na konzumáciu.
+Všetky druhy húb si vyžadujú poctivú a dostatočne dlhú tepelnú úpravu (minimálne 15--20 minút), aby boli bezpečné na konzumáciu.
 
 ## Postup
 
@@ -50,7 +50,7 @@ Všetky druhy húb si vyžadujú poctivú a dostatočne dlhú tepelnú úpravu (
 3. Prisypeme rascu a korenie, premiešame a ďalej krátko pražíme.
 4. Pridáme na drobno pokrájanú mrkvu a zamiešame, pridáme aj pokrájané huby a dôkladne premiešame, pražíme až kým sa huby kúsok nezmenšia.
 5. Pridáme mletú papriku, premiešame a vložíme aj zvyšnú zeleninu: pokrájané zemiaky, petržlen a zeler. Prilejeme vodu, prihodíme bobkov list aj nové korenie a prikryté privedieme k varu.
-6. Pozvoľna varíme 25-30 minút v zakrytom hrnci.
+6. Pozvoľna varíme 25--30 minút v zakrytom hrnci.
 7. Na záver môžeme dochutiť v rukách rozdrveným sušeným majoránom.
 
 ---

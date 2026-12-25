@@ -33,8 +33,8 @@ Chcem podpisovať záznamy o zmenách (`commits`) a značky (`tags`) v systéme 
 
 Na silné ([ECC](https://en.wikipedia.org/wiki/Elliptic-curve_cryptography)) kryptografické podpisovanie záznamov o zmenách budem potrebovať:
 
-- [git](https://git-scm.com/) – slobodný a otvorený systém na správu verzii, minimálne vo verzii 2.0 alebo vyššej
-- [GnuPG](https://gnupg.org/download/index.html) – kompletná a slobodná implementácia nástroja na šifrovanie a podpisovanie dát a komunikácie, minimálne vo verzii 2.1 alebo vyššej
+- [git](https://git-scm.com/) -- slobodný a otvorený systém na správu verzii, minimálne vo verzii 2.0 alebo vyššej
+- [GnuPG](https://gnupg.org/download/index.html) -- kompletná a slobodná implementácia nástroja na šifrovanie a podpisovanie dát a komunikácie, minimálne vo verzii 2.1 alebo vyššej
 
 ---
 
@@ -46,7 +46,7 @@ Spustím generovanie nového páru kľúčov:
 gpg --full-generate-key --expert
 ```
 
-Vyberiem druh kľúča `(9) ECC (sign and encrypt) *default*`, eliptickú krivku `(1) Curve 25519 *default*`, dobu platnosti kľúča, určite nevyberám `0` - neobmedzená doba, zvolím rozumnú dobu platnosti, napr. `3y`, potvrdím správnosť. Ďalej zadám meno užívateľa, emailovú adresu a komentár, opätovne je potrebné potvrdiť správnosť, nakoniec zadám ešte heslo (`passphrase` – prístupovú frázu).
+Vyberiem druh kľúča `(9) ECC (sign and encrypt) *default*`, eliptickú krivku `(1) Curve 25519 *default*`, dobu platnosti kľúča, určite nevyberám `0` -- neobmedzená doba, zvolím rozumnú dobu platnosti, napr. `3y`, potvrdím správnosť. Ďalej zadám meno užívateľa, emailovú adresu a komentár, opätovne je potrebné potvrdiť správnosť, nakoniec zadám ešte heslo (`passphrase` -- prístupovú frázu).
 
 Heslo (prístupová fráza) **musí byť dostatočne silné** a **musím si ho zapamätať**, budem ho zadávať pri každom použití kľúča. Bez znalosti hesla je nemožné používať OpenPGP kľúče!
 
@@ -66,7 +66,7 @@ Vytvorím pod kľúč, ale už len na podpisovanie:
 gpg --expert --edit-key <keyid>
 ```
 
-Zobrazí sa výzva `gpg>`, zadám `addkey`. Potom znova vyberiem druh kľúča - `(10) ECC (sign only)`, eliptickú krivku (`(1) Curve 25519 *default*`) a dobu platnosti (rovnakú, alebo kratšiu, ako má hlavný kľúč). Voľbu je potrebné dva razy opakovane potvrdiť, plus je potrebné zadať správne heslo k hlavnému kľúču. Po úspešnom vygenerovaní, proces ukončím zadaním `save`.
+Zobrazí sa výzva `gpg>`, zadám `addkey`. Potom znova vyberiem druh kľúča -- `(10) ECC (sign only)`, eliptickú krivku (`(1) Curve 25519 *default*`) a dobu platnosti (rovnakú, alebo kratšiu, ako má hlavný kľúč). Voľbu je potrebné dva razy opakovane potvrdiť, plus je potrebné zadať správne heslo k hlavnému kľúču. Po úspešnom vygenerovaní, proces ukončím zadaním `save`.
 
 Verejnú časť páru podpisových kľúčov potrebujem exportovať do textového súboru (použijem `keyid` pod kľúča, nie hlavného kľúča!):
 
@@ -214,7 +214,7 @@ Takto importovaný kľúč má neznámu mieru dôveryhodnosti (pokiaľ nie je po
 gpg --edit-key 0123456789ABCDEF
 ```
 
-Po výzve `gpg>` zadám príkaz `trust` a z ponúkaného rozsahu môžem vybrať najvyššiu mieru dôveryhodnosti – 5 (`I trust ultimately`).
+Po výzve `gpg>` zadám príkaz `trust` a z ponúkaného rozsahu môžem vybrať najvyššiu mieru dôveryhodnosti -- 5 (`I trust ultimately`).
 
 Pri inom ako mnou vydanom kľúči jeho dôveryhodnosť zvýšim tým, že ho podpíšem vlastným kľúčom.
 
@@ -226,7 +226,7 @@ gpg --lsign-key 0123456789ABCDEF
 
 ## Zdroj
 
-- [7.4 Git Tools - Signing Your Work](https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work)
+- [7.4 Git Tools -- Signing Your Work](https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work)
 - [About commit signature verification](https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification)
 - [Sign commits with GPG](https://docs.gitlab.com/ee/user/project/repository/gpg_signed_commits/)
 - [Signing Git commits with GPG keys that use modern encryption](https://dev.to/benjaminblack/signing-git-commits-with-modern-encryption-1koh)

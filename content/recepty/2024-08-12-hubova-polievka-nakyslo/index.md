@@ -24,7 +24,7 @@ Poctivá a sýta polievka zo sušených húb, fazule a zemiakov, dochutená jú�
 - olej -- 2 PL
 - maslo
 - cibuľa -- 1 ks
-- cesnak -- 3-5 strúčikov
+- cesnak -- 3--5 strúčikov
 - soľ
 - mleté čierne korenie -- 1/3 KL
 - drvená rasca -- 1 KL
@@ -41,7 +41,7 @@ Poctivá a sýta polievka zo sušených húb, fazule a zemiakov, dochutená jú�
 
 Akékoľvek voľne rastúce huby zbierajte vždy len vtedy, ak ste si ich identifikáciou stopercentne istí. 
 
-Všetky druhy húb si vyžadujú poctivú a dostatočne dlhú tepelnú úpravu (minimálne 15 – 20 minút), aby boli bezpečné na konzumáciu.
+Všetky druhy húb si vyžadujú poctivú a dostatočne dlhú tepelnú úpravu (minimálne 15--20 minút), aby boli bezpečné na konzumáciu.
 
 ## Postup
 

@@ -32,7 +32,7 @@ Poctivý domáci, jednodruhový džem z marhúľ s jemným vanilkovým nádychom
 ## Postup
 
 1. Marhule je potrebné dôkladne prebrať a očistiť, vyberieme pekné, zdravé a nie veľmi prezreté plody.
-2. Odstránime kôstku a pokrájame na malé kúsky (1-2 cm).
+2. Odstránime kôstku a pokrájame na malé kúsky (1--2 cm).
 3. Do čistého hrnca preložíme rozkrájané marhule a zasypeme ich cukrovou zmesou, premiešame čistou vareškou.
 4. Odložíme aspoň na 24 hodín do chladničky, niekoľkokrát premiešame, aspoň každé 4 hodiny.
 5. Zmes rozpusteného cukru a marhúľ rozdelíme do viacerých širších hrncov tak, aby hmota v hrnci nebola veľmi vysoko.
@@ -50,12 +50,12 @@ Poctivý domáci, jednodruhový džem z marhúľ s jemným vanilkovým nádychom
 
 ---
 
-![Marhuľový džem - plody 01](marhulovy-dzem-01.webp "Marhuľový džem - plody 01 (autor: zwieratko, 2023)")
+![Marhuľový džem -- plody 01](marhulovy-dzem-01.webp "Marhuľový džem – plody 01 (autor: zwieratko, 2023)")
 
 ---
 
-![Marhuľový džem - plody 02](marhulovy-dzem-02.webp "Marhuľový džem - plody 02 (autor: zwieratko, 2023)")
+![Marhuľový džem -- plody 02](marhulovy-dzem-02.webp "Marhuľový džem – plody 02 (autor: zwieratko, 2023)")
 
 ---
 
-![Marhuľový džem - varenie](marhulovy-dzem-03.webp "Marhuľový džem - varenie (autor: zwieratko, 2023)")
+![Marhuľový džem -- varenie](marhulovy-dzem-03.webp "Marhuľový džem – varenie (autor: zwieratko, 2023)")

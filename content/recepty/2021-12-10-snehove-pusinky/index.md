@@ -51,11 +51,11 @@ Ako pena ľahká, na povrchu jemne chrumkavá a z vnútra krehučká cukrovinka 
 
 ---
 
-![Snehové pusinky - šľahanie](snehove-pusinky-01.webp "Snehové pusinky - šľahanie (autor: zwieratko, 2021)")
+![Snehové pusinky -- šľahanie](snehove-pusinky-01.webp "Snehové pusinky – šľahanie (autor: zwieratko, 2021)")
 
 ---
 
-![Snehové pusinky - pred pečením](snehove-pusinky-02.webp "Snehové pusinky - pred pečením (autor: zwieratko, 2021)")
+![Snehové pusinky -- pred pečením](snehove-pusinky-02.webp "Snehové pusinky – pred pečením (autor: zwieratko, 2021)")
 
 ---
 

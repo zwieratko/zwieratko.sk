@@ -28,7 +28,7 @@ sudo apt update
 sudo apt install php8.3-sqlite3
 ```
 
-Ku DB celkovo (vrátane SQLite) je možné pristupovať ešte aj pomocou [PDO - The PHP Data Objects](https://www.php.net/manual/en/book.pdo.php), týmto sa nebudem teraz zaoberať.
+Ku DB celkovo (vrátane SQLite) je možné pristupovať ešte aj pomocou [PDO -- The PHP Data Objects](https://www.php.net/manual/en/book.pdo.php), týmto sa nebudem teraz zaoberať.
 
 ### Otvorenie DB
 
@@ -198,7 +198,8 @@ Nazov stlpca 	: typ 	: hodnota
 int_field 	: 1 	: 42
 float_field 	: 2 	: 1702842288.3741
 text_field 	: 3 	: nejaký text
-blob_field 	: 4 	: ��c�
+blob_field 	: 4 	: ��c
+�
 null_field 	: 5 	: 
 ```
 
@@ -323,7 +324,7 @@ catch (\SQLite3Exception $exception) {
 
 ### Transakcie
 
-V skratke, [SQLite transakcia](https://www.sqlite.org/lang_transaction.html) je podobne ako v iných DB systémoch taký druh operácie ktorý sa buď skončí celý alebo vôbec, nič medzi tým. Takže aj keď dôjde ku zlyhaniu tesne pred dokončením transakcie, tak sa systém vráti do stavu ako pred začatím transakcie - zabezpečuje to teda integritu a konzistentnosť dát v DB (veľmi zjednodušené).
+V skratke, [SQLite transakcia](https://www.sqlite.org/lang_transaction.html) je podobne ako v iných DB systémoch taký druh operácie ktorý sa buď skončí celý alebo vôbec, nič medzi tým. Takže aj keď dôjde ku zlyhaniu tesne pred dokončením transakcie, tak sa systém vráti do stavu ako pred začatím transakcie -- zabezpečuje to teda integritu a konzistentnosť dát v DB (veľmi zjednodušené).
 
 ```PHP
 $db = new SQLite3('/cesta/ku/DB/db.sqlite');

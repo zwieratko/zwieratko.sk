@@ -29,25 +29,25 @@ PostgreSQL je implementovaný v jazyku C, široko dostupný na všetkých bežn�
 
 ## Základné pojmy
 
-- `postgres` – je PostgreSQL databázový server
+- `postgres` -- je PostgreSQL databázový server
 
-- `instance` - inštancia, jedna `postgres` inštancia môže vždy spravovať len dáta jedného databázového klastra, zvyčajne načúva na porte 5432, na jednom fyzickom / virtuálnom serveri môže byť spustených viacero inštancii (musia samozrejme počúvať na rozdielnych portoch)
+- `instance` -- inštancia, jedna `postgres` inštancia môže vždy spravovať len dáta jedného databázového klastra, zvyčajne načúva na porte 5432, na jednom fyzickom / virtuálnom serveri môže byť spustených viacero inštancii (musia samozrejme počúvať na rozdielnych portoch)
 
-- `database cluster` – databázový klaster - kolekcia viacerých databáz spravovaná jednou inštanciou PostgreSQL databázového servera
+- `database cluster` -- databázový klaster -- kolekcia viacerých databáz spravovaná jednou inštanciou PostgreSQL databázového servera
 
-- `database` – databáza, kolekcia viacerých schém, ktoré obsahujú všetky potrebné databázové objekty, ako sú napríklad tabuľky či pohľady
+- `database` -- databáza, kolekcia viacerých schém, ktoré obsahujú všetky potrebné databázové objekty, ako sú napríklad tabuľky či pohľady
 
-- `scheme` – schéma, kolekcia navzájom súvisiacich a sa dopĺňajúcich databázových objektov ako sú napríklad tabuľky, indexy, pohľady, funkcie a tak ďalej, schému môžeme považovať za niečo ako menný priestor
+- `scheme` -- schéma, kolekcia navzájom súvisiacich a sa dopĺňajúcich databázových objektov ako sú napríklad tabuľky, indexy, pohľady, funkcie a tak ďalej, schému môžeme považovať za niečo ako menný priestor
 
-- `relation` – relácia či vzťah, základné zoskupenie dát pri relačných databázach, tabuľka v podaní PostgreSQL
+- `relation` -- relácia či vzťah, základné zoskupenie dát pri relačných databázach, tabuľka v podaní PostgreSQL
 
-- `tuple` – podľa cambridgeského slovníka je to dátová štruktúra ktorá je zložená z niekoľkých častí, v terminológii PostgreSQL je to jeden riadok alebo záznam v tabuľke
+- `tuple` -- podľa cambridgeského slovníka je to dátová štruktúra ktorá je zložená z niekoľkých častí, v terminológii PostgreSQL je to jeden riadok alebo záznam v tabuľke
 
-- `attribute` – atribút, jedna časť dátovej štruktúry, stĺpec v tabuľke alebo pole v riadku v prípade PostgreSQL
+- `attribute` -- atribút, jedna časť dátovej štruktúry, stĺpec v tabuľke alebo pole v riadku v prípade PostgreSQL
 
 ---
 
-![PostgreSQL - základné pojmy](postgresql-zakladne-pojmy.jpg)
+![PostgreSQL -- základné pojmy](postgresql-zakladne-pojmy.jpg)
 
 ---
 
@@ -361,7 +361,7 @@ sudo systemctl start postgresql-16
 
 ## Pripojenie ku DB
 
-Ku spustenému PostgreSQL serveru sa môžem pripojiť pomocou klienta [psql](https://www.postgresql.org/docs/current/app-psql.html) - PostgreSQL interaktívny terminál. Mal by sa nainštalovať ako závislosť pri inštalovaní serveru. Môžem ho však v prípade potreby nainštalovať aj samostatne.
+Ku spustenému PostgreSQL serveru sa môžem pripojiť pomocou klienta [psql](https://www.postgresql.org/docs/current/app-psql.html) -- PostgreSQL interaktívny terminál. Mal by sa nainštalovať ako závislosť pri inštalovaní serveru. Môžem ho však v prípade potreby nainštalovať aj samostatne.
 
 ```sh
 # OS Debian / Ubuntu
@@ -381,12 +381,12 @@ psql
 Ak potrebujem klienta spustiť z iného stroja než na akom je spustený PostgreSQL server:
 
 - pri klientovi musím s prepínačom `-h` nastaviť adresu servera
-- v konfiguračnom súbore `postgresql.conf` musím nastaviť IP adresu na ktorej bude server prijímať spojenie (alebo `*` - bude prijímať spojenie na všetkých dostupných adresách)
-  - `/etc/postgresql/16/main/postgresql.conf` - nainštalované z repozitára
-  - `/var/lib/postgresql/data/postgresql.conf` - v kontajneri
+- v konfiguračnom súbore `postgresql.conf` musím nastaviť IP adresu na ktorej bude server prijímať spojenie (alebo `*` -- bude prijímať spojenie na všetkých dostupných adresách)
+  - `/etc/postgresql/16/main/postgresql.conf` -- nainštalované z repozitára
+  - `/var/lib/postgresql/data/postgresql.conf` -- v kontajneri
 - v ďalšom konfiguračnom súbore na serveri, `pg_hba.conf` musí byť nastavený spôsob overenia identity pre daný typ pripojenia
-  - `/etc/postgresql/16/main/pg_hba.conf` - nainštalované z repozitára
-  - `/var/lib/postgresql/data/pg_hba.conf` - v kontajneri
+  - `/etc/postgresql/16/main/pg_hba.conf` -- nainštalované z repozitára
+  - `/var/lib/postgresql/data/pg_hba.conf` -- v kontajneri
 
 ```sh
 # ak PostgreSQL bezi na stroji s IP 172.26.170.30

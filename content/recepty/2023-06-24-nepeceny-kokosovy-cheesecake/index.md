@@ -31,7 +31,7 @@ Nepečený vanilkový cheesecake s mierne kokosovou príchuťou, neskutočne nad
 - syr „Mascarpone“ -- 500 g
 - cukor práškový -- 100 g
 - čokoláda biela -- 200 g
-- kokos sušený strúhaný - 50 g
+- kokos sušený strúhaný -- 50 g
 
 ## Postup
 

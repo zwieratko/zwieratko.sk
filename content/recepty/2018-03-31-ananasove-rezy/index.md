@@ -62,7 +62,7 @@ Piškóta s vanilkovým krémom, kúskami ananásu a ananásovým želé.
 3. Žĺtky, cukor, vanilkový aj vanilínový cukor a olej poriadne miešame až dokým sa kryštálový cukor úplne nerozpustí.
 4. Pridáme preosiatu múku a miešame.
 5. Po častiach pridávame sneh. Primiešavame ho už len pozvoľna.
-6. Hmotu vylejeme na vymastený a pomúčený plech. Dáme piecť do rúry predhriatej na 200 °C na 15-20 minút.
+6. Hmotu vylejeme na vymastený a pomúčený plech. Dáme piecť do rúry predhriatej na 200 °C na 15--20 minút.
 7. Po upečení vyberieme z rúry a necháme vychladnúť.
 
 ### Krém

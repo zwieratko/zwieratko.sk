@@ -46,11 +46,11 @@ Delikátne domáce chrumkavé rožky z kysnutého cesta.
 
 ---
 
-![Pivné rožky - rozvaľkané cesto](pivne-rozky-01-1200px.jpg "Rozvaľkané cesto (autor: zwieratko, 2021)")
+![Pivné rožky -- rozvaľkané cesto](pivne-rozky-01-1200px.jpg "Rozvaľkané cesto (autor: zwieratko, 2021)")
 
 ---
 
-![Pivné rožky - ušúľaný rožok](pivne-rozky-02-1200px.jpg "Ušúľaný rožok (autor: zwieratko, 2021)")
+![Pivné rožky -- ušúľaný rožok](pivne-rozky-02-1200px.jpg "Ušúľaný rožok (autor: zwieratko, 2021)")
 
 ---
 

@@ -24,15 +24,15 @@ Podľa [Krátkeho slovníka slovenského jazyka 4 z r. 2003.](https://slovnik.ju
 
 ## Suroviny
 
-- vajcia (M/L) - 5 ks
-- kryštálový cukor - 5 PL
-- vanilkový cukor - 1 ks
-- vanilínový cukor - 1 ks
-- teplá voda - 5 PL
-- rastlinný olej - 2 PL
-- múka hladká - 5 PL
-- prášok do pečova - 1 ks
-- citrónová kôra - 1 ks
+- vajcia (M/L) -- 5 ks
+- kryštálový cukor -- 5 PL
+- vanilkový cukor -- 1 ks
+- vanilínový cukor -- 1 ks
+- teplá voda -- 5 PL
+- rastlinný olej -- 2 PL
+- múka hladká -- 5 PL
+- prášok do pečova -- 1 ks
+- citrónová kôra -- 1 ks
 
 ## Postup
 
@@ -47,22 +47,22 @@ Podľa [Krátkeho slovníka slovenského jazyka 4 z r. 2003.](https://slovnik.ju
 9. Takto pripravené cesto vylejeme do bábovkovej formy vymastenej maslom a vysypanej múkou.
 10. Dáme piecť do rúry predhriatej na 150 stupňov a ihneď po vložení teplotu zvýšime na 200 stupňov.
 11. Pečieme podľa možností bez otvárania rúry aspoň 18 až 20 minút.
-12. Kvalitu a dostatočnosť upečenia kontrolujeme tradične špajľou – po vytiahnutí musí zostať úplne suchá.
+12. Kvalitu a dostatočnosť upečenia kontrolujeme tradične špajľou -- po vytiahnutí musí zostať úplne suchá.
 13. Po dopečení vyklopíme bábovku na väčší plochý tanier. Môžeme dozdobiť a dochutiť práškovým cukrom.
 
 ## Poznámky
 
-- Vajcia mali hmotnosť v rozpetí 62-65 g, takže vážne také statné M-ka, alebo biedne L-ka 🤣.
-- Hladká múka môže byť napríklad aj Babičkina voľba - hladká múka na piškótové cesto, ale kľudne aj polohrubá 😉.
+- Vajcia mali hmotnosť v rozpetí 62--65 g, takže vážne také statné M-ka, alebo biedne L-ka 🤣.
+- Hladká múka môže byť napríklad aj Babičkina voľba -- hladká múka na piškótové cesto, ale kľudne aj polohrubá 😉.
 - Citrónová kôra môže byť aj čerstvo nastrúhaná z dôkladne umytých citrónov ale vynikajúco poslúži aj sušená. Dôležité je aby tam bola, toto je ta tajná prísada.
 
 ---
 
-![Bábovka - pred pečením](babovka-01.webp "Bábovka - pred pečením (autor: zwieratko, 2026)")
+![Bábovka -- pred pečením](babovka-01.webp "Bábovka – pred pečením (autor: zwieratko, 2026)")
 
 ---
 
-![Bábovka - po upečení](babovka-02.webp "Bábovka - po upečení (autor: zwieratko, 2026)")
+![Bábovka -- po upečení](babovka-02.webp "Bábovka – po upečení (autor: zwieratko, 2026)")
 
 ---
 

@@ -22,8 +22,8 @@ Konkrétne je to voľne dostupná verzia: `Oracle AI Database 26ai Free`.
 
 Oracle ponúka túto DB okrem iného aj ako obraz kontajnera v dvoch variantoch:
 
-- *Full* – kompletná verzia
-- *Lite* – odľahčená verzia vhodná pre CI/CD alebo aplikácie, ktoré nepotrebujú všetky vlastnosti
+- *Full* -- kompletná verzia
+- *Lite* -- odľahčená verzia vhodná pre CI/CD alebo aplikácie, ktoré nepotrebujú všetky vlastnosti
 
 ---
 
@@ -225,7 +225,7 @@ Ešte stále ako dedikovaný užívateľ `svc-podman`, pod ktorým sa kontajnery
 podman exec -it oracle26 sqlplus sys/oracle@FREEPDB1 as sysdba
 ```
 
-Ak sa chcem pripojiť ku DB ako bežný užívateľ, potrebujem na to klienta. Napríklad rovno od Oracle – sqlcl, a opäť ako kontajner.
+Ak sa chcem pripojiť ku DB ako bežný užívateľ, potrebujem na to klienta. Napríklad rovno od Oracle -- sqlcl, a opäť ako kontajner.
 
 Pozriem, aké verzie sú dostupné.
 

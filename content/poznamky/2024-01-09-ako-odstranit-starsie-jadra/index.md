@@ -1,5 +1,5 @@
 ---
-title: "Debian - ako odstrániť staršie jadrá"
+title: "Debian – ako odstrániť staršie jadrá"
 date: 2024-01-09T13:12:46+01:00
 draft: false
 description: Ako bezpečne odstrániť staršie jadrá v prostredí operačného systému Debian / Ubuntu.
@@ -30,13 +30,13 @@ Nesprávne alebo nepresne zadané príkazy, či príkazy zadané v nesprávnom p
 
 Najskôr potrebujem zistiť ktoré jadrá vlastne sú v systéme nainštalovane.
 
-Môžem to urobiť pomocou nástroja na správu softvérových balíčkov - `apt`.
+Môžem to urobiť pomocou nástroja na správu softvérových balíčkov -- `apt`.
 
 ```bash
 apt list --installed | grep linux-image
 ```
 
-Alebo to isté, ale pomocou nástroja na správu balíčkov - `dpkg`. Prečo sa grepuje 'i', vid nižšie.
+Alebo to isté, ale pomocou nástroja na správu balíčkov -- `dpkg`. Prečo sa grepuje 'i', vid nižšie.
 
 ```bash
 dpkg --list | grep linux-image | grep '^i'
@@ -58,11 +58,11 @@ Prvé písmeno zobrazuje čo je očakávaný stav balíčku, druhé písmeno zas
 
 Teda napríklad najbežnejšie dvoj kombinácie sú:
 
-- `ii` - balíček by mal byť a aj je nainštalovaný
+- `ii` -- balíček by mal byť a aj je nainštalovaný
   - vykonané pomocou `apt install` alebo `dpkg -i`
-- `rc` - balíček by mal byť odinštalovaný, ale ostali po ňom konfigy
+- `rc` -- balíček by mal byť odinštalovaný, ale ostali po ňom konfigy
   - výsledok po `apt remove` alebo `dpkg -r`
-- `pn` - balíček by mal byť kompletne odstránený, nie je nainštalovaný vôbec
+- `pn` -- balíček by mal byť kompletne odstránený, nie je nainštalovaný vôbec
   - výsledok po `apt purge` alebo `dpkg -P`
 
 Môžem si ešte nechať zobraziť zoznam jadier, z ktorých môžem nabootovať operačný systém.
@@ -97,4 +97,4 @@ Pri korektnom odstránení jadier a s nimi súvisiacich balíčkov dôjde aj ku 
 
 ## Zdroj
 
-- [Debian manpage - dpkg](https://manpages.debian.org/bookworm/dpkg/dpkg.1.en.html)
+- [Debian manpage -- dpkg](https://manpages.debian.org/bookworm/dpkg/dpkg.1.en.html)

@@ -53,16 +53,16 @@ hugo --enableGitInfo --minify --buildDrafts
 
 Jednotlivé položky majú samo vysvetľujúce názvy, využijem len prvé dva.
 
-- `date` – dátum a čas vytvorenia príspevku, bude doplnený v poradí:
-	- `date` – dátum a čas uvedený v záhlaví (`frontmatter`) príspevku
-	- `publishDate` – ak nebude uvedený `date`
-	- `lastmod` – použije sa ak nebude v záhlaví ani `publishDate`
+- `date` -- dátum a čas vytvorenia príspevku, bude doplnený v poradí:
+	- `date` -- dátum a čas uvedený v záhlaví (`frontmatter`) príspevku
+	- `publishDate` -- ak nebude uvedený `date`
+	- `lastmod` -- použije sa ak nebude v záhlaví ani `publishDate`
 
-- `lastmod` – dátum a čas poslednej zmeny príspevku:
-	- `lastmod` – použije sa údaj uvedený v záhlaví príspevku
-	- `:git` – ak nebude v záhlaví uvedený `lastmod` použije sa údaj z Gitu
-	- `date` – ak nebude dostupný údaj z Gitu, použije sa `date` v záhlaví
-	- `publishDate` – ak nebude uvedený ani `date` v záhlaví príspevku
+- `lastmod` -- dátum a čas poslednej zmeny príspevku:
+	- `lastmod` -- použije sa údaj uvedený v záhlaví príspevku
+	- `:git` -- ak nebude v záhlaví uvedený `lastmod` použije sa údaj z Gitu
+	- `date` -- ak nebude dostupný údaj z Gitu, použije sa `date` v záhlaví
+	- `publishDate` -- ak nebude uvedený ani `date` v záhlaví príspevku
 
 Čas vytvorenia je štandardne uvedený v záhlaví príspevku (`frontmatter`), záznam vzniká automaticky pri vytváraní príspevku. A pokiaľ je projekt v Gite, tak čas poslednej zmeny sa získa z histórie záznamov o zmene v repozitári. Takže obe hodnoty budú dopĺňané automaticky.
 
@@ -102,7 +102,7 @@ Takže po každom odoslaní zmien do úložiska (`git push`) a následne spusten
 
 ## Zdroj
 
-- [Git Info Variables – Hugo](https://gohugo.io/variables/git/)
-- [Page Variables – Hugo](https://gohugo.io/variables/page/)
-- [.Format – Hugo](https://gohugo.io/functions/format/)
+- [Git Info Variables -- Hugo](https://gohugo.io/variables/git/)
+- [Page Variables -- Hugo](https://gohugo.io/variables/page/)
+- [.Format -- Hugo](https://gohugo.io/functions/format/)
 - [Problems with GitInfo in CI](https://discourse.gohugo.io/t/problems-with-gitinfo-in-ci/22480)

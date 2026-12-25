@@ -49,7 +49,7 @@ Starý, pôvodný rodinný recept na výrobu základnej piškóty s maslovou kak
 5. Z bielkov a štipky soli vyšľaháme tuhý sneh.
 6. Veľmi opatrne vmiešame sneh do cesta.
 7. Cesto vylejeme do vymastenej a múkou vysypanej formy, zarovnáme ho špachtličkou.
-8. Rúru predhrejeme na 150 °C a ihneď po vložení formy teplotu zvýšime na 200 °C, rúru už viac neotvárame, pečieme 20 -- 25 minút. Či už je korpus dokonale prepečený skúšame tradične pomocou špajle.
+8. Rúru predhrejeme na 150 °C a ihneď po vložení formy teplotu zvýšime na 200 °C, rúru už viac neotvárame, pečieme 20--25 minút. Či už je korpus dokonale prepečený skúšame tradične pomocou špajle.
 9. V mise vyšľaháme zmäknuté maslo s preosiatym práškovým cukrom.
 10. Pridáme preosiate kakao a pokračujeme v miešaní.
 11. V mlynčeku na kávu zomelieme kávové zrná, ktoré potom preosejeme do plnky a zamiešame.
@@ -63,7 +63,7 @@ Starý, pôvodný rodinný recept na výrobu základnej piškóty s maslovou kak
 
 ---
 
-![Piškóta s kakaovou plnkou - výroba](piskota-s-kakaovou-plnkou-01.jpg "Výroba piškóty s kakaovou plnkou (autor: zwieratko, 2021)")
+![Piškóta s kakaovou plnkou -- výroba](piskota-s-kakaovou-plnkou-01.jpg "Výroba piškóty s kakaovou plnkou (autor: zwieratko, 2021)")
 
 ---
 

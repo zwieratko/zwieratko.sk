@@ -21,11 +21,11 @@ Nie len vianočná, sladká pochúťka pripravená z karamelizovaného cukru, ma
 
 ## Suroviny
 
-- cukor kryštálový - 125 g
-- maslo - 125 g
-- zahustené sladené mlieko „Salko“ - 1/2 plechovky (cca 200 g)
-- vlašské orechy - 125 g
-- oblátky - 3 ks
+- cukor kryštálový -- 125 g
+- maslo -- 125 g
+- zahustené sladené mlieko „Salko“ -- 1/2 plechovky (cca 200 g)
+- vlašské orechy -- 125 g
+- oblátky -- 3 ks
 
 ## Postup
 

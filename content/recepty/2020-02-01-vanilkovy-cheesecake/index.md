@@ -37,6 +37,6 @@ Vynikajúci pečený vanilkový koláčik zo sušienok a syru „Mascarpone“.
 6. Pridáme mascarpone a miešame, ale už len na nízke otáčky. Aby sa zložky dôkladne prepojili.
 7. Na záver pridáme ešte kyslú smotanu a taktiež miešame už len na pomalých otáčkach.
 8. Hmotu vylejeme do formy na predpečený korpus. Pár krát s formou buchneme o stôl aby sa vzniknuté bublinky vzduchu dostali na povrch.
-9. Dáme piecť do rúry na 160 °C na 55-60 minút. Pred koncom pečenia bude mať hmota tendenciu stúpať. Upečený koláč by nemal mať veľmi zhnednutý povrch. Počas pečenia sa snažíme rúru neotvárať.
+9. Dáme piecť do rúry na 160 °C na 55--60 minút. Pred koncom pečenia bude mať hmota tendenciu stúpať. Upečený koláč by nemal mať veľmi zhnednutý povrch. Počas pečenia sa snažíme rúru neotvárať.
 10. Po dopečení sa snažíme rúru len vypnúť, ale podľa možností stále neotvárať. Koláč necháme pomaly chladnúť vo vypnutej rúre aspoň pol hodiny.
 11. Po úplnom vychladnutí preložíme cheesecake do chladničky na pár hodín. Podáva sa studený.

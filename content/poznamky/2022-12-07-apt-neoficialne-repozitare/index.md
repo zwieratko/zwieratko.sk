@@ -48,12 +48,12 @@ sudo gpg --dearmor -o /usr/share/keyrings/kluc.gpg
 
 Následne potrebujem vytvoriť záznam v [zoznamoch](https://manpages.debian.org/bullseye/apt/sources.list.5.en.html) použitých zdrojov pre nový repozitár. Na výber mám dve možnosti, ako môžem pridať záznam v podobe novovytvoreného súboru v adresári `/etc/apt/sources.list.d/`:
 
-- `nazov_repozitara.list` – pôvodný, jednoriadkový záznam:
+- `nazov_repozitara.list` -- pôvodný, jednoriadkový záznam:
 ```
 deb [signed-by=/usr/share/keyrings/deb.sury.org-php.gpg] https://packages.sury.org/php/ buster main
 ```
 
-- `nazov_repozitara.sources` – novší, viacriadkový záznam (Deb822):
+- `nazov_repozitara.sources` -- novší, viacriadkový záznam (Deb822):
 ```
 Types: deb
 URIs: https://packages.sury.org/php/
@@ -96,7 +96,7 @@ uid           [ unknown] Gerardo Orellana <goaccess@prosoftcorp.com>
 sub   rsa3072 2020-05-17 [E]
 ```
 
-Na identifikáciu kľúča, ktorý chcem zmazať potrebujem jeho „odtlačok prsta“ – riadok medzi riadkami začínajúcimi s `pub` a `uid`, je to 10 skupín po 4 znaky vrátane medzier, alebo postačuje aj posledných 8 znakov bez medzery (`keyID`):
+Na identifikáciu kľúča, ktorý chcem zmazať potrebujem jeho „odtlačok prsta“ -- riadok medzi riadkami začínajúcimi s `pub` a `uid`, je to 10 skupín po 4 znaky vrátane medzier, alebo postačuje aj posledných 8 znakov bez medzery (`keyID`):
 
 ```bash
 sudo apt-key del "C03B 4888 7D5E 56B0 4671  5D32 97BD 1A01 3344 9C3D"

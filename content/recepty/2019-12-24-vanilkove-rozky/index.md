@@ -44,9 +44,9 @@ Krehké vianočné pečivo s príjemnou vanilkovo-orieškovou chuťou.
 2. Do misy si preosejeme hladkú múku (napríklad Babičkina na krehké pečivo) a práškový cukor.
 3. Pridáme pomleté lieskové oriešky, vanilkový aj vanilínový cukor a premiešame.
 4. Do suchej zmesi pridáme na kúsky pokrájanú a zmäknutú Heru. Rukou vypracujeme cesto. Na noc odložíme do chladničky.
-5. Z cesta odoberieme menšie kusy a na zľahka pomúčenej doske ušúľame zhruba 1 – 1,5 cm hrubý valec. Z neho nakrájame rovnaké asi 5–6 cm dlhé kúsky.
+5. Z cesta odoberieme menšie kusy a na zľahka pomúčenej doske ušúľame zhruba 1 -- 1,5 cm hrubý valec. Z neho nakrájame rovnaké asi 5--6 cm dlhé kúsky.
 6. Z kúskov cesta tvarujeme rožteky, tie potom ukladáme na plech.
-7. Dáme piecť na 12 až 14 minút do rúry predhriatej na 180–200 °C. Zvrchu by mali ostať svetlé, po okrajoch a zo spodnej strany mierne hnedé. Musíme dávať pozor, aby sme ich príliš nevysušili.
+7. Dáme piecť na 12 až 14 minút do rúry predhriatej na 180--200 °C. Zvrchu by mali ostať svetlé, po okrajoch a zo spodnej strany mierne hnedé. Musíme dávať pozor, aby sme ich príliš nevysušili.
 8. Po upečení obaľujeme v zmesi preosiateho práškového, vanilkového a vanilínového cukru.
 9. Po dôkladnom vychladnutí ukladáme do uzatvárateľnej nádoby.
 

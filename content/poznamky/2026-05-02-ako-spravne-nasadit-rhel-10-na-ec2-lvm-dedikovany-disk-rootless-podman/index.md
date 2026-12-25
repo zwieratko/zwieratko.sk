@@ -66,7 +66,7 @@ Nastavím všetky premenné s hodnotami potrebnými pre nasadenie EC2.
 Minimálne sú to:
 - Id obrazu najnovšieho vydania RHEL 10.1, alebo konkrétne id podľa výberu
 - Id dvoch SG, jedna pre internú komunikáciu medzi zdrojmi a druhá pre externé pripojenie cez ssh
-- zoznam diskov, opäť dva, jeden pre OS a druhý pre data/kontajnery - nesmiem sa nechať zmiasť názvami v premennej: `sda1` a `sdb`, disky po vytvorení VM budú v systéme nazvané ako `nvme0n1` a `nvme1n1`
+- zoznam diskov, opäť dva, jeden pre OS a druhý pre data/kontajnery -- nesmiem sa nechať zmiasť názvami v premennej: `sda1` a `sdb`, disky po vytvorení VM budú v systéme nazvané ako `nvme0n1` a `nvme1n1`
 - krátky náhodny reťazec na rozlíšenie inštancií, ak by sa nasadzovali viac ako jedna
 
 ```sh
@@ -215,9 +215,9 @@ sudo reboot
 
 ### LVM
 
-Predvolená veľkosť OS disku pre RHEL je len 10GB, ja som ju mierne zvýšil na 20GB. Obrazy kontajnerov a aj iné užívateľské dáta chcem ukladať na úplne iný disk. Na úvod bude mať ten druhý disk tiež 20GB a bude pripojený ako LVM - teda bude ho možné jednoducho podľa potreby zväčšovať, dopĺňať ďalšími diskami a podobne.
+Predvolená veľkosť OS disku pre RHEL je len 10GB, ja som ju mierne zvýšil na 20GB. Obrazy kontajnerov a aj iné užívateľské dáta chcem ukladať na úplne iný disk. Na úvod bude mať ten druhý disk tiež 20GB a bude pripojený ako LVM -- teda bude ho možné jednoducho podľa potreby zväčšovať, dopĺňať ďalšími diskami a podobne.
 
-Začnem tým, že si overím aké disky mám k dispozícii a druhé (nie OS) blokové zariadenie/disk `/dev/nvme1n1` označím ako "fyzickú oblasť" pripravenú pre LVM, tú potom začlením do "skupiny oblastí - **vgdata**" a túto skupinu použijem na vytvorenie "logickej oblasti - **lvdata**".
+Začnem tým, že si overím aké disky mám k dispozícii a druhé (nie OS) blokové zariadenie/disk `/dev/nvme1n1` označím ako "fyzickú oblasť" pripravenú pre LVM, tú potom začlením do "skupiny oblastí -- **vgdata**" a túto skupinu použijem na vytvorenie "logickej oblasti -- **lvdata**".
 
 Takto vytvorenú logickú oblasť `/dev/vgdata/lvdata` nakoniec naformátujem na súborový systém `xfs`.
 

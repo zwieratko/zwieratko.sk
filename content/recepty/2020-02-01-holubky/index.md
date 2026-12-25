@@ -52,13 +52,13 @@ Mleté mäso s ryžou v kapustnom liste. Svadobná klasika z východu.
 
 ## Poznámky
 
-- namiesto surovej kapustnej hlávky je možné použiť nakladané kapustné listy, pri nich sa doba varenia holúbkov môže skrátiť na 20 -- 25 minút.
+- namiesto surovej kapustnej hlávky je možné použiť nakladané kapustné listy, pri nich sa doba varenia holúbkov môže skrátiť na 20--25 minút.
 - na jeden kapustný list je potrebná jedna vrchovatá polievková lyžica hmoty
 - z uvedeného množstva je možné pripraviť približne 30 holúbkov
 
 ---
 
-![Holúbky - príprava](holubky-01.jpg "Holúbky - príprava (autor: zwieratko, 2021)")
+![Holúbky -- príprava](holubky-01.jpg "Holúbky – príprava (autor: zwieratko, 2021)")
 
 ---
 

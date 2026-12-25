@@ -61,13 +61,13 @@ git status --short
 ```
 
 Rozdielne / zmenené súbory sú vo výpise na začiatku riadku označené písmenom označujúcim typ ich zmeny:
-- M - zmenené (obsah súboru)
-- T - zmenené (typ súboru)
-- A - novo pridané do prípravnej oblasti
-- D - zmazané
-- R - premenované (len index oproti HEAD)
-- C - kopírované (?)
-- ? - nesledované
+- M -- zmenené (obsah súboru)
+- T -- zmenené (typ súboru)
+- A -- novo pridané do prípravnej oblasti
+- D -- zmazané
+- R -- premenované (len index oproti HEAD)
+- C -- kopírované (?)
+- ? -- nesledované
 
 Pokiaľ je písmeno na mieste prvého znaku, na začiatku riadku, ide o zmenu v indexe oproti HEAD, pokiaľ je na mieste druhého znaku, ide o zmenu v pracovnom adresári oproti indexu.
 
@@ -75,7 +75,7 @@ Pokiaľ je písmeno na mieste prvého znaku, na začiatku riadku, ide o zmenu v 
 
 ### Pridanie súborov do prípravnej oblasti
 
-Zmenené súbory, alebo ich časti môžem pridať do zoznamu zmien – prípravnej oblasti (`index` alebo `staging area`) pomocou príkazu `git add`.
+Zmenené súbory, alebo ich časti môžem pridať do zoznamu zmien -- prípravnej oblasti (`index` alebo `staging area`) pomocou príkazu `git add`.
 
 ```bash
 # súbory môžem pridať jednotlivo podľa mien
@@ -109,20 +109,20 @@ git add -p nazov_suboru
 
 Zobrazí sa vybraná časť zmeny (zelenou farbou) a ponuka možností:
 
-- `y` – pridať túto časť (hunk) do prípravnej oblasti
-- `n` – nepridať túto časť do prípravnej oblasti
-- `q` – skončiť a nepridať nič viac
-- `a` – pridať túto a všetky nasledujúce časti
-- `d` – nepridať túto ani žiadnu nasledujúcu časť
-- `g` – vybrať časť kam sa presunúť
-- `/` – nájsť časť podľa zadaného vzoru (regex)
-- `j` – ponechať túto časť nevybratú a prejsť na ďalšiu nevybratú
-- `k` – ponechať túto časť nevybratú a prejsť na predošlú nevybratú
-- `K` – ponechať túto časť nevybratú a prejsť na predošlú časť
-- `s` – rozdeliť túto časť na menšie
-- `e` – ručne rozhodnúť o tejto časti
+- `y` -- pridať túto časť (hunk) do prípravnej oblasti
+- `n` -- nepridať túto časť do prípravnej oblasti
+- `q` -- skončiť a nepridať nič viac
+- `a` -- pridať túto a všetky nasledujúce časti
+- `d` -- nepridať túto ani žiadnu nasledujúcu časť
+- `g` -- vybrať časť kam sa presunúť
+- `/` -- nájsť časť podľa zadaného vzoru (regex)
+- `j` -- ponechať túto časť nevybratú a prejsť na ďalšiu nevybratú
+- `k` -- ponechať túto časť nevybratú a prejsť na predošlú nevybratú
+- `K` -- ponechať túto časť nevybratú a prejsť na predošlú časť
+- `s` -- rozdeliť túto časť na menšie
+- `e` -- ručne rozhodnúť o tejto časti
 	- nahradiť znak mriežka `#` znakom pre pridanie `+` / odobratie `-`
-- `?` – vytlačiť pomoc
+- `?` -- vytlačiť pomoc
 
 Po skončení výberu častí, môžem skontrolovať správnosť tým, že zobrazím zmeny, ktoré sú pridané do prípravnej oblasti.
 
@@ -169,7 +169,7 @@ git rm subor
 
 ### Zaznamenanie zmien v úložisku
 
-Ak už mám v prípravnej oblasti pridané (odstránené, presunuté) požadované súbory, alebo ich časti, môžem o tom vykonať záznam - záznam o zmene v úložisku (`commit`).
+Ak už mám v prípravnej oblasti pridané (odstránené, presunuté) požadované súbory, alebo ich časti, môžem o tom vykonať záznam -- záznam o zmene v úložisku (`commit`).
 
 ```bash
 git commit
@@ -179,8 +179,8 @@ Po zadaní príkazu sa spustí predvolený editor v ktorom je potrebné napísa�
 
 Záznam o zmene by mal obsahovať aspoň dve časti:
 
-- subjekt - nadpis, stručné zhrnutie
-- telo - podrobnejšie vysvetlenie
+- subjekt -- nadpis, stručné zhrnutie
+- telo -- podrobnejšie vysvetlenie
 
 Odporúčania ako správne napísať správu o zmene (`commit message`):
 
@@ -276,7 +276,7 @@ git reset --hard HEAD~3
 
 **Pozor!** Toto teda odstráni aj novo pridané súbory, nie len zmeny na starých! A taktiež odstráni **nevratne** všetky zmeny o ktorých nebol vykonaný záznam o zmene!
 
-Preto ak potrebujem vykonať `git reset --hard` je vyslovene vhodné zmeny ktoré ešte nie sú zaznamenané a chcem ich uchovať odložiť bokom - [git stash](https://opensource.com/article/21/4/git-stash).
+Preto ak potrebujem vykonať `git reset --hard` je vyslovene vhodné zmeny ktoré ešte nie sú zaznamenané a chcem ich uchovať odložiť bokom -- [git stash](https://opensource.com/article/21/4/git-stash).
 
 ---
 
@@ -364,7 +364,7 @@ git notes show a95a584
 git notes append -m "text poznamky"
 ```
 
-Ako poznámky ku záznamu o zmene môžem pripojiť aj celé ďalšie textové súbory - napríklad výstupy testov, automatizácie atď., pomocou prepínačov `--ref` - určím kam sa majú poznámky ukladať a `-F` - nastavím súbor ktorý sa ma pripojiť.
+Ako poznámky ku záznamu o zmene môžem pripojiť aj celé ďalšie textové súbory -- napríklad výstupy testov, automatizácie atď., pomocou prepínačov `--ref` -- určím kam sa majú poznámky ukladať a `-F` -- nastavím súbor ktorý sa ma pripojiť.
 
 ```bash
 # prida ku poslednemu zaznamu o zmene (HEAD)

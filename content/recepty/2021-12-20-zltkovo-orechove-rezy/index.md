@@ -63,7 +63,7 @@ práškový cukor (poleva) | 155 g | 250 g
 
 ---
 
-![Žĺtkovo orechové rezy - povrch](zltkovo-orechove-rezy-01.webp "Žĺtkovo orechové rezy - povrch (autor: zwieratko, 2021)")
+![Žĺtkovo orechové rezy -- povrch](zltkovo-orechove-rezy-01.webp "Žĺtkovo orechové rezy – povrch (autor: zwieratko, 2021)")
 
 ---
 
@@ -71,4 +71,4 @@ práškový cukor (poleva) | 155 g | 250 g
 
 ---
 
-![Žĺtkovo orechové rezy - prierez](zltkovo-orechove-rezy-03.webp "Žĺtkovo orechové rezy - prierez (autor: zwieratko, 2021)")
+![Žĺtkovo orechové rezy -- prierez](zltkovo-orechove-rezy-03.webp "Žĺtkovo orechové rezy – prierez (autor: zwieratko, 2021)")

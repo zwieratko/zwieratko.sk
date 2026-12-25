@@ -38,15 +38,15 @@ Trúfam si napísať, že je to jedlo s najväčším počtom rôznych regionál
 
 Haruľa a baba sú takmer vždy pečené v rúre na plechu (vcelku), zatiaľ čo placky a nálešníky sú vyprážané na panvici v malých kruhoch/polkruhoch.
 
-A nie je to len slovenská špecialita, zemiakové placky sú známe aj v iných krajinách: [Bramborák - CZ](https://cs.wikipedia.org/wiki/Brambor%C3%A1k), [Kartoffelpuffer - DE](https://de.wikipedia.org/wiki/Kartoffelpuffer), [Placki ziemniaczane - PL](https://pl.wikipedia.org/wiki/Placki_ziemniaczane). Ich medzinárodný rozmer ma úprimne prekvapil 😉.
+A nie je to len slovenská špecialita, zemiakové placky sú známe aj v iných krajinách: [Bramborák -- CZ](https://cs.wikipedia.org/wiki/Brambor%C3%A1k), [Kartoffelpuffer -- DE](https://de.wikipedia.org/wiki/Kartoffelpuffer), [Placki ziemniaczane -- PL](https://pl.wikipedia.org/wiki/Placki_ziemniaczane). Ich medzinárodný rozmer ma úprimne prekvapil 😉.
 
 ## Suroviny
 
-- Zemiaky - 1 kg
-- Cibuľa - 1 ks
-- Cesnak - 5 strúčikov
+- Zemiaky -- 1 kg
+- Cibuľa -- 1 ks
+- Cesnak -- 5 strúčikov
 - Vajíčko -1 ks
-- Múka hladká - 5 vrchovatých polievkových lyžíc
+- Múka hladká -- 5 vrchovatých polievkových lyžíc
 - Soľ
 - Čierne mleté korenie
 - Drvená rasca
@@ -67,20 +67,20 @@ A nie je to len slovenská špecialita, zemiakové placky sú známe aj v iných
 
 ---
 
-![Zemiakové placky - príprava cesta a strúhanie zemiakov](zemiakove-placky-01.webp "Zemiakové placky, strúhanie / trenie (autor: zwieratko, 2026)")
+![Zemiakové placky -- príprava cesta a strúhanie zemiakov](zemiakove-placky-01.webp "Zemiakové placky, strúhanie / trenie (autor: zwieratko, 2026)")
 
 ---
 
-![Zemiakové placky - vyprážanie zemiakových placiek na panvici, začiatok praženia](zemiakove-placky-02.webp "Zemiakové placky, vyprážanie - začiatok (autor: zwieratko, 2026)")
+![Zemiakové placky -- vyprážanie zemiakových placiek na panvici, začiatok praženia](zemiakove-placky-02.webp "Zemiakové placky, vyprážanie – začiatok (autor: zwieratko, 2026)")
 
 ---
 
-![Zemiakové placky - vyprážanie zemiakových placiek na panvici, cieľový stav](zemiakove-placky-03.webp "Zemiakové placky, vyprážanie - cieľ (autor: zwieratko, 2026)")
+![Zemiakové placky -- vyprážanie zemiakových placiek na panvici, cieľový stav](zemiakove-placky-03.webp "Zemiakové placky, vyprážanie – cieľ (autor: zwieratko, 2026)")
 
 ---
 
-![Zemiakové placky - po vyprážaní na tanieri s papierovou utierkou](zemiakove-placky-04.webp "Zemiakové placky, hotové (autor: zwieratko, 2026)")
+![Zemiakové placky -- po vyprážaní na tanieri s papierovou utierkou](zemiakove-placky-04.webp "Zemiakové placky, hotové (autor: zwieratko, 2026)")
 
 ---
 
-![Zemiakové placky - servírovanie, podávané s kyslým mliekom](zemiakove-placky-05.webp "Zemiakové placky s kyslým mliekom (autor: zwieratko, 2026)")
+![Zemiakové placky -- servírovanie, podávané s kyslým mliekom](zemiakove-placky-05.webp "Zemiakové placky s kyslým mliekom (autor: zwieratko, 2026)")

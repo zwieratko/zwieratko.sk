@@ -49,7 +49,7 @@ A tak vznikne vlastne nová nátierka.
 
 ---
 
-![Nátierka z údenej Nivy -- suroviny](natierka-z-udenej-nivy-suroviny.jpg "Nátierka z údenej Nivy - suroviny (autor: zwieratko, 2021)")
+![Nátierka z údenej Nivy -- suroviny](natierka-z-udenej-nivy-suroviny.jpg "Nátierka z údenej Nivy – suroviny (autor: zwieratko, 2021)")
 
 ---
 

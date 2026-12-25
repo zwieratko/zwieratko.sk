@@ -59,7 +59,7 @@ Grandiózny čokoládový koláč, v ktorom sa snúbi chuť čokolády, kávy a 
 
 ---
 
-![Čokoládové brownies - rez](cokoladove-brownies-02.webp "Čokoládové brownies - rez (autor: zwieratko, 2021)")
+![Čokoládové brownies -- rez](cokoladove-brownies-02.webp "Čokoládové brownies – rez (autor: zwieratko, 2021)")
 
 ---
 

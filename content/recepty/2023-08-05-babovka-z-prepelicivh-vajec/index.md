@@ -51,7 +51,7 @@ Klasická jemná bábovka s citrónovo-vanilkovou príchuťou z netradičných p
 
 ---
 
-![Bábovka z prepeličích vajec - pred pečením](babovka-z-prepelicich-vajec-01.webp "Bábovka z prepeličích vajec - pred pečením (autor: zwieratko, 2023)")
+![Bábovka z prepeličích vajec -- pred pečením](babovka-z-prepelicich-vajec-01.webp "Bábovka z prepeličích vajec – pred pečením (autor: zwieratko, 2023)")
 
 ---
 

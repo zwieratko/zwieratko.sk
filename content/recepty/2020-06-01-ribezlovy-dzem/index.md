@@ -41,7 +41,7 @@ Lahodný domáci džem aj sladký, aj mierne kyselkavý, voňajúci po viničká
 
 Pri najbližšej výrobe džemu musíme:
 
-- znížiť množstvo cukru na maximálne 30-40 % hmotnosti vylisovanej šťavy
+- znížiť množstvo cukru na maximálne 30--40 % hmotnosti vylisovanej šťavy
 - kyselinu citrónovú nahradiť šťavou z citrónu alebo limetky
 
 Množstvo pektínu v rôznych plodoch:

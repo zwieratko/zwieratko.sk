@@ -57,5 +57,5 @@ Netradičná kávová piškóta s vanilkovým krémom a s ešte menej tradičnou
 10. V inej mise si vyšľaháme z vaječných bielkov a štipky soli tuhý sneh.
 11. Sneh po častiach pridávame do žĺtkovej zmesi a premiešavame už len zľahka.
 12. Na spodok tortovej formy si dáme papier na pečenie a boky si vytrieme maslom a vysypeme hrubou múkou.
-13. Do formy vylejeme piškótovú zmes a vložíme do rúry vyhriatej na 150 °C, teplotu zvýšime na 200 °C a pečieme približne 18-20 minút. Zapichnutím špajle do prostriedku korpusu si môžeme overiť či už je piškóta upečená. Po upečení necháme chladnúť aspoň desať minút vo forme.
+13. Do formy vylejeme piškótovú zmes a vložíme do rúry vyhriatej na 150 °C, teplotu zvýšime na 200 °C a pečieme približne 18--20 minút. Zapichnutím špajle do prostriedku korpusu si môžeme overiť či už je piškóta upečená. Po upečení necháme chladnúť aspoň desať minút vo forme.
 14. Na vychladnutý piškótový korpus rovnomerne rozotrieme vanilkový krém a na neho kávovú šľahačku. Môžeme rezať a podávať.
