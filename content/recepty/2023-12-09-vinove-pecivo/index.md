@@ -24,7 +24,7 @@ Základný a mimoriadne jednoduchý recept na vianočné pečivo s neutrálnou c
 
 - hladká múka -- 300 g
 - rastlinný tuk „Hera“ -- 250 g
-- biele víno -- 7 pl
+- biele víno -- 7 PL
 
 ## Postup
 

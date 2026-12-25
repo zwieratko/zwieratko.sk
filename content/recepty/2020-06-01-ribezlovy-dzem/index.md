@@ -23,7 +23,7 @@ Lahodný domáci džem aj sladký, aj mierne kyselkavý, voňajúci po viničká
 - ríbezle červené -- 1,7 kg
 - maliny -- 0,5 kg
 - kryštálový cukor -- 1,5 kg
-- kyselina citrónová -- 1 kl
+- kyselina citrónová -- 1 KL
 
 ## Postup
 

@@ -23,15 +23,15 @@ Zelená paprika naplnená zmesou mletého mäsa a ryže podávaná s paradajkovo
 ### Plnená paprika
 
 - ryža guľatozrnná -- 1 hrnček
-- olej -- 5 pl
+- olej -- 5 PL
 - cibuľa -- 2 ks
 - cesnak -- 2 strúčiky
-- soľ -- 1 kl
-- čierne korenie mleté -- 0,5 kl
-- rasca drvená -- 1 kl
-- worcestrová omáčka -- 1 pl
-- sójová omáčka -- 1 pl
-- červená paprika mletá -- 1 kl
+- soľ -- 1 KL
+- čierne korenie mleté -- 0,5 KL
+- rasca drvená -- 1 KL
+- worcestrová omáčka -- 1 PL
+- sójová omáčka -- 1 PL
+- červená paprika mletá -- 1 KL
 - krkovička mletá -- 0,5 kg
 - paprika zelená veľká -- 6 ks
 
@@ -42,10 +42,10 @@ Zelená paprika naplnená zmesou mletého mäsa a ryže podávaná s paradajkovo
 - bobkov list -- 3 ks
 - nové korenie celé -- 3 ks
 - čierne korenie celé -- 3 ks
-- čierne korenie mleté -- 0,5 kl
-- soľ -- 1 kl
+- čierne korenie mleté -- 0,5 KL
+- soľ -- 1 KL
 - paradajky lúpané pasírované -- 1 kg
-- cukor -- 1 pl
+- cukor -- 1 PL
 
 ## Postup
 

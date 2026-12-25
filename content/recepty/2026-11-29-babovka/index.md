@@ -25,12 +25,12 @@ Podľa [Krátkeho slovníka slovenského jazyka 4 z r. 2003.](https://slovnik.ju
 ## Suroviny
 
 - vajcia (M/L) - 5 ks
-- kryštálový cukor - 5 pl
+- kryštálový cukor - 5 PL
 - vanilkový cukor - 1 ks
 - vanilínový cukor - 1 ks
-- teplá voda - 5 pl
-- rastlinný olej - 2 pl
-- múka hladká - 5 pl
+- teplá voda - 5 PL
+- rastlinný olej - 2 PL
+- múka hladká - 5 PL
 - prášok do pečova - 1 ks
 - citrónová kôra - 1 ks
 

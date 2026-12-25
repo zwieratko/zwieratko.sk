@@ -19,17 +19,17 @@ Netradičná kávová piškóta s vanilkovým krémom a s ešte menej tradičnou
 ### Šľahačka
 
 - šľahačková smotana -- 250 ml
-- kryštálový cukor -- 2 kl
-- mletá káva -- 2 kl
+- kryštálový cukor -- 2 KL
+- mletá káva -- 2 KL
 - stužovač -- 1 ks
 
 ### Piškóta
 
 - vajcia „L“ -- 5 ks
-- kryštálový cukor -- 5 pl
-- zalievaná káva -- 5 pl
-- múka polohrubá -- 5 pl
-- mletá káva -- 1 pl
+- kryštálový cukor -- 5 PL
+- zalievaná káva -- 5 PL
+- múka polohrubá -- 5 PL
+- mletá káva -- 1 PL
 - vanilínový cukor -- 1 ks
 - vanilkový cukor -- 1 ks
 - prášok do pečiva -- 1 ks
@@ -38,9 +38,9 @@ Netradičná kávová piškóta s vanilkovým krémom a s ešte menej tradičnou
 ### Krém
 
 - maslo -- 100 g
-- práškový cukor -- 2 pl
+- práškový cukor -- 2 PL
 - vanilkový puding -- 1 ks
-- kryštálový cukor -- 2 pl
+- kryštálový cukor -- 2 PL
 - mlieko -- 300 ml
 
 ## Postup

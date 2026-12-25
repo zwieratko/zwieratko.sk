@@ -25,7 +25,7 @@ Jednoduchý a rýchly dezert z výživného tvarohu s jemnou príchuťou vanilky
 - vanilínový cukor -- 1 ks
 - krupica -- 150 g
 - strúhanka -- 65 g
-- práškový cukor -- 3 pl
+- práškový cukor -- 3 PL
 - maslo -- 100 g
 
 ## Postup

@@ -21,12 +21,12 @@ Hebká a šťavnatá roláda z piškótového cesta s domácim ríbezľovým dž
 ## Suroviny
 
 - vajcia -- 4 ks
-- krištáľový cukor -- 4 pl
+- krištáľový cukor -- 4 PL
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 1 ks
-- teplá voda -- 4 pl
+- teplá voda -- 4 PL
 - olej -- 50 ml
-- hladká múka -- 4 pl
+- hladká múka -- 4 PL
 - prášok do pečiva -- 1 ks
 - obľúbený džem -- 150 ml
 - práškový cukor

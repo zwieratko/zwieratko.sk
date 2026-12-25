@@ -25,7 +25,7 @@ Kysnutý koláč so škoricovou náplňou verzia 3. Momentálne najnovšia verzi
 ### Kvások
 
 - mlieko -- 350 ml
-- cukor kryštálový -- 1 pl
+- cukor kryštálový -- 1 PL
 - droždie -- 1 ks
 
 ### Cesto
@@ -39,8 +39,8 @@ Kysnutý koláč so škoricovou náplňou verzia 3. Momentálne najnovšia verzi
 ### Plnka
 
 - maslo -- 75 g
-- cukor práškový -- 3 pl
-- škorica -- 3 kl
+- cukor práškový -- 3 PL
+- škorica -- 3 KL
 - škoricový cukor -- 7 ks
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 2 ks
@@ -52,9 +52,9 @@ Kysnutý koláč so škoricovou náplňou verzia 3. Momentálne najnovšia verzi
 3. Misu s cestom prikryjeme utierkou a dáme kysnúť na teplé miesto na 40--45 minút.
 4. Vykysnuté cesto vyklopíme na pomúčenú dosku. Rozdelíme ho na polovice, jednu dáme späť kysnúť a jednu rozvaľkáme na hrúbku tak pol až jeden centimeter do približne obdĺžnikového tvaru.
 5. Na cesto rozotrieme rozpustené maslo a rovnomerne rozsypeme škoricovú zmes.
-6. Cesto zrolujeme. Ostrým nožom odkrajujeme kolieska hrubé približne 2,5 až 3cm. Rovnaký postup zopakujeme aj s druhou polovicou cesta. Z tohto množstva surovín je možné vyrobiť približne 35ks osích hniezd.
+6. Cesto zrolujeme. Ostrým nožom odkrajujeme kolieska hrubé približne 2,5 až 3 cm. Rovnaký postup zopakujeme aj s druhou polovicou cesta. Z tohto množstva surovín je možné vyrobiť približne 35 ks osích hniezd.
 7. Na plech si odtrhneme papier na pečenie. Naň ukladáme odkrojené kolieska. Vonkajší obvod natrieme olejom. Ukladáme na tesno vedľa seba.
-8. Rúru predhrejeme na 200°C, vložíme plech a pečieme 18 až 20 minút.
+8. Rúru predhrejeme na 200 °C, vložíme plech a pečieme 18 až 20 minút.
 
 ## Poznámka
 
@@ -63,7 +63,7 @@ Keďže už mám tri rôzne verzie tohto receptu, zhrnul som suroviny potrebné 
 surovina | [v1](/recepty/2019/12/osie-hniezda/) | [v2](/recepty/2020/01/osie-hniezda-v2/) | v3
 :---:|:---:|:---:|:---:
 mlieko | 150 ml | 250 ml | 350 ml
-cukor kryštálový | 1 pl | 1 pl | 1 pl
+cukor kryštálový | 1 PL | 1 PL | 1 PL
 droždie | 1 ks | 1 ks | 1 ks
 hladká múka | 400 g | 450 g (T650) | 700 g (00)
 polohrubá múka | x | 120 g | x
@@ -73,8 +73,8 @@ vajíčko | 1 ks | 1 ks | 1 ks
 olej | 100 ml | 100 ml | 100 ml
 soľ | &nbsp; | &nbsp; | &nbsp;
 maslo | 50 g | 50 g | 75 g
-cukor práškový | 2 pl | 2 pl | 3 pl
-škorica | 2 kl | 2 kl | 3 kl
+cukor práškový | 2 PL | 2 PL | 3 PL
+škorica | 2 KL | 2 KL | 3 KL
 škoricový cukor | 4 ks | 4 ks | 7 ks
 vanilkový cukor | 1 ks | 1 ks | 1 ks
 vanilínový cukor | x | x | 2 ks

@@ -19,7 +19,7 @@ images:
 
 ## Suroviny
 
-- olej -- 3 pl
+- olej -- 3 PL
 - cibuľa -- 1 ks
 - cesnak -- 3 strúčiky
 - soľ

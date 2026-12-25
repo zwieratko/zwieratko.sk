@@ -20,8 +20,8 @@ Jednoduché nekysnuté placky len z múky a vody.
 
 - múka hladká (T650) -- 1 kg
 - múka polohrubá -- 250 g
-- soľ -- 2 kl
-- sóda bikarbóna -- 2 kl
+- soľ -- 2 KL
+- sóda bikarbóna -- 2 KL
 - voda -- 6 dl
 
 ## Postup

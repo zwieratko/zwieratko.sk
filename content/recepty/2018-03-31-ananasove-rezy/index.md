@@ -28,11 +28,11 @@ Piškóta s vanilkovým krémom, kúskami ananásu a ananásovým želé.
 ### Piškóta
 
 - vajce (M) -- 7 ks
-- kryštálový cukor -- 7 pl
+- kryštálový cukor -- 7 PL
 - vanilkový / vanilínový cukor
-- teplá voda -- 7 pl
+- teplá voda -- 7 PL
 - olej -- 1 dl
-- polohrubá múka -- 7 pl
+- polohrubá múka -- 7 PL
 - kypriaci prášok -- 1 ks
 - soľ
 
@@ -40,9 +40,9 @@ Piškóta s vanilkovým krémom, kúskami ananásu a ananásovým želé.
 
 - maslo -- 250 g
 - práškový cukor -- 150 g
-- vanilková aróma -- 1 kl
+- vanilková aróma -- 1 KL
 - mlieko -- 3 dl
-- hladká múka -- 2 pl
+- hladká múka -- 2 PL
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 1 ks
 
@@ -50,7 +50,7 @@ Piškóta s vanilkovým krémom, kúskami ananásu a ananásovým želé.
 
 - ananásový kompót -- 1 ks
 - šťava z kompótu a džús -- 0,8 l
-- kryštálový cukor -- 2 pl
+- kryštálový cukor -- 2 PL
 - zlatý klas -- 40 g
 
 ## Postup

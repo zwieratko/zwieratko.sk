@@ -22,7 +22,7 @@ Hladký a sýty ovocno-vanilkový nákyp z ryže a mlieka.
 - ryža guľatozrnná -- 1,5 h
 - mlieko polotučné -- 0,5 l
 - soľ
-- kryštálový cukor -- 2 pl
+- kryštálový cukor -- 2 PL
 - vanilkový cukor -- 2 ks
 - vanilínový cukor -- 2 ks
 - vajce „L“ -- 3 ks

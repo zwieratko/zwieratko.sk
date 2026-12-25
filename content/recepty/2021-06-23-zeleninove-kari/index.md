@@ -22,17 +22,17 @@ Príjemne pikantné a hrejivé bezmäsité kari z dostupnej sezónnej zeleniny.
 
 ## Suroviny
 
-- rastlinný olej -- 2 pl
+- rastlinný olej -- 2 PL
 - maslo -- 30 g
 - cibuľa -- 2 ks
 - cesnak -- 5 ks
-- zázvor -- 0,5 kl
-- kari zmes -- 2 kl
-- kurkuma -- 1 kl
-- rasca -- 0,5 kl
-- sušené čili -- 0,5 kl
+- zázvor -- 0,5 KL
+- kari zmes -- 2 KL
+- kurkuma -- 1 KL
+- rasca -- 0,5 KL
+- sušené čili -- 0,5 KL
 - voda -- 100 ml
-- soľ -- 1,5 kl
+- soľ -- 1,5 KL
 - mrkva -- 200 g
 - paprika -- 200 g
 - paradajky -- 200 g

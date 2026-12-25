@@ -37,7 +37,7 @@ Múčnik z treného cesta so zapečenými vykôstkovanými čerešňami.
 4. Výslednú stále tekutú hmotu vylejeme na plech vystlaný papierom na pečenie. Plechom zo dva-tri razy buchneme o stôl aby sa vzduchové bublinky dostali z cesta von.
 5. Čerstvé čerešne opláchneme, vykôstkujeme a rozpolíme. Môžeme ich jemne poprášiť škrobom.
 6. Polovičky čerešní ukladáme na cesto dužinou dolu, zachováme medzi nimi menšie rozostupy. Nechávame ich klesnúť len vlastnou váhou.
-7. Rúru predhrejeme na 200°C, vložíme plech a pečieme 18 až 22 minút. Kvalitu upečenia kontrolujeme špajľou.
+7. Rúru predhrejeme na 200 °C, vložíme plech a pečieme 18 až 22 minút. Kvalitu upečenia kontrolujeme špajľou.
 
 ## Poznámky
 

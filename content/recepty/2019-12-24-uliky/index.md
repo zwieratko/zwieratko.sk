@@ -25,17 +25,17 @@ Nepečená kakaovo-orechová cukrovinka s plnkou z vaječného likéru.
 - detské piškóty -- ~~120 g~~ 180 g
 - vlašské orechy -- ~~50 g~~ 75 g
 - práškový cukor -- ~~85 g~~ 120 g
-- maslo -- ~~85 g~~ 110g
+- maslo -- ~~85 g~~ 110 g
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 1 ks
-- kakao -- 1 kl (vrchovatá)
-- tuzemský rum -- ~~2 pl~~ 4pl
+- kakao -- 1 KL (vrchovatá)
+- tuzemský rum -- ~~2 PL~~ 4 PL
 
 ### Náplň
 
 - maslo -- 50 g
 - práškový cukor -- 50 g
-- vaječný likér -- 5 kl
+- vaječný likér -- 5 KL
 
 ### Iné
 
@@ -56,19 +56,19 @@ Nepečená kakaovo-orechová cukrovinka s plnkou z vaječného likéru.
 
 ## Poznámky
 
-surovina | pôvodné | navýšené
-:---|:---:|:---:
-detské piškóty | 120 g | 180 g
-vlašské orechy | 50 g | 75 g
-práškový cukor | 85 g | 120 g
-vanilkový cukor | 1 ks | 1 ks
-vanilínový cukor | 1 ks | 1 ks
-kakao | 1 kl | 1 kl
-maslo | 85 g | 110 g
-tuzemský rum | 2 pl | 4 pl
+| surovina         | pôvodné | navýšené |
+| :--------------- | :-----: | :------: |
+| detské piškóty   |  120 g  |  180 g   |
+| vlašské orechy   |  50 g   |   75 g   |
+| práškový cukor   |  85 g   |  120 g   |
+| vanilkový cukor  |  1 ks   |   1 ks   |
+| vanilínový cukor |  1 ks   |   1 ks   |
+| kakao            |  1 KL   |   1 KL   |
+| maslo            |  85 g   |  110 g   |
+| tuzemský rum     |  2 PL   |   4 PL   |
 
 - z navýšeného množstva vznikla hmota, z ktorej bolo možné vytvoriť 28 ks úlikov
-- 180 g detských piškót je množstvo, ktoré ostane vo veľkom balení (240g) po odobratí 30 ks (na zatváranie úlikov)
+- 180 g detských piškót je množstvo, ktoré ostane vo veľkom balení (240 g) po odobratí 30 ks (na zatváranie úlikov)
 - rok 2022: z navýšeného množstva surovín sa podarilo vytvoriť 34 ks úlikov
 - rok 2024: zo zvýšeného množstva surovín sa podarilo vytvoriť 38 ks úlikov
 - rok 2025: 41 ks

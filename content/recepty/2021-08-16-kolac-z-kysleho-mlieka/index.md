@@ -24,8 +24,8 @@ Veľmi jednoduchý, šťavnatý koláčik s kakaovo-orechovou príchuťou.
 - kyslé mlieko -- 1 hrnček
 - práškový cukor -- 1 hrnček
 - olej -- 1/3 hrnčeka
-- kakao -- 1 pl
-- sóda bikarbóna -- 1 kl
+- kakao -- 1 PL
+- sóda bikarbóna -- 1 KL
 - vlašské orechy -- 100 g
 - vajce -- 1 ks
 - ovocný džem

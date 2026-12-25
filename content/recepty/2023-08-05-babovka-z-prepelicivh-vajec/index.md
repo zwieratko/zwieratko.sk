@@ -23,14 +23,14 @@ Klasická jemná bábovka s citrónovo-vanilkovou príchuťou z netradičných p
 ## Suroviny
 
 - prepeličie vajcia -- 30 ks
-- kryštálový cukor -- 6 pl
+- kryštálový cukor -- 6 PL
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 1 ks
-- teplá voda -- 6 pl
-- rastlinný olej -- 2 pl
-- múka polohrubá -- 6 pl
+- teplá voda -- 6 PL
+- rastlinný olej -- 2 PL
+- múka polohrubá -- 6 PL
 - prášok do pečiva -- 1 ks
-- citrónová kôra -- 1 kl
+- citrónová kôra -- 1 KL
 
 ## Postup
 

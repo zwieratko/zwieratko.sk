@@ -25,7 +25,7 @@ Jednoduchý čokoládový koláč bez múky a skoro aj bez cukru.
 - banány -- 2 ks
 - ovsené vločky -- 170 g
 - kakao -- 30 g
-- kypriaci prášok -- 1 kl
+- kypriaci prášok -- 1 KL
 - soľ
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 1 ks

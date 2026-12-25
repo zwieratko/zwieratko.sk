@@ -19,23 +19,23 @@ images:
 
 ## Suroviny
 
-- olej -- 2 pl
+- olej -- 2 PL
 - maslo
 - cibuľa -- 1 ks
 - cesnak -- 3 strúčiky
 - soľ
-- drvená rasca -- 1 kl
-- mleté čierne korenie -- 1/3 kl
+- drvená rasca -- 1 KL
+- mleté čierne korenie -- 1/3 KL
 - mrkva -- 1 ks
 - huby
-- mletá červená paprika -- 1 kl
+- mletá červená paprika -- 1 KL
 - zemiaky (menšie) -- 5 ks
 - petržlen -- 1 ks
 - zeler
 - voda -- 1-1,5 l
 - bobkov list -- 2 ks
 - celé nové korenie -- 5 ks
-- sušená majoránka -- 1 kl
+- sušená majoránka -- 1 KL
 
 ## Upozornenie ⚠️
 

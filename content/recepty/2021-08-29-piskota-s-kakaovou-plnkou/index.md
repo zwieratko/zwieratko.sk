@@ -23,12 +23,12 @@ Starý, pôvodný rodinný recept na výrobu základnej piškóty s maslovou kak
 ### Korpus
 
 - vajcia -- 5 ks
-- krištáľový cukor -- 5 pl
+- krištáľový cukor -- 5 PL
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 1 ks
-- teplá voda -- 5 pl
+- teplá voda -- 5 PL
 - olej -- 70 ml
-- hladká múka -- 5 pl
+- hladká múka -- 5 PL
 - prášok do pečiva -- 1 ks
 
 ### Plnka
@@ -37,7 +37,7 @@ Starý, pôvodný rodinný recept na výrobu základnej piškóty s maslovou kak
 - práškový cukor -- 200 g
 - kakao -- 25 g
 - zrnková káva -- 7 g
-- rum -- 2 pl
+- rum -- 2 PL
 - banán dozretý -- 2 ks
 
 ## Postup

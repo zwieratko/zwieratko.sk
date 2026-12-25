@@ -23,16 +23,16 @@ Zdravý a diétny zeleninový šalát z červenej kapusty, mrkvy a cibule.
 - červená kapusta -- 1 ks (malá hlávka)
 - mrkva -- 2 ks
 - cibuľa -- 1 ks (stredná)
-- olej -- 2 pl
+- olej -- 2 PL
 
 ### Nálev
 
 - voda -- 1 l
 - ocot -- 0,25 l
-- soľ -- 2 kl
-- cukor -- 3 kl
-- rasca drvená -- 1 kl
-- čierne korenie mleté -- 0,5 kl
+- soľ -- 2 KL
+- cukor -- 3 KL
+- rasca drvená -- 1 KL
+- čierne korenie mleté -- 0,5 KL
 - bobkový list -- 1 ks
 - nové korenie -- 6 ks
 

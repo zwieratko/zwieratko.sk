@@ -25,7 +25,7 @@ Nepečený vanilkový cheesecake s mierne kokosovou príchuťou, neskutočne nad
 
 - maslové sušienky -- 200 g
 - maslo -- 50 g
-- smotana šľahačková 33% -- 500 ml
+- smotana šľahačková 33 % -- 500 ml
 - vanilínový cukor -- 20 g
 - vanilkový cukor -- 16 g
 - syr „Mascarpone“ -- 500 g

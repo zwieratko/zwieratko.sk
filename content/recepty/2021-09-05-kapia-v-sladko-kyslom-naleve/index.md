@@ -23,8 +23,8 @@ Nakladaná jednodruhová zelenina, neodmysliteľná surovina na prípravu oblož
 - voda -- 1,2 l
 - ocot -- 0,3 l
 - olej -- 0,1 l
-- krištáľový cukor -- 1 pl
-- soľ -- 2 kl
+- krištáľový cukor -- 1 PL
+- soľ -- 2 KL
 
 ## Postup
 
@@ -39,7 +39,7 @@ Nakladaná jednodruhová zelenina, neodmysliteľná surovina na prípravu oblož
 
 - z uvedeného množstva surovín je možné naložiť 6 ks 3-decových fľaštičiek
 - do jednej fľaštičky je možné nakrájať 2 kapie
-- rok 2024: 10ks paprík (1,5kg) a výsledok je 6ks 3-decových fľaštičiek plus dve 3-decové fľaštičky odrezkov, nálevu bolo akurát
+- rok 2024: 10 ks paprík (1,5 kg) a výsledok je 6 ks 3-decových fľaštičiek plus dve 3-decové fľaštičky odrezkov, nálevu bolo akurát
 
 ---
 

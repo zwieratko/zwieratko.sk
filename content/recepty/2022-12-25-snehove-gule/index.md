@@ -26,7 +26,7 @@ Sladké nepečené gule z vyšľahaných vaječných bielkov a tortových oblát
 - cukor jemný krupica -- 100 g
 - cukor vanilkový -- 1 ks
 - cukor vanilínový -- 1 ks
-- citrónová šťava -- 1 pl
+- citrónová šťava -- 1 PL
 - tortové oblátky -- 4-5 ks
 - čokoláda -- 100 g
 

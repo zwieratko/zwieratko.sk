@@ -19,17 +19,17 @@ Lahodná a výživná bezmäsitá kaša z hrachu, bohatá na bielkoviny.
 
 ## Suroviny
 
-- olej -- 3 pl
+- olej -- 3 PL
 - cibuľa -- 2 ks
 - cesnak -- 5 strúčikov
-- čierne mleté korenie -- 1/2 kl
-- drvená rasca -- 1 kl
+- čierne mleté korenie -- 1/2 KL
+- drvená rasca -- 1 KL
 - vývar / voda -- 1,5 l
 - hrach sušený polený -- 500 g
 - mrkva -- 1 ks
 - bobkov list -- 3 ks
-- soľ -- 1 kl
-- majoránka -- 1 kl
+- soľ -- 1 KL
+- majoránka -- 1 KL
 
 ## Postup
 

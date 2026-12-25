@@ -25,7 +25,7 @@ Delikátny koláč z kysnutého cesta s plnkou zo zmesi varených zemiakov a tva
 ### Kvások
 
 - mlieko -- 200 ml
-- cukor kryštálový -- 1 pl
+- cukor kryštálový -- 1 PL
 - droždie -- 1 ks
 
 ### Cesto
@@ -34,8 +34,8 @@ Delikátny koláč z kysnutého cesta s plnkou zo zmesi varených zemiakov a tva
 - celozrnná ražná múka -- 100 g
 - vajíčko -- 1 ks
 - acidofilné mlieko -- 60 ml
-- soľ -- 1 kl
-- sóda bikarbóna -- 1 kl
+- soľ -- 1 KL
+- sóda bikarbóna -- 1 KL
 
 ### Plnka
 
@@ -44,7 +44,7 @@ Delikátny koláč z kysnutého cesta s plnkou zo zmesi varených zemiakov a tva
 - tvaroh -- 250 g
 - kyslá smotana -- 200 ml
 - kôpor
-- soľ -- 1 kl
+- soľ -- 1 KL
 - cibuľa -- 1 ks
 
 ## Postup

@@ -23,7 +23,7 @@ Klasický závin z kysnutého cesta plnený pomletým makom.
 ### Kvások
 
 - mlieko -- 350 ml
-- cukor kryštálový -- 1 pl
+- cukor kryštálový -- 1 PL
 - droždie -- 1 ks
 
 ### Cesto
@@ -37,12 +37,12 @@ Klasický závin z kysnutého cesta plnený pomletým makom.
 ### Plnka
 
 - maslo -- 50 g
-- cukor kryštálový -- 3 pl
+- cukor kryštálový -- 3 PL
 - mak mletý -- 200 g
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 1 ks
-- citrónová kôra -- 1 kl
-- pomarančová kôra -- 1 kl
+- citrónová kôra -- 1 KL
+- pomarančová kôra -- 1 KL
 - mlieko -- 30 ml
 - vajíčko na potretie
 
@@ -56,7 +56,7 @@ Klasický závin z kysnutého cesta plnený pomletým makom.
 6. Na cesto rozotrieme rozpustené maslo a rovnomerne rozsypeme makovú zmes. Rozprašovačom ju zvlhčíme mliekom.
 7. Cesto zrolujeme. Ostrým nožom odkrajujeme kúsky dlhé približne 10 cm. Rovnaký postup zopakujeme aj s druhou polovicou cesta. Z tohto množstva surovín je možné vyrobiť približne 12 kusov malých makovníkov.
 8. Makovníky ukladáme na plech vystlaný papierom na pečenie. Povrch natierame rozšľahaným vajíčkom.
-9. Rúru predhrejeme na 200°C, vložíme plech a pečieme 18 až 20 minút.
+9. Rúru predhrejeme na 200 °C, vložíme plech a pečieme 18 až 20 minút.
 
 ---
 

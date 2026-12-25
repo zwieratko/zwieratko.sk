@@ -21,14 +21,14 @@ Poctivá a sýta polievka zo sušených húb, fazule a zemiakov, dochutená jú�
 
 ## Suroviny
 
-- olej -- 2 pl
+- olej -- 2 PL
 - maslo
 - cibuľa -- 1 ks
 - cesnak -- 3-5 strúčikov
 - soľ
-- mleté čierne korenie -- 1/3 kl
-- drvená rasca -- 1 kl
-- mletá červená paprika -- 1 kl
+- mleté čierne korenie -- 1/3 KL
+- drvená rasca -- 1 KL
+- mletá červená paprika -- 1 KL
 - huby
 - zemiaky (stredné) -- 3 ks
 - bobkov list

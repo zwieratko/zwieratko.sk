@@ -26,7 +26,7 @@ Vianočné krehké pečivo s lahodnou maslovo-mandľovou príchuťou.
 - maslo -- 170 g
 - vajíčko -- 1 ks
 - mandľový cukor -- 2 ks (á 10 g)
-- mandľová esencia -- 1 kl
+- mandľová esencia -- 1 KL
 - práškový cukor na obaľovanie
 - formičky na pečenie
 

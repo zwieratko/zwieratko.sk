@@ -26,14 +26,14 @@ Domáce, chrumkavé, sterilizované uhorky v slano-pikantnom náleve. Mamkin rec
 - voda -- 1 l
 - ocot -- 0,5 l
 - soľ -- 50 g
-- krištáľový cukor -- 2 pl
+- krištáľový cukor -- 2 PL
 - čierne korenie celé -- 20 ks
 - nové korenie celé -- 10 ks
 - bobkov list -- 4 ks
 - klinček -- 10 ks
-- horčičné semienko -- 3 kl
-- zázvor sušený prášok -- 1 kl
-- čili sušené mleté -- 1 kl
+- horčičné semienko -- 3 KL
+- zázvor sušený prášok -- 1 KL
+- čili sušené mleté -- 1 KL
 
 ### Zelenina
 
@@ -79,14 +79,14 @@ surovina | na 100 ks | na 10 kg | na 5 kg
 voda - l | 1 | 6,75 | 3,5
 ocot - l | 0,5 | 3,4 | 1,7
 soľ - g | 50 | 337 | 170
-krištáľový cukor - pl | 2 | 13 | 6
+krištáľový cukor - PL | 2 | 13 | 6
 čierne korenie celé - ks | 20 | 135 | 67
 nové korenie celé - ks | 10 | 67 | 33
 bobkov list - ks | 4 | 27 | 15
 klinček - ks | 10 | 35 | 17
-horčičné semienko - g | 3 kl | 60 | 30
-zázvor sušený prášok - kl | 1 | 7 | 3
-čili sušené (mleté) - kl | 1 | 2 | 1
+horčičné semienko - g | 3 KL | 60 | 30
+zázvor sušený prášok - KL | 1 | 7 | 3
+čili sušené (mleté) - KL | 1 | 2 | 1
 uhorka nakladačka - ks/kg | 100 | 10 | 5
 mrkva - ks | 1 | 5 | 2
 chren - ks | - | 0,5 | 1

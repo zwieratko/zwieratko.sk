@@ -26,18 +26,18 @@ Muffiny z celozrnnej ražnej múky s čokoládovo-banánovou príchuťou.
 
 - celozrnná ražná múka -- 2 hrnčeky
 - bezfosfátový kypriaci prášok -- 1 ks
-- sóda bikarbóna -- 1 kl
-- kakao -- 1 pl
-- citrónová kôra -- 1 kl
+- sóda bikarbóna -- 1 KL
+- kakao -- 1 PL
+- citrónová kôra -- 1 KL
 - vajcia -- 2 ks
 - soľ
 - banány dozreté -- 3 ks
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 1 ks
-- vanilkový extrakt -- 1 kl
+- vanilkový extrakt -- 1 KL
 - acidofilné mlieko / kefír -- 1 hrnček
-- arašidové maslo -- 2 pl
-- čokoláda (60-70%) -- 80 g
+- arašidové maslo -- 2 PL
+- čokoláda (60-70 %) -- 80 g
 
 ## Postup
 

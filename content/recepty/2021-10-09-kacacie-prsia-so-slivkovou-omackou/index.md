@@ -21,12 +21,12 @@ Mamkin najobľúbenejší recept na prípravu hydiny, fantasticky chutí s [čer
 
 - kačacie prsia -- 2 ks
 - mleté čierne korenie
-- worcestrová omáčka -- 2 pl
-- sójová omáčka -- 1 pl
-- soľ -- 0,5 kl
+- worcestrová omáčka -- 2 PL
+- sójová omáčka -- 1 PL
+- soľ -- 0,5 KL
 - pomaranč -- 1 ks
 - limetka -- 0,5 ks
-- slivkový lekvár -- 2 pl
+- slivkový lekvár -- 2 PL
 - jablko -- 1 ks
 - maslo -- 50 g
 

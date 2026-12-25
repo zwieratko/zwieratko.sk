@@ -19,7 +19,7 @@ Voňavý džem z černíc s pridaným jablkom, keďže černice majú málo pekt
 - černice -- 1,9 kg
 - kryštálový cukor -- 0,56 kg
 - jablko -- 2 ks
-- limetka -- 1ks
+- limetka -- 1 ks
 
 ## Postup
 

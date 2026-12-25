@@ -25,8 +25,8 @@ Absolútna klasika. Špekáčiky nakladané v kyslo-pikantnom náleve. Ku pivu n
 - špekáčiky -- 4 ks
 - ocot -- 0,5 l
 - voda -- 1 l
-- soľ -- 1 kl
-- cukor -- 2 pl
+- soľ -- 1 KL
+- cukor -- 2 PL
 - čierne korenie -- 15 ks
 - nové korenie -- 10 ks
 - bobkov list -- 2-3 ks

@@ -21,18 +21,18 @@ Grandiózny čokoládový koláč, v ktorom sa snúbi chuť čokolády, kávy a 
 
 ## Suroviny
 
-- čokoláda (70%) -- 240 g
+- čokoláda (70 %) -- 240 g
 - kakao -- 25 g
-- káva instantná -- 1 kl
+- káva instantná -- 1 KL
 - maslo -- 280 g
 - kryštálový cukor -- 400 g
 - hnedý cukor -- 100 g
-- vanilková esencia -- 2 kl
-- soľ -- 2 kl
+- vanilková esencia -- 2 KL
+- soľ -- 2 KL
 - vajcia -- 6 ks
 - múka hladká -- 120 g
 - kakao -- 50 g
-- hrubozrnná soľ -- 1 pl
+- hrubozrnná soľ -- 1 PL
 
 ## Postup
  1. Do väčšej misy nalámeme čokoládu na menšie kúsky.

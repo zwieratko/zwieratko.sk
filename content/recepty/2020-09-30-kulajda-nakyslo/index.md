@@ -20,22 +20,22 @@ Lahodná a sýta polievka s hubami a smotanou plná rôznych chutí.
 
 - olej
 - cibuľa (menšia) -- 1 ks
-- kryštálový cukor -- 1 pl
+- kryštálový cukor -- 1 PL
 - droždie -- 1 ks
 - cesnak -- 3 strúčiky
 - huby („červenák“) -- 1 ks
 - zemiaky menšie -- 6 ks
 - mrkva -- 1 ks
-- ocot -- 1 pl
+- ocot -- 1 PL
 - vajce -- 1 ks
-- smotana na varenie -- 1ks
-- špaldová celozrnná múka -- 1 pl
-- soľ -- 1 kl
+- smotana na varenie -- 1 ks
+- špaldová celozrnná múka -- 1 PL
+- soľ -- 1 KL
 - celé čierne korenie -- 10 ks
 - celé nové korenie -- 8 ks
-- drvená rasca -- 1 kl
+- drvená rasca -- 1 KL
 - bobkov list -- 2--3 ks
-- majoránka -- 1 kl
+- majoránka -- 1 KL
 - čerstvá petržlenová vňať
 
 ## Upozornenie ⚠️

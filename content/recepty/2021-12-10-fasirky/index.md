@@ -21,8 +21,8 @@ Klasický a úplne jednoduchý pokrm zo zmesi mletého bravčového mäsa a biel
 - bravčové mäso -- 0,5 - 0,7 kg
 - rožky -- 5 ks
 - vajíčko -- 1 ks
-- soľ -- 1 kl
-- mleté čierne korenie -- 0,5 kl
+- soľ -- 1 KL
+- mleté čierne korenie -- 0,5 KL
 - cesnak -- 5 strúčikov
 - strúhanka na obaľovanie
 

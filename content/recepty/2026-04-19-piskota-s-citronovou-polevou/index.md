@@ -30,11 +30,11 @@ Kombinácia piškótového cesta a limetkovej polevy je neprekonateľná, no tá
 ## Suroviny
 
 - vjacia (M) - 7 ks
-- kryštálový cukor - 7 pl
+- kryštálový cukor - 7 PL
 - vanilkový / vanilínový cukor
-- teplá voda - 7 pl
+- teplá voda - 7 PL
 - olej - 0,5 - 1 dl
-- hladká múka - 7 pl
+- hladká múka - 7 PL
 - bezfosfátový kypriaci prášok - 1 ks
 - citrónová kôra strúhaná
 - práškový cukor - 100 - 150 g

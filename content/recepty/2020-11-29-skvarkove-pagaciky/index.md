@@ -24,13 +24,13 @@ Pečený koláč z prekladaného kysnutého cesta plnený mletými škvarkami.
 ### Kvások
 
 - mlieko -- 350 ml
-- cukor kryštálový -- 1 pl
+- cukor kryštálový -- 1 PL
 - droždie -- 1 ks
 
 ### Cesto
 
 - hladká múka -- 700 g
-- soľ -- 1 kl
+- soľ -- 1 KL
 - vajíčko „L“ -- 1 ks
 - acidofilné mlieko -- 60 ml
 
@@ -52,7 +52,7 @@ Pečený koláč z prekladaného kysnutého cesta plnený mletými škvarkami.
 6. Vzniknutý útvar znova rozvaľkáme a proces natierania a prekladania ešte raz zopakujeme.
 7. Vrch posypeme soľou, korením a drvenou rascou.
 8. Vykrajujeme tvary podľa uváženia, tie ukladáme na plech vystlaný papierom na pečenie. Vrch vykrojených pagáčov potierame rozšľahaným vajíčkom.
-9. Rúru predhrejeme na 200°C, vložíme plech a pečieme 18 až 20 minút.
+9. Rúru predhrejeme na 200 °C, vložíme plech a pečieme 18 až 20 minút.
 
 ---
 

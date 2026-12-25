@@ -27,11 +27,11 @@ surovina | na 20 ks | na 80 ks
 kyslé mlieko | 25 ml | 100 ml
 jogurt | 62 ml | 250 ml
 vajcia | 1/4 ks | 1 ks
-olej | 0,5 pl | 2 pl
+olej | 0,5 PL | 2 PL
 hladká múka | 100 g | 400 g
-soľ | 1/8 kl | 1/2 kl
-sóda bikarbóna | 1/4 kl | 1 kl
-cukor | 1/4 kl | 1 kl
+soľ | 1/8 KL | 1/2 KL
+sóda bikarbóna | 1/4 KL | 1 KL
+cukor | 1/4 KL | 1 KL
 
 ## Postup
 

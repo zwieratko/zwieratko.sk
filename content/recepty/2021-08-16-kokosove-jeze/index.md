@@ -25,8 +25,8 @@ Nadýchaný pečený koláč s kakaovou polevou, obaľovaný v strúhanom kokose
 - prášok do pečiva -- 1 ks
 - práškový cukor -- 150 g
 - vajíčko -- 1 ks
-- med -- 2 pl
-- olej -- 1 pl
+- med -- 2 PL
+- olej -- 1 PL
 - mlieko -- 200 ml
 
 ### Poleva
@@ -34,8 +34,8 @@ Nadýchaný pečený koláč s kakaovou polevou, obaľovaný v strúhanom kokose
 - maslo -- 180 g
 - práškový cukor -- 200 g
 - kakao -- 50 g
-- mlieko -- 6 pl
-- rum -- 1 pl
+- mlieko -- 6 PL
+- rum -- 1 PL
 - kokos strúhaný -- 200 g
 
 ## Postup

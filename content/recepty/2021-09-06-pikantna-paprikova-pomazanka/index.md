@@ -25,7 +25,7 @@ Zeleninová nátierka s výraznou ale príjemnou štipľavo paprikovou príchuť
 - cesnak -- 5 strúčikov
 - feferón -- 5 ks (podľa pálivosti)
 - cukor kryštálový -- 50 (~~100~~) g
-- soľ -- 1 pl
+- soľ -- 1 PL
 - ocot -- 100 (~~150~~) ml
 - olej -- 100 ml
 

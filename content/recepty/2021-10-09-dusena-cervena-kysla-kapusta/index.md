@@ -18,11 +18,11 @@ Veľmi zdravá klasická príloha ku [kačaciemu mäsu](/tags/kacacie-prsia/).
 
 ## Suroviny
 
-- olej -- 3 pl
+- olej -- 3 PL
 - cibuľa -- 1 ks
-- drvená rasca -- 1 kl
-- mleté čierne korenie -- 0,5 kl
-- krištáľový cukor -- 2 pl
+- drvená rasca -- 1 KL
+- mleté čierne korenie -- 0,5 KL
+- krištáľový cukor -- 2 PL
 - kyslá červená kapusta -- 640 g
 
 ## Postup

@@ -19,7 +19,7 @@ Jedna z možností, ako pripraviť čerstvo nazbierané huby. Je možné použi�
 
 ## Suroviny
 
-- olej -- 3 pl
+- olej -- 3 PL
 - cibuľa -- 1 ks
 - cesnak -- 3 strúčiky
 - soľ
@@ -41,7 +41,7 @@ Všetky druhy húb si vyžadujú poctivú a dostatočne dlhú tepelnú úpravu (
 2. Po chvíli pridáme na drobno pokrájaný alebo pretlačený cesnak a osolíme a zľahka okoreníme, stále miešame.
 3. Pridáme pokrájané huby a za občasného premiešanie odkryté pražíme, huby po čase zmenšia svoj objem.
 4. Ku dostatočne opraženým a zmäknutým hubám prilejeme smotanu na varenie a za stáleho miešania zredukujeme na požadovanú hustotu omáčky.
-5. V dostatočne osolenej vode pripravíme obľúbené cestoviny (na 100g suchých cestovín potrebujeme 1 liter vody a 7g soli). Cestoviny precedíme a necháme odkvapkať.
+5. V dostatočne osolenej vode pripravíme obľúbené cestoviny (na 100 g suchých cestovín potrebujeme 1 liter vody a 7 g soli). Cestoviny precedíme a necháme odkvapkať.
 6. Na tanieri cestoviny prelejeme omáčkou a posypeme nastrúhaným parmezánom.
 
 ---

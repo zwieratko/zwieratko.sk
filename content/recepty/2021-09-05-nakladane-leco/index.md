@@ -20,12 +20,12 @@ Zdravá zmes papriky, paradajok a cibule dusená vo vlastnej šťave a naložen�
 
 ## Suroviny
 
-- olej -- 5 pl
+- olej -- 5 PL
 - paprika -- 1,5 kg
 - paradajky -- 1,1 kg
 - cibuľa -- 6 ks
-- soľ -- 3 kl
-- čierne korenie mleté -- 0,5 kl
+- soľ -- 3 KL
+- čierne korenie mleté -- 0,5 KL
 - feferónka / čili
 
 ## Postup

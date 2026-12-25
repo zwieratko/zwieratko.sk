@@ -28,15 +28,15 @@ Nadýchaný a zdravší dezert z celozrnnej ražnej múky a kefíru, v ktorom do
 - celozrnná ražná múka –- 1 hrnček
 - polohrubá múka -- 1 hrnček
 - bezfosfátový kypriaci prášok –- 1 ks
-- sóda bikarbóna –- 1 kl
-- kakao –- 1 pl
-- citrónová kôra –- 1 kl
-- pomarančová kôra -- 1 kl
+- sóda bikarbóna –- 1 KL
+- kakao –- 1 PL
+- citrónová kôra –- 1 KL
+- pomarančová kôra -- 1 KL
 - vajcia –- 2 ks
 - soľ
 - vanilkový cukor –- 1 ks
 - vanilínový cukor –- 1 ks
-- trstinový cukor -- 2 pl
+- trstinový cukor -- 2 PL
 - acidofilné mlieko / kefír – 1 hrnček
 - jablka (stredne veľké) -- 5 ks
 

@@ -21,11 +21,11 @@ Jednoduchý a skoro diétny :) koláč s nízkym obsahom múky a cukru.
 
 - sušené hrozienka -- 100 g
 - tuzemský rum -- 1 dl
-- kukuričný škrob -- 1 pl
+- kukuričný škrob -- 1 PL
 - jemný tvaroh -- 500 g
 - vajíčko -- 3 ks
-- krupica -- 3 pl
-- cukor kryštálový -- 3 pl
+- krupica -- 3 PL
+- cukor kryštálový -- 3 PL
 - vanilkový cukor -- 1 ks
 - prášok do pečiva -- 1 ks
 - soľ
@@ -39,7 +39,7 @@ Jednoduchý a skoro diétny :) koláč s nízkym obsahom múky a cukru.
 5. V miske si premiešame tvaroh a žĺtky, pridáme suchú zmes a poriadne vymiešame dokiaľ sa všetko nespojí.
 6. Po častiach pridávame vyšľahaný sneh, miešame už len zľahka.
 7. Namočené hrozienka precedíme a obalíme v škrobe, takto ich jemne primiešame do zmesi.
-8. Zmes vylejeme do okrúhlej tortovej formy (priemer 28cm), ktorú sme vymastili aj pomúčili a necháme 10 minút odstáť.
+8. Zmes vylejeme do okrúhlej tortovej formy (priemer 28 cm), ktorú sme vymastili aj pomúčili a necháme 10 minút odstáť.
 9. Dáme piecť do rúry vyhriatej na 180--200 °C na 35--40 minút.
 
 ---

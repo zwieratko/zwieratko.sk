@@ -25,8 +25,8 @@ Trvanlivé, chrumkavé sušienky z najzdravšej celozrnnej ražnej múky s pern�
 ## Suroviny
 
 - celozrnná ražná múka -- 216 g / 477 g
-- sóda bikarbóna -- 1 kl / 2 kl
-- zmes perníkového korenia -- 2 kl / 4 kl
+- sóda bikarbóna -- 1 KL / 2 KL
+- zmes perníkového korenia -- 2 KL / 4 KL
 - bezfosfátový prášok do pečiva -- 1/2 ks / 1 ks
 - trstinový cukor -- 80 g / 144 g
 - vlašské orechy mleté -- 50 g / 120 g
@@ -59,8 +59,8 @@ Trvanlivé, chrumkavé sušienky z najzdravšej celozrnnej ražnej múky s pern�
 surovina | pôvodné | navýšené
 :---|:---:|:---:
 celozrnná ražná múka | 216 g | 477 g
-sóda bikarbóna | 1 kl | 2 kl
-zmes perníkového korenia | 2 kl | 4 kl
+sóda bikarbóna | 1 KL | 2 KL
+zmes perníkového korenia | 2 KL | 4 KL
 prášok do pečiva | 1/2 ks | 1 ks
 trstinový cukor | 80 g | 144 g
 vlašské orechy mleté | 50 g | 120 g

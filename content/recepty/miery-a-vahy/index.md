@@ -16,11 +16,11 @@ Stručný prehľad o použitých jednotkách v receptoch.
 
 - ks -- kus
 - g -- gram (tisícina kilogramu)
-- dkg -- dekagram (10g)
+- dkg -- dekagram (10 g)
 - kg -- kilogram
 - ml -- mililiter (tisícina litra)
 - dl -- deciliter (desatina litra)
 - l -- liter
-- kl -- kávová lyžička (cca 3--4 ml, 10--15 g soli)
-- pl -- polievková lyžica (cca 15 ml vody, 35 g kryštálového cukru)
-- h -- hrnček (cca 250ml)
+- KL -- kávová lyžička (cca 3--4 ml, 10--15 g soli)
+- PL -- polievková lyžica (cca 15 ml vody, 35 g kryštálového cukru)
+- h -- hrnček (cca 250 ml)

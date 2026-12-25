@@ -21,15 +21,15 @@ Hutná a sýta omáčka s intenzívnou chuťou a vôňou kôpru.
 ## Suroviny
 
 - maslo -- 20 g
-- celozrnná múka -- 1 pl
+- celozrnná múka -- 1 PL
 - vývar / voda -- 1 l
 - kôpor -- 1 zväzok
 - zemiaky -- 200 g
-- soľ -- 1 kl
+- soľ -- 1 KL
 - bobkov list -- 1 ks
 - smotana na varenie -- 200 ml
-- cukor -- 1 pl
-- ocot -- 1 pl
+- cukor -- 1 PL
+- ocot -- 1 PL
 
 ## Postup
 

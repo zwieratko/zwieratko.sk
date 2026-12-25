@@ -20,10 +20,10 @@ Jednoduché ale mimoriadne chutné jedlo z nahrubo pomletej pohánky a mlieka, v
 
 - mlieko -- 1 l
 - pohánková krupica -- 120 g
-- krištáľový cukor -- 2 pl
+- krištáľový cukor -- 2 PL
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 1 ks
-- maslo -- 1 pl
+- maslo -- 1 PL
 - škoricový cukor -- 1 ks
 
 ## Postup

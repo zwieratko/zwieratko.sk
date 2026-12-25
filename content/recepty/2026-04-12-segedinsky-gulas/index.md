@@ -30,11 +30,11 @@ Mnohé recepty odporúčajú bravčové pliecko alebo krkovičku, no ja mám rad
 - cesnak - 2 strúčiky
 - bravčové mäso - 0,7 kg
 - soľ
-- mleté biele alebo čierne korenie - 0,25 kl
-- drvená rasca - 0,5 kl
-- mletá červená paprika - 1 kl
-- sójová omáčka - 1 pl
-- worcesterská omáčka - 1 pl
+- mleté biele alebo čierne korenie - 0,25 KL
+- drvená rasca - 0,5 KL
+- mletá červená paprika - 1 KL
+- sójová omáčka - 1 PL
+- worcesterská omáčka - 1 PL
 - smotana na varenie (10 - 12 %) - 375 - 400 g
 
 ## Postup

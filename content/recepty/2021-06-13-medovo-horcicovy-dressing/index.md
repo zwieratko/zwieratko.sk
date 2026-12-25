@@ -21,10 +21,10 @@ Jemná no výrazná studená omáčka na zeleninové šaláty, špargľu a tak p
 
 ## Suroviny
 
-- olivový olej -- 3 pl
-- med -- 1 pl
-- limetková šťava -- 1 pl
-- dijonská horčica -- 1 kl
+- olivový olej -- 3 PL
+- med -- 1 PL
+- limetková šťava -- 1 PL
+- dijonská horčica -- 1 KL
 - cesnak -- 2 strúčiky
 - soľ
 - korenie

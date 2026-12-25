@@ -25,10 +25,10 @@ Kyslý a pikantný zeleninový šalát z červenej repy a chrenu, pripravovaný 
 - chren - 1 ks
 - voda - 0,5 l
 - ocot - 0,25 l
-- soľ - 1 kl
-- cukor - 1 pl
-- drvená rasca - 0,5 kl
-- mleté čierne korenie - 0,5 kl
+- soľ - 1 KL
+- cukor - 1 PL
+- drvená rasca - 0,5 KL
+- mleté čierne korenie - 0,5 KL
 
 ## Postup
 

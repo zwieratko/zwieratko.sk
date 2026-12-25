@@ -26,8 +26,8 @@ Neskutočne ľahká a nadýchaná kávovo-vanilková pena s chuťou tiramisu.
 - silná káva -- 0,5 dl
 - vanilkový cukor -- 2 ks
 - vanilínový cukor -- 2 ks
-- vanilková esencia -- 1 kl
-- kakao -- 1 pl
+- vanilková esencia -- 1 KL
+- kakao -- 1 PL
 
 ## Postup
 

@@ -22,24 +22,24 @@ toc: false
 
 ## Suroviny
 
-- rastlinný olej -- 2 pl
+- rastlinný olej -- 2 PL
 - maslo -- 30 g
 - cibuľa -- 1 ks
 - cesnak -- 5 ks
-- zázvor -- 1 kl
-- kari zmes -- 2 kl
-- kurkuma -- 1 kl
-- rasca -- 0,5 kl
-- sušené čili -- 0,5 kl
+- zázvor -- 1 KL
+- kari zmes -- 2 KL
+- kurkuma -- 1 KL
+- rasca -- 0,5 KL
+- sušené čili -- 0,5 KL
 - voda -- 100 ml
-- soľ -- 1 kl
+- soľ -- 1 KL
 - karfiol -- 1 ks (600 g)
 - paradajky -- 8 ks
 - mrkva -- 1 ks
 - paprika štipľavá -- 0,5 ks
 - mlieko -- 100 ml
 - cícer sušený -- 250 g
-- sóda bikarbóna -- 0,5 kl
+- sóda bikarbóna -- 0,5 KL
 
 ## Postup
 

@@ -25,7 +25,7 @@ Tenký, plochý múčnik pečený na panvici s chrumkavými okrajmi plnený slad
 - vajíčko - 4 ks
 - vanilkový cukor - 1 ks
 - vanilínový cukor - 1 ks
-- rum - 1 pl
+- rum - 1 PL
 - soľ
 
 ## Postup

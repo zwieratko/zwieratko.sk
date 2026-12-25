@@ -23,7 +23,7 @@ Poctivý jedno-druhový džem z jahôd s jemným vanilkovým nádychom.
 - kryštálový cukor -- 202 g
 - vanilínový cukor -- 1 ks
 - vanilkový cukor -- 2 ks
-- kyselina citrónová -- 1/2 kl
+- kyselina citrónová -- 1/2 KL
 
 ## Postup
 

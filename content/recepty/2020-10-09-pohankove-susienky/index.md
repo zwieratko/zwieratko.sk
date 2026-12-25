@@ -20,7 +20,7 @@ Jednoduché škoricové sušienky z netradičnej pohánkovej múky.
 - maslo -- 125 g
 - práškový cukor -- 60 g
 - vajíčko -- 1 ks
-- mletá škorica -- 1 kl
+- mletá škorica -- 1 KL
 - vanilkový cukor -- 1 ks
 
 ## Postup
@@ -29,4 +29,4 @@ Jednoduché škoricové sušienky z netradičnej pohánkovej múky.
 2. Do zmesi pridáme rozšľahané vajíčko a zmäknuté maslo. Premiešame a rukou vypracujeme cesto. Dáme do chladničky aspoň na 1 hodinu.
 3. Cesto rozvaľkáme na pomúčenej doske na hrúbku približne pol centimetra.
 4. Z cesta vykrajujeme požadované tvary a ukladáme na plech vystlaný papierom na pečenie.
-5. Dáme piecť do rúry vyhriatej na 200°C na 12 minút.
+5. Dáme piecť do rúry vyhriatej na 200 °C na 12 minút.

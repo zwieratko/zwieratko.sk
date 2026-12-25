@@ -26,8 +26,8 @@ Tradičné čučoriedkové muffiny z netradičnej špaldovej múky.
 - prášok do pečiva -- 1 ks
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 1 ks
-- citrónová kôra -- 1 kl
-- pomarančová kôra -- 1 kl
+- citrónová kôra -- 1 KL
+- pomarančová kôra -- 1 KL
 - čučoriedky alebo čučoriedkový kompót
 
 ## Postup

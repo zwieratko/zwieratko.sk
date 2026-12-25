@@ -26,7 +26,7 @@ Koláč z kysnutého cesta s vykôstkovanými marhuľami a vanilkovou posýpkou.
 ### Kvások
 
 - mlieko -- 120 ml
-- cukor kryštálový -- 1 pl
+- cukor kryštálový -- 1 PL
 - droždie -- 1 ks
 
 ### Cesto
@@ -56,7 +56,7 @@ Koláč z kysnutého cesta s vykôstkovanými marhuľami a vanilkovou posýpkou.
 4. Vykysnuté cesto vyklopíme rovno na plech vystlaný naolejovaným papierom na pečenie. Rukami ho roztlačíme rovnomerne po celej ploche plechu.
 5. Na vrch cesta ukladáme vykôstkované, rozštvrtené marhule, dužinou dole. Len úplne zľahka zatlačíme do cesta. Ukladáme na husto, ovocie sa môže dotýkať.
 6. Pripravíme si posýpku. V myse si zmiešame múku, cukor aj oba vanilkové a pridáme mäkké maslo. Rukami rozmrvíme a rozložíme na vrch sliviek.
-7. Rúru predhrejeme na 200°C, vložíme plech a pečieme 18 až 20 minút.
+7. Rúru predhrejeme na 200 °C, vložíme plech a pečieme 18 až 20 minút.
 
 ## Poznámky
 

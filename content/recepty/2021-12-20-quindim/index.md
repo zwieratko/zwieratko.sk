@@ -27,7 +27,7 @@ Exotický, vaječný puding s príjemnou kokosovou a vanilkovou príchuťou, pe�
 - kryštálový cukor -- 50 g
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 1 ks
-- vanilková esencia -- 1 kl
+- vanilková esencia -- 1 KL
 - maslo -- 20 g
 - voda -- 50 g
 - maslo a cukor do zapekacej misky

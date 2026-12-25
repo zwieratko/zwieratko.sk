@@ -25,9 +25,9 @@ Poctivý domáci, jednodruhový džem z marhúľ s jemným vanilkovým nádychom
 - kryštálový cukor -- 900 g
 - vanilkový cukor -- 2x8 g
 - vanilínový cukor -- 3x20 g
-- šťava z limetky -- 1 pl
-- rum tuzemský -- 1 pl
-- kyselina citrónová -- 1/3 kl
+- šťava z limetky -- 1 PL
+- rum tuzemský -- 1 PL
+- kyselina citrónová -- 1/3 KL
 
 ## Postup
 

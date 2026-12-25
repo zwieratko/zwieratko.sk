@@ -23,13 +23,13 @@ Celozrnné pečivo, lahodné a zároveň aj zdraviu prospešné.
 - celozrnná špaldová múka -- 0,5 h
 - vlašské orechy -- 0,5 h
 - celozrnné ovsené vločky -- 0,25 h
-- prášok do pečiva -- 1 kl
+- prášok do pečiva -- 1 KL
 - soľ
 - vanilka
 - vajíčko -- 1 ks
 - dozreté banány -- 3 ks
 - kyslé mlieko -- 2/3 h
-- med -- 3 pl
+- med -- 3 PL
 
 ## Postup
 

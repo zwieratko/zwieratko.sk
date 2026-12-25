@@ -24,7 +24,7 @@ Kysnutý koláč s vykôstkovanými slivkami a posýpkou.
 ### Kvások
 
 - mlieko -- 200 ml
-- cukor kryštálový -- 1 pl
+- cukor kryštálový -- 1 PL
 - droždie -- 1 ks
 
 ### Cesto
@@ -52,7 +52,7 @@ Kysnutý koláč s vykôstkovanými slivkami a posýpkou.
 4. Vykysnuté cesto vyklopíme rovno na plech. Rukami ho roztlačíme rovnomerne po celej ploche plechu.
 5. Na vrch cesta ukladáme vykôstkované, rozpolené slivky, dužinou dole. Len úplne zľahka zatlačíme do cesta. Ukladáme na husto, ovocie sa môže dotýkať.
 6. Pripravíme si posýpku. V myse si zmiešame múku, cukor aj oba vanilkové a pridáme mäkké maslo. Rukami rozmrvíme a rozložíme na vrch sliviek.
-7. Rúru predhrejeme na 200°C, vložíme plech a pečieme 18 až 20 minút.
+7. Rúru predhrejeme na 200 °C, vložíme plech a pečieme 18 až 20 minút.
 
 ## Poznámky
 
@@ -62,7 +62,7 @@ Kysnutý koláč s vykôstkovanými slivkami a posýpkou.
 surovina | 35x35 cm | 33x23 cm
 :---:|:---:|:---:
 mlieko - ml | 200 | 124
-cukor kryštálový - pl | 1 | 1
+cukor kryštálový - PL | 1 | 1
 droždie - ks | 1 | 1
 hladká múka - g | 400 | 248
 cukor kryštálový - g | 50 | 31

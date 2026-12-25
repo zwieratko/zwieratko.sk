@@ -27,8 +27,8 @@ Rýchla ne pečená roláda s výraznou príchuťou lahodného gaštanového pyr
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 1 ks
 - maslo -- 100 g
-- rum -- 4 pl
-- silné espresso -- 8 pl
+- rum -- 4 PL
+- silné espresso -- 8 PL
 - gaštanové pyré -- 250 g
 - maslo -- 125 g
 - práškový cukor -- 50 g

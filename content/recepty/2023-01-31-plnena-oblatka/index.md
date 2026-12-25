@@ -29,7 +29,7 @@ Tortové oblátky plnené striedavo klasickou kakaovo-kávovou maslovou plnkou a
 - kakao -- 30 g
 - BB puding -- 30 g
 - káva zrnková mletá -- 8 g
-- rum -- 3 pl
+- rum -- 3 PL
 - džem -- 100 g
 
 ## Postup

@@ -25,7 +25,7 @@ Ja osobne mám radšej sypkejšiu formu rizota (pilaf? 😊) preto tá basmati, 
 
 ## Suroviny
 
-- olej - 2 pl
+- olej - 2 PL
 - maslo - 20 g
 - cibuľa - 1 ks
 - soľ

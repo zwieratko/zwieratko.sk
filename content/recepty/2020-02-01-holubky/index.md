@@ -22,17 +22,17 @@ Mleté mäso s ryžou v kapustnom liste. Svadobná klasika z východu.
 ## Suroviny
 
 - kapusta -- 2 kg
-- ocot -- 2 pl
+- ocot -- 2 PL
 - olej -- 1 dl
 - ryža -- 400 g (guľatá)
 - cibuľa -- 2 ks
 - cesnak -- 3 strúčiky
-- soľ -- 2 kl
-- korenie -- 1 kl
-- rasca -- 1 kl
-- worcestrová omáčka -- 1 pl
-- sójová omáčka -- 1 pl
-- červená paprika -- 1 kl
+- soľ -- 2 KL
+- korenie -- 1 KL
+- rasca -- 1 KL
+- worcestrová omáčka -- 1 PL
+- sójová omáčka -- 1 PL
+- červená paprika -- 1 KL
 - bravčové pliecko / krkovička -- 0,5 až 0,7 kg
 - kyslá kapusta -- 500 g
 

@@ -24,12 +24,12 @@ Delikátne domáce chrumkavé rožky z kysnutého cesta.
 ## Suroviny
 
 - pivo -- 300 ml
-- krištáľový cukor -- 1 kl
+- krištáľový cukor -- 1 KL
 - droždie -- 1 ks
 - maslo -- 50 g
 - múka hladká -- 520 g
-- soľ -- 1 kl
-- sóda bikarbóna -- 1 kl
+- soľ -- 1 KL
+- sóda bikarbóna -- 1 KL
 - celá rasca
 - hrubozrnná soľ
 

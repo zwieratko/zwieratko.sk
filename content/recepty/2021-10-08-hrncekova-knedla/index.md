@@ -23,7 +23,7 @@ Vynikajúca, ale pri tom veľmi jednoduchá domáca knedľa z pečiva.
 
 - rožky -- 4 ks
 - petržlenová vňať
-- soľ -- 0,5 kl
+- soľ -- 0,5 KL
 - múka hrubá -- 180 g
 - prášok do pečiva -- 1 ks
 - maslo -- 90 g
