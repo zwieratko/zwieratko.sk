@@ -31,19 +31,19 @@ Najlepšie vianočné pečivo s orechovo-vanilkovou príchuťou. Základom je ba
 - rastlinný tuk „Hera“ -- (~~300 g~~) 375 g
 - vajíčko „L“ -- 1 ks
 - vanilínový cukor -- 2 ks
-- vanilkový cukor -- 1 ks
+- vanilkový cukor -- 2 ks
 - práškový cukor na obaľovanie
 - formičky na pečenie
 
-surovina | originál | +25% | +50%
-:---:|:---:|:---:|:---:
-vlašské orechy | 140 | 175 | 210
-hladká múka | 360 | 450 | 540
-práškový cukor | 60 | 75 | 90
-rastlinný tuk „Hera“ | 300 | 375 | 450
-vajíčko „L“ | 1 | 1 | 2
-vanilínový cukor | 2 | 2 | 3
-vanilkový cukor | 1 | 1 | 2
+|       surovina       | originál | +25 % | +50 % |
+| :------------------: | :------: | :---: | :---: |
+|    vlašské orechy    |  140 g   | 175 g | 210 g |
+|     hladká múka      |  360 g   | 450 g | 540 g |
+|    práškový cukor    |   60 g   | 75 g  | 90 g  |
+| rastlinný tuk „Hera“ |  300 g   | 375 g | 450 g |
+|     vajíčko „L“      |   1 ks   | 1 ks  | 2 ks  |
+|   vanilínový cukor   |   2 ks   | 2 ks  | 3 ks  |
+|   vanilkový cukor    |   2 ks   | 2 ks  | 3 ks  |
 
 ## Postup
 
@@ -57,19 +57,22 @@ vanilkový cukor | 1 | 1 | 2
 
 ## Poznámky
 
-- pri surovinách je uvedené aj pôvodné množstvo (v zátvorke, prečiarknuté), z navýšeného množstva surovín vznikne 1183 g cesta, z ktorého je možné naplniť 76 ks malých formičiek a 17 ks veľkých (skoro tri plechy)
+- pri surovinách je uvedené aj pôvodné množstvo (v zátvorke, prečiarknuté), zo zvýšeného množstva surovín vznikne 1183 g cesta, z ktorého je možné naplniť 76 ks malých formičiek a 17 ks veľkých (skoro tri plechy)
 - rok 2021: z uvedeného množstva vzniklo cesto postačujúce na naplnenie 97 ks malých a 15 ks veľkých formičiek
-- rok 2022: z uvedeného navýšeného množstva surovín vzniklo 1187 g cesta postačujúceho na naplnenie 63 ks malých a 20 ks veľkých formičiek
-- rok 2023: z uvedeného navýšeného množstva (+50%) surovín vzniklo 1375 g cesta postačujúceho na naplnenie:
-  - 70 ks malých formičiek (doba pečenia 15 min.) / 2 plechy
-  - 14 ks stredných formičiek (doba pečenia 17 min.) / 1 plech
-  - 21 ks veľkých formičiek (doba pečenia 23 min.) / 1 nie celý plech
-- rok 2024: z uvedeného zväčšeného množstva (+50%) surovín vzniklo 1489 g cesta postačujúceho na naplnenie:
-  - 77 ks malých formičiek (doba pečenia 15 min.) / 2 plechy
-  - 28 ks veľkých formičiek (doba pečenia 23 min.) / 1 plech
+- rok 2022: z uvedeného zvýšeného množstva surovín vzniklo 1187 g cesta postačujúceho na naplnenie 63 ks malých a 20 ks veľkých formičiek
+- rok 2023: z uvedeného zvýšeného množstva (+50 %) surovín vzniklo 1375 g cesta postačujúceho na naplnenie:
+  - 70 ks malých formičiek (čas pečenia 15 min) / 2 plechy
+  - 14 ks stredných formičiek (čas pečenia 17 min) / 1 plech
+  - 21 ks veľkých formičiek (čas pečenia 23 min) / necelý 1 plech
+- rok 2024: z uvedeného zväčšeného množstva (+50 %) surovín vzniklo 1489 g cesta postačujúceho na naplnenie:
+  - 77 ks malých formičiek (čas pečenia 15 min) / 2 plechy
+  - 28 ks veľkých formičiek (čas pečenia 23 min) / 1 plech
 - rok 2025: 1508 g cesta
   - 90 ks malých formičiek / 3 plechy
   - 24 ks veľkých formičiek / 1 plech
+- rok 2026: vrátili sme sa k pôvodnému množstvu surovín (stĺpec originál), vzniklo 978 g cesta postačujúceho na naplnenie:
+  - 86 ks malých formičiek / 2 plechy
+  - 16 ks stredných formičiek / 1 plech
 
 ---
 

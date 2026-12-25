@@ -31,8 +31,8 @@ Miňonky alebo tiež šuhajdy či košíčky. Jednoduchý nepečený orechovo-č
 - vanilkový cukor -- 1 ks
 - vanilínový cukor -- 1 ks
 - maslo -- 170 g
-- tuzemský rum -- 5 pl
-- košíčky ( priemer 35 mm ) -- ~~60~~ 75 ks
+- tuzemský rum -- 5 PL
+- košíčky (priemer 35 mm) -- ~~60~~ 70 ks
 
 ### Čokoládová poleva
 
@@ -42,9 +42,9 @@ Miňonky alebo tiež šuhajdy či košíčky. Jednoduchý nepečený orechovo-č
 ## Postup
 
 1. Nadrobno pomelieme alebo rozsekáme vlašské orechy a detské piškóty.
-2. Do väčšej misy si preosejeme práškový cukor. Pridáme pomleté orechy, piškóty a vanilkový cukor. Zľahka premiešame.
-3. Do suchej zmesi jemne zapracujeme zmäknuté maslo. Postupne pridávame rum. Rukou miesime aby sa všetko prepojilo. Na chvíľu ( asi 30 minút ) necháme odpočinúť.
-4. Na plech si rozložíme 30 košíčkov. Z odstátej hmoty rukou tvarujeme malé guľôčky a vkladáme do pripravených košíčkov. Ľahko zatlačíme a sploštíme vloženú hmotu. Stlačené guľky by mali vyplniť tak asi jednu tretinu objemu.
+2. Do väčšej misy si preosejeme práškový cukor. Pridáme pomleté orechy, piškóty a vanilkový aj vanilínový cukor. Zľahka premiešame.
+3. Do suchej zmesi jemne zapracujeme zmäknuté maslo. Postupne pridávame rum. Rukou miesime, aby sa všetko prepojilo. Na chvíľu (asi 30 minút) necháme odpočinúť.
+4. Na jeden plech si rozložíme približne 30 košíčkov. Z odstátej hmoty rukou tvarujeme malé guľôčky a vkladáme do pripravených košíčkov. Ľahko zatlačíme a sploštíme vloženú hmotu. Stlačené guľky by mali vyplniť asi jednu tretinu objemu.
 5. Vo vodnom kúpeli si rozpustíme tuk a čokoládu, neustále miešame. Vznikne lesklá a hladká čokoládová poleva. Jednu polievkovú lyžicu opatrne vlejeme do košíčka na povrch vloženej hmoty. Necháme vychladnúť a zatuhnúť.
 
 ## Poznámky
@@ -52,6 +52,7 @@ Miňonky alebo tiež šuhajdy či košíčky. Jednoduchý nepečený orechovo-č
 - rok 2022: z uvedeného množstva surovín sa podarilo vytvoriť 66 ks miňoniek
 - rok 2024: z uvedeného množstva surovín sa podarilo vytvoriť 75 ks miňoniek v košíčkoch so spodným priemerom 35 mm a výškou 20 mm
 - rok 2025: 65 ks
+- rok 2026: 65 ks
 
 ---
 
